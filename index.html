@@ -61,6 +61,7 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 .links a.primary:hover{opacity:.9;color:#fff}
 .nolink{font-size:12.5px;color:var(--mut);align-self:center}
 #noresult{display:none;color:var(--mut);padding:24px 0}
+#loading{color:var(--mut);padding:24px 0}
 .foot{color:var(--mut);font-size:12px;margin-top:28px}
 @media (max-width:760px){
   .wrap{padding:18px 14px 48px}
@@ -78,9 +79,9 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 <p class="eyebrow">Robotics · Humanoid — Daily Briefing</p>
 <div class="top">
 <h1>로봇·휴머노이드 논문 브리핑</h1>
-<span class="total">누적 <b>13</b>편 · 브리핑 1회</span>
+<span class="total">누적 <b id="totalCount">–</b>편 · 브리핑 <span id="briefCount">–</span>회</span>
 </div>
-<div class="callout"><b>이번 흐름</b> — 1인칭 인간 영상으로 전신 동작을 배우는 논문이 늘고, G1 실로봇 검증이 대세. MuscleMan은 정격의 몇 배나 되는 중량물을 든다.</div>
+<div class="callout"><b>이번 흐름</b> — <span id="flowText">불러오는 중…</span></div>
 
 <div class="tabs" role="tablist">
 <button id="tab-briefing" role="tab" aria-selected="true">브리핑</button>
@@ -94,175 +95,17 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 <p id="count"></p>
 </div>
 
-<div class="day">
-<div class="day-head"><h2>2026.12.11</h2><span class="n">13편</span><span class="note">첫 브리핑 · arXiv cs.RO</span></div>
-<div class="grid" id="grid">
-
-<article class="card" data-cluster="월드모델" data-tags="월드모델 전신제어 인간영상 일반화" data-search="WE-Dream 사람 영상 1만 시간으로 배우는 휴머노이드 월드모델 전신제어 인간영상 일반화 16B 월드-액션 모델 90.0%">
-<img src="https://yuewangwe.github.io/WE-Dream/assets/social/homepage-3a3ff0444ede.jpg" alt="WE-Dream 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">12.07 · arXiv:2612.10741</div>
-<span class="cluster">월드모델</span>
-<h3>WE-Dream — 사람 영상 1만 시간으로 배우는 휴머노이드</h3>
-<p class="one">인간 시점 영상만으로 <mark>전신 동작</mark>을 배우는 16B 월드-액션 모델. 실로봇 성공률 <span class="fig">90.0%</span></p>
-<p class="kw">#월드모델 #전신제어 #인간영상 #일반화</p>
-<div class="links"><a class="primary" href="https://yuewangwe.github.io/WE-Dream/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.10741">arXiv ↗</a><a href="https://github.com/YueWangWE/WE-Dream">코드 ↗</a></div>
-</div>
-</article>
-
-<article class="card" data-cluster="전신제어" data-tags="1인칭영상 전신제어 인간영상" data-search="EMBODY 1인칭 영상 하나로 전신 로코-매니퓰레이션 1인칭영상 전신제어 인간영상">
-<img src="https://arxiv.org/html/2612.10702v1/teaser.png" alt="EMBODY 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">12.07 · arXiv:2612.10702</div>
-<span class="cluster">전신제어</span>
-<h3>EMBODY — 1인칭 영상 하나로 전신 로코-매니퓰레이션</h3>
-<p class="one">1인칭 영상 하나만으로 강체·관절 물체까지 <mark>전신 로코-매니퓰레이션</mark>을 생성한다.</p>
-<p class="kw">#1인칭영상 #전신제어 #인간영상</p>
-<div class="links"><a href="https://arxiv.org/abs/2612.10702">arXiv ↗</a><span class="nolink">프로젝트 페이지 확인 안 됨</span></div>
-</div>
-</article>
-
-<article class="card" data-cluster="에이전트" data-tags="전신제어 내비게이션 VLA GR00T" data-search="HumiAct 내비게이션과 조작을 분리하지 않는 전신 제어 전신제어 내비게이션 VLA GR00T LLM 플래너">
-<img src="https://arxiv.org/html/2611.37799v1/HumiAct_Fig1.png" alt="HumiAct 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">11.27 · arXiv:2611.37799</div>
-<span class="cluster">에이전트</span>
-<h3>HumiAct — 내비게이션과 조작을 분리하지 않는 전신 제어</h3>
-<p class="one">LLM 플래너 + 공유 VLA + 전신 컨트롤러로 <mark>내비게이션과 조작</mark>을 통합한다.</p>
-<p class="kw">#전신제어 #내비게이션 #VLA #GR00T</p>
-<div class="links"><a href="https://arxiv.org/abs/2611.37799">arXiv ↗</a><span class="nolink">프로젝트 페이지 확인 안 됨</span></div>
-</div>
-</article>
-
-<article class="card" data-cluster="전신제어" data-tags="잔차보정 시점조건 G1 50Hz" data-search="CURRY 안정적인 기본 정책 위의 시점 조건 잔차 보정 잔차보정 시점조건 G1 50Hz 농구">
-<img src="https://terryzhang30.github.io/curry/static/images/real-basketball-highlights.webp" alt="CURRY 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">12.04 · arXiv:2612.06923</div>
-<span class="cluster">전신제어</span>
-<h3>CURRY — 안정적인 기본 정책 위의 시점 조건 잔차 보정</h3>
-<p class="one">안정적인 고유수용성 기본 정책 위에 시점 조건 <mark>잔차 보정</mark>을 얹어 <span class="fig">50Hz</span>로 동작한다.</p>
-<p class="kw">#잔차보정 #시점조건 #G1 #50Hz</p>
-<div class="links"><a class="primary" href="https://terryzhang30.github.io/curry/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.06923">arXiv ↗</a></div>
-</div>
-</article>
-
-<article class="card" data-cluster="조작" data-tags="덱스터러스핸드 월드모델 스킬합성" data-search="DexIC 미분 가능한 손가락-물체 월드모델 제어 덱스터러스핸드 월드모델 스킬합성 21.9% 87.5%">
-<img src="https://ldt29.github.io/DexIC/posters/h2-nine-objects.jpg" alt="DexIC 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">12.01 · arXiv:2612.01123</div>
-<span class="cluster">조작</span>
-<h3>DexIC — 미분 가능한 손가락-물체 월드모델 제어</h3>
-<p class="one">미분 가능한 손가락-물체 월드모델 제어와 LLM이 만든 <mark>스킬 합성</mark>으로 다지 리프팅을 수행한다. 완료율 <span class="fig">21.9% → 87.5%</span></p>
-<p class="kw">#덱스터러스핸드 #월드모델 #스킬합성</p>
-<div class="links"><a class="primary" href="https://ldt29.github.io/DexIC/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.01123">arXiv ↗</a></div>
-</div>
-</article>
-
-<article class="card" data-cluster="조작" data-tags="중량물 전신제어 G1 제약인식" data-search="MuscleMan 중량물을 다루는 전신 덱스터러스 로코-매니퓰레이션 중량물 전신조작 G1 제약인식 20.4kg 바벨">
-<img src="https://muscleman-robot.github.io/static/img/posters/teaser_16x9.jpg?v=11" alt="MuscleMan 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">12.07 · arXiv:2612.10181</div>
-<span class="cluster">조작</span>
-<h3>MuscleMan — 중량물을 다루는 전신 덱스터러스 로코-매니퓰레이션</h3>
-<p class="one">제약 인식 전신 제어로 개조 없는 Unitree G1이 <mark>무거운 물체</mark>를 들어 올리고 운반한다. <span class="fig">20.4kg</span> 바벨 클린 앤 저크</p>
-<p class="kw">#중량물 #전신제어 #G1 #제약인식</p>
-<div class="links"><a class="primary" href="https://muscleman-robot.github.io/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.10181">arXiv ↗</a></div>
-</div>
-</article>
-
-<article class="card" data-cluster="에이전트" data-tags="에이전틱모션 동적장면 재계획" data-search="ADLIB 장면 변화에 맞춰 동작을 조용히 고치는 에이전트 에이전틱모션 동적장면 재계획 80.7%">
-<img src="https://dnjsxor999.github.io/Agentic-Motion-Adaptation/static/images/og.png" alt="ADLIB 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">12.03 · arXiv:2612.05833</div>
-<span class="cluster">에이전트</span>
-<h3>ADLIB — 장면 변화에 맞춰 동작을 조용히 고치는 에이전트</h3>
-<p class="one">언어 에이전트가 동작을 고르고, 빠른 결정 모델이 장면 변화에 맞춰 동작을 <mark>조용히 수정</mark>한다. 동적 태스크 <span class="fig">80.7%</span></p>
-<p class="kw">#에이전틱모션 #동적장면 #재계획</p>
-<div class="links"><a class="primary" href="https://dnjsxor999.github.io/Agentic-Motion-Adaptation/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.05833">arXiv ↗</a></div>
-</div>
-</article>
-
-<article class="card" data-cluster="전신제어" data-tags="VLM 모터전문가 전신제어" data-search="BodyHarness VLM 모터 전문가로 배우는 전신 제어 VLM 모터전문가 전신제어 96.7% 85%">
-<img src="https://arxiv.org/html/2612.16041v1/figures/figure-1-realrobot.png" alt="BodyHarness 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">12.10 · arXiv:2612.16041</div>
-<span class="cluster">전신제어</span>
-<h3>BodyHarness — VLM + 모터 전문가로 배우는 전신 제어</h3>
-<p class="one">사전학습된 VLM과 효율적으로 학습한 <mark>모터 전문가</mark>를 결합한다. 시뮬레이션 <span class="fig">96.7%</span>, 실세계 <span class="fig">85%</span></p>
-<p class="kw">#VLM #모터전문가 #전신제어</p>
-<div class="links"><a href="https://arxiv.org/abs/2612.16041">arXiv ↗</a><span class="nolink">프로젝트 페이지 확인 안 됨</span></div>
-</div>
-</article>
-
-<article class="card" data-cluster="전신제어" data-tags="사회적상호작용 전신제어 벤치마크" data-search="Social Humanoid 악수 하이파이브 포옹하는 사회적 휴머노이드 사회적상호작용 전신상호작용 벤치마크 260시간">
-<img src="https://von31.github.io/social-humanoid/assets/images/system_overview.png" alt="Social Humanoid 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">11.05 · arXiv:2611.08407</div>
-<span class="cluster">전신제어</span>
-<h3>Social Humanoid — 악수·하이파이브·포옹하는 사회적 휴머노이드</h3>
-<p class="one">악수, 하이파이브, 포옹 같은 <mark>사회적으로 반응하는 전신 상호작용</mark>. <span class="fig">260시간</span> 상호작용 벤치마크</p>
-<p class="kw">#사회적상호작용 #전신제어 #벤치마크</p>
-<div class="links"><a class="primary" href="https://von31.github.io/social-humanoid/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2611.08407">arXiv ↗</a></div>
-</div>
-</article>
-
-<article class="card" data-cluster="전신제어" data-tags="낙상회복 모션스티어링 지각" data-search="RISE 지각 기반 휴머노이드 낙상 회복 스티어링 낙상회복 모션스티어링 지각 93.0%">
-<img src="https://osheraz.github.io/RISE/assets/rise_teaser_poster.jpg" alt="RISE 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">10.21 · arXiv:2610.30061</div>
-<span class="cluster">전신제어</span>
-<h3>RISE — 지각 기반 휴머노이드 낙상 회복 스티어링</h3>
-<p class="one">테스트 시점에 모션을 조향해 <mark>지각 기반 낙상 회복</mark>을 수행한다. 시뮬레이션 회복률 <span class="fig">93.0%</span></p>
-<p class="kw">#낙상회복 #모션스티어링 #지각</p>
-<div class="links"><a class="primary" href="https://osheraz.github.io/RISE/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2610.30061">arXiv ↗</a></div>
-</div>
-</article>
-
-<article class="card" data-cluster="월드모델" data-tags="비디오투제어 생성모델 텔레오퍼레이션" data-search="ViT-H 비디오를 휴머노이드 제어로 직접 바꾸는 생성 모델 비디오투제어 생성모델 텔레오퍼레이션 80.0% 400ms">
-<img src="https://awfuact.github.io/vit-h/static/images/teaser.png" alt="ViT-H 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">10.23 · arXiv:2610.32966</div>
-<span class="cluster">월드모델</span>
-<h3>ViT-H — 비디오를 휴머노이드 제어로 직접 바꾸는 생성 모델</h3>
-<p class="one">재구성·리타게팅을 거치지 않고 생성 비디오를 <mark>휴머노이드 제어</mark>로 직접 바꾼다. 오프라인 추적 <span class="fig">80.0%</span></p>
-<p class="kw">#비디오투제어 #생성모델 #텔레오퍼레이션</p>
-<div class="links"><a class="primary" href="https://awfuact.github.io/vit-h/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2610.32966">arXiv ↗</a><a href="https://github.com/awfuact/vit-h">코드 ↗</a></div>
-</div>
-</article>
-
-<article class="card" data-cluster="전이" data-tags="정책전이 가중치편집 G1 H2" data-search="AgentMimic G1 정책을 H2로 옮기는 에이전틱 가중치 편집 정책전이 가중치편집 G1 H2">
-<img src="https://agentmimic.github.io/static/images/hero/hero_og.webp" alt="AgentMimic 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">12.08 · arXiv:2612.12289</div>
-<span class="cluster">전이</span>
-<h3>AgentMimic — G1 정책을 H2로 옮기는 에이전틱 가중치 편집</h3>
-<p class="one">그래디언트 학습 없이 에이전틱 가중치 편집으로 G1 전신 추적 정책을 더 큰 <mark>H2로 전이</mark>한다.</p>
-<p class="kw">#정책전이 #가중치편집 #G1 #H2</p>
-<div class="links"><a class="primary" href="https://agentmimic.github.io/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.12289">arXiv ↗</a><a href="https://github.com/jasoon-chen/AgentMimic">코드 ↗</a></div>
-</div>
-</article>
-
-<article class="card" data-cluster="벤치마크" data-tags="Sim-to-real 벤치마크 실내장면" data-search="Humanoid World Sim-to-real 벤치마크 Sim-to-real 벤치마크 실내장면 50개 장면 1000개 에셋 100개 태스크">
-<img src="https://humanoidworld.github.io/assets/figs/first.jpg" alt="Humanoid World 미리보기" loading="lazy">
-<div class="body">
-<div class="meta">12.07 · arXiv:2612.11498</div>
-<span class="cluster">벤치마크</span>
-<h3>Humanoid World — Sim-to-real 벤치마크</h3>
-<p class="one">50개 실제 실내 장면을 재구성한 <mark>Sim-to-real 벤치마크</mark>. <span class="fig">50개 장면, 약 1,000개 에셋, 100개 태스크</span></p>
-<p class="kw">#Sim-to-real #벤치마크 #실내장면</p>
-<div class="links"><a class="primary" href="https://humanoidworld.github.io/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.11498">arXiv ↗</a></div>
-</div>
-</article>
-
-</div>
+<div id="days"><p id="loading">불러오는 중…</p></div>
 <p id="noresult">검색 결과가 없어.</p>
-<p class="foot">확인 중: Arcadian, OCLO — 2026-12-11 브리핑 페이지에 포함됨, arXiv ID 확인 중. 프리프린트는 peer review 전일 수 있다. 출처: Instagram @robotics.n.ai 중심, 비슷한 논문 소개 계정들.</p>
-</div>
+<p class="foot" id="footText"></p>
 </div>
 <div class="tagpanel" id="panel-tags"></div>
 </div>
 <script>
-// 클러스터링: 논문은 클러스터 1개에만 속한다. data-cluster가 없는 카드는
+// 데이터 구조: data/index.json이 날짜 목록을, data/YYYY-MM-DD.json이 그날 논문을 담는다.
+// 새 논문은 날짜 파일에 한 줄만 추가하면 된다. index.html은 껍데기라서 고칠 일이 없다.
+
+// 클러스터링: 논문은 클러스터 1개에만 속한다. cluster가 없는 항목은
 // 키워드로 자동 분류한다. 규칙 순서는 중요하다(위에서부터 먼저 매칭).
 const CLUSTER_RULES=[
   ['에이전트',['에이전틱모션','재계획','VLA','내비게이션']],
@@ -273,17 +116,33 @@ const CLUSTER_RULES=[
   ['전신제어',[]]
 ];
 const CLUSTER_ORDER=['전신제어','월드모델','에이전트','조작','벤치마크','전이'];
-function clusterOf(card){
-  if(card.dataset.cluster) return card.dataset.cluster;
-  const tags=card.dataset.tags.split(' ');
+function clusterOf(p){
+  if(p.cluster) return p.cluster;
   for(const [name,keys] of CLUSTER_RULES){
     if(name==='전신제어') return '전신제어';
-    if(keys.some(k=>tags.includes(k))) return name;
+    if(keys.some(k=>p.tags.includes(k))) return name;
   }
   return '전신제어';
 }
-const cards=[...document.querySelectorAll('.card')];
-cards.forEach(c=>{ c.dataset.cluster=clusterOf(c); });
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const stripHtml=s=>s.replace(/<[^>]+>/g,'');
+function cardHtml(p){
+  const cl=clusterOf(p);
+  const search=[p.title,p.tags.join(' '),stripHtml(p.summary),p.arxiv].join(' ');
+  const links=[p.project?`<a class="primary" href="${esc(p.project)}">프로젝트 페이지 ↗</a>`:`<span class="nolink">프로젝트 페이지 확인 안 됨</span>`,`<a href="https://arxiv.org/abs/${esc(p.arxiv)}">arXiv ↗</a>`,p.code?`<a href="${esc(p.code)}">코드 ↗</a>`:''].join('');
+  const metaDate=p.date.slice(5).replace('-','.');
+  return `<article class="card" data-cluster="${esc(cl)}" data-tags="${esc(p.tags.join(' '))}" data-search="${esc(search)}">
+<img src="${esc(p.image)}" alt="${esc(p.id)} 미리보기" loading="lazy">
+<div class="body">
+<div class="meta">${metaDate} · arXiv:${esc(p.arxiv)}</div>
+<span class="cluster">${esc(cl)}</span>
+<h3>${esc(p.title)}</h3>
+<p class="one">${p.summary}</p>
+<p class="kw">${p.tags.map(t=>'#'+esc(t)).join(' ')}</p>
+<div class="links">${links}</div>
+</div>
+</article>`;
+}
 const searchEl=document.getElementById('search');
 const countEl=document.getElementById('count');
 const noresult=document.getElementById('noresult');
@@ -294,20 +153,7 @@ const tabTags=document.getElementById('tab-tags');
 const panelBriefing=document.getElementById('panel-briefing');
 const panelTags=document.getElementById('panel-tags');
 let activeCluster=null;
-
-// 태그 탭: 클러스터별 섹션을 카드에서 자동 생성한다. 리스트가 늘어나도
-// 브리핑 화면은 그대로 두고, 태그 탭 안에서만 늘어난다.
-const counts={}; const kws={};
-cards.forEach(c=>{
-  const cl=c.dataset.cluster;
-  counts[cl]=(counts[cl]||0)+1;
-  (kws[cl]=kws[cl]||new Set());
-  c.dataset.tags.split(' ').forEach(t=>kws[cl].add(t));
-});
-panelTags.innerHTML=CLUSTER_ORDER.filter(n=>counts[n]).map(n=>{
-  const tags=[...kws[n]].sort((a,b)=>a.localeCompare(b,'ko'));
-  return `<section class="tagrow"><h3>${n}<span class="cnt">${counts[n]}편</span></h3><p>이 클러스터의 논문 ${counts[n]}편</p><p class="kws">${tags.map(t=>`<button data-kw="${t}">#${t}</button>`).join('')}</p><button class="go" data-cluster="${n}">${n} 논문 보기 →</button></section>`;
-}).join('');
+let cards=[];
 function showTab(which){
   const briefing=which==='briefing';
   tabBriefing.setAttribute('aria-selected',String(briefing));
@@ -348,7 +194,42 @@ function apply(){
     activeFilterEl.style.display='none';
   }
 }
-apply();
+async function load(){
+  try{
+    const idx=await (await fetch('data/index.json')).json();
+    document.getElementById('totalCount').textContent=idx.total;
+    document.getElementById('briefCount').textContent=idx.dates.length;
+    document.getElementById('flowText').textContent=idx.flow;
+    document.getElementById('footText').textContent=(idx.pending&&idx.pending.length?`확인 중: ${idx.pending.join(', ')} — arXiv ID 확인 중. `:'')+'프리프린트는 peer review 전일 수 있다. 출처: Instagram @robotics.n.ai 중심, 비슷한 논문 소개 계정들.';
+    const daysEl=document.getElementById('days');
+    daysEl.innerHTML='';
+    for(const d of idx.dates){
+      const day=await (await fetch(`data/${d}.json`)).json();
+      const sec=document.createElement('div');
+      sec.className='day';
+      sec.innerHTML=`<div class="day-head"><h2>${esc(d.replace(/-/g,'.'))}</h2><span class="n">${day.papers.length}편</span><span class="note">${esc(day.note||'')}</span></div><div class="grid">${day.papers.map(cardHtml).join('')}</div>`;
+      daysEl.appendChild(sec);
+    }
+    cards=[...document.querySelectorAll('.card')];
+    // 태그 탭: 클러스터별 섹션을 카드에서 자동 생성한다. 리스트가 늘어나도
+    // 브리핑 화면은 그대로 두고, 태그 탭 안에서만 늘어난다.
+    const counts={}; const kws={};
+    cards.forEach(c=>{
+      const cl=c.dataset.cluster;
+      counts[cl]=(counts[cl]||0)+1;
+      (kws[cl]=kws[cl]||new Set());
+      c.dataset.tags.split(' ').forEach(t=>kws[cl].add(t));
+    });
+    panelTags.innerHTML=CLUSTER_ORDER.filter(n=>counts[n]).map(n=>{
+      const tags=[...kws[n]].sort((a,b)=>a.localeCompare(b,'ko'));
+      return `<section class="tagrow"><h3>${esc(n)}<span class="cnt">${counts[n]}편</span></h3><p>이 클러스터의 논문 ${counts[n]}편</p><p class="kws">${tags.map(t=>`<button data-kw="${esc(t)}">#${esc(t)}</button>`).join('')}</p><button class="go" data-cluster="${esc(n)}">${esc(n)} 논문 보기 →</button></section>`;
+    }).join('');
+    apply();
+  }catch(err){
+    document.getElementById('days').innerHTML='<p id="loading">브리핑을 불러오지 못했어. 잠시 뒤 다시 열어줘.</p>';
+  }
+}
+load();
 </script>
 </body>
 </html>

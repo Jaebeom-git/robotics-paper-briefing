@@ -1,0 +1,97 @@
+# 매일 업데이트 방법
+
+이 문서는 매일 아침 브리핑을 GitHub에 누적하는 절차다. 크론이 매번 긴 지시를 새로 읽지 않도록, 안정적인 규칙은 여기에 두고 크론 본문은 짧게 유지한다.
+
+## 구조
+
+```
+index.html            # 껍데기만. 디자인·탭·검색·클러스터링 JS가 들어 있다. 평소에는 안 건든다.
+data/index.json       # { updated, total, pending, flow, dates[] } — 날짜 목록(최신이 맨 앞)
+data/YYYY-MM-DD.json  # { date, note, papers[] } — 그날 새 논문만
+docs/daily-update.md  # 이 문서
+docs/sources.md       # 확인할 계정 리스트
+README.md             # 첫 화면. 최근 브리핑 목록과 마지막 업데이트일만 갱신한다.
+```
+
+## 새 논문이 있을 때 (하루치 작업량: 파일 2~3개만)
+
+1. 오늘 날짜 파일이 있으면 `data/YYYY-MM-DD.json`의 `papers` 배열 맨 앞에 새 논문을 추가한다. 없으면 새 파일을 만든다.
+2. `data/index.json`을 갱신한다: `dates` 맨 앞에 오늘 날짜 추가, `total` 증가, `updated` 오늘 날짜, `flow`는 오늘의 흐름 한 줄로.
+3. `README.md`의 최근 브리핑 목록에 오늘 날짜와 논문 제목을 한 줄 추가하고, 마지막 업데이트일을 바꾼다.
+4. 푸시하고 동기화 기록을 갱신한다(아래 참조). `index.html`은 건드리지 않는다.
+
+## 새 소식이 없을 때
+
+아무 파일도 건드리지 않는다. 채팅에는 `오늘 새 논문 소식 없음` 한 줄만 보낸다.
+
+## 논문 한 편 스키마
+
+```json
+{
+  "id": "we-dream",
+  "title": "WE-Dream — 사람 영상 1만 시간으로 배우는 휴머노이드",
+  "date": "2026-12-07",
+  "arxiv": "2612.10741",
+  "cluster": "월드모델",
+  "tags": ["월드모델", "전신제어", "인간영상", "일반화"],
+  "summary": "인간 시점 영상만으로 <mark>전신 동작</mark>을 배우는 16B 월드-액션 모델. 실로봇 성공률 <span class='fig'>90.0%</span>",
+  "image": "https://…/og.jpg",
+  "project": "https://…/",
+  "code": "https://github.com/…/…"
+}
+```
+
+- `id`: 영문 슬러그, 중복 불가. 중복 확인은 `data/index.json`의 날짜 파일들과 `id`·`arxiv`로 한다.
+- `summary`: 핵심 한 줄. 핵심 키워드 1개는 `<mark>…</mark>`, 대표 수치 1개는 `<span class='fig'>…</span>`로 감싼다. 그 외 HTML은 쓰지 않는다.
+- `project`가 없으면 `null`, `code`가 없으면 `null`을 넣는다. 없는 링크는 만들지 않는다.
+
+## 링크 규칙
+
+- 프로젝트 페이지 링크는 `프로젝트 페이지`라고만 표시한다. `(영상 포함)` 같은 덧붙임은 쓰지 않는다. 영상이 프로젝트 페이지 안에 있으면 링크 하나로 합치고, 같은 URL을 두 번 달지 않는다. 별도 YouTube/Vimeo URL일 때만 `공식 영상`을 따로 단다.
+- 영상·프로젝트·코드 URL은 확인된 것만 쓴다. 절대 추측해서 만들지 않는다.
+- 공식 영상이 없으면 영상 항목을 빼고, `영상 없음`이라고 적지 않는다. 계정 릴스를 공식 영상으로 둔갑시키지 않고, 무관한 YouTube 영상으로 대체하지 않는다.
+- 프로젝트 페이지가 없으면 `프로젝트 페이지 확인 안 됨`이라고 표시한다.
+
+## 미리보기 사진
+
+- 카드마다 1장. 출처 우선순위: 프로젝트 페이지의 `og:image` 또는 비디오 포스터 → 없으면 arXiv HTML 버전의 첫 번째 figure(teaser) 이미지.
+- URL은 `curl HEAD`로 200을 확인한 것만 쓴다.
+
+## 코드 링크
+
+- 공개 코드가 확인된 논문만 `코드` 링크를 단다. 프로젝트 페이지나 arXiv에서 `github.com` 링크를 찾아 `curl HEAD`로 200을 확인한다.
+- 확인된 코드(2026-12-11 기준): WE-Dream `https://github.com/YueWangWE/WE-Dream`, ViT-H `https://github.com/awfuact/vit-h`, AgentMimic `https://github.com/jasoon-chen/AgentMimic`. Humanoid World는 리뷰 시점에 코드 공개가 없다고 논문에 명시돼 있다.
+
+## 클러스터링과 키워드 정규화
+
+- 논문은 6개 클러스터 중 정확히 1개에만 속한다: **전신제어, 월드모델, 에이전트, 조작, 벤치마크, 전이**.
+- 분류 규칙(우선순위 순):
+  1. **에이전트** — LLM 플래너·에이전틱 의사결정이 핵심 (에이전틱모션, 재계획, VLA, 내비게이션)
+  2. **전이** — 다른 로봇·형태로의 정책 전이 (정책전이, 가중치편집)
+  3. **조작** — 손·물체 조작이 핵심 (덱스터러스핸드, 스킬합성, 중량물, 제약인식)
+  4. **월드모델** — 월드모델·생성 비디오 기반 (월드모델, 비디오투제어, 생성모델)
+  5. **벤치마크** — Sim-to-real 벤치마크
+  6. 그 외는 **전신제어**
+- 키워드는 정규 어휘만 쓴다. 비슷한 말은 하나로 합친다: 전신조작→전신제어, 전신상호작용→사회적상호작용, 로코매니퓰레이션→전신제어. 하드웨어 태그(G1, H2)는 그대로 둔다.
+- `index.html`의 JavaScript에도 같은 규칙이 코드로 들어 있어 `cluster`가 없는 항목은 키워드로 자동 분류된다.
+
+## 디자인
+
+- 옵시디언 느낌: 라이트 배경 `#f2f2f2` / 카드 `#ffffff` / 잉크 `#2e3338`, 다크 배경 `#1e1e1e` / 카드 `#262626` / 잉크 `#dcddde`, 포인트 보라 라이트 `#7c3aed` · 다크 `#a882ff`, Noto Sans KR 900 제목 + IBM Plex Mono 날짜·메타·태그, 카드 radius 8px·1px 테두리, 2열 그리드(760px 이하 1열), 키워드는 `#해시태그` 인라인 텍스트, 프로젝트 페이지만 보라 채움 primary, arXiv/코드는 아웃라인, 그라데이션·그림자 없음, 모바일에서 검색 바는 고정하지 않는다.
+- 태그는 브리핑 화면에 두지 않고 별도 `태그` 탭에 둔다. 상단 탭은 `브리핑`과 `태그` 두 개뿐이다. 태그 탭의 클러스터 섹션은 카드에서 자동 생성된다.
+- 디자인은 `index.html`을 고칠 때만 바뀐다. 데이터만 추가하는 날에는 디자인을 건드리지 않는다.
+
+## 푸시 절차
+
+`/opt/hatch/connectors/github/references/snapshot-push.md` 절차를 따른다. 요약:
+
+```bash
+/opt/hatch/bin/github push-files --owner Jaebeom-git --repo robotics-paper-briefing --branch main \
+  --message "Daily briefing YYYY-MM-DD" \
+  --source-dir /home/hatch/workspace/github/robotics-paper-briefing \
+  --paths-file /home/hatch/workspace/github/robotics-paper-briefing-paths.txt
+```
+
+- `paths-file`에는 바뀐 파일만 적는 것이 아니라, 레포에 있어야 할 파일 전체 목록을 적는다. 새 날짜 파일이 생기면 목록에 추가한다.
+- 푸시 전에 동기화 기록 파일(`/home/hatch/workspace/github/robotics-paper-briefing.muse-github-snapshot-sync.json`)의 마지막 커밋 SHA와 레포 head가 같은지 확인한다. 다르면 멈추고 맞춘다.
+- 푸시 성공 뒤에만 동기화 기록에 새 커밋 SHA를 추가한다.
