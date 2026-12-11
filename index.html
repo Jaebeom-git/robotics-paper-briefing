@@ -19,15 +19,25 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 .top .total b{color:var(--acc);font-size:17px}
 .callout{border-left:3px solid var(--acc);background:var(--callout);border-radius:0 8px 8px 0;padding:10px 14px;font-size:14.5px;margin-top:16px}
 .callout b{color:var(--acc)}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-top:16px}
+.tabs button{background:none;border:none;border-bottom:2px solid transparent;padding:8px 14px 9px;font-size:14px;font-weight:700;color:var(--mut);cursor:pointer;font-family:inherit;margin-bottom:-1px}
+.tabs button[aria-selected="true"]{color:var(--acc);border-bottom-color:var(--acc)}
 .bar{position:sticky;top:0;background:var(--bg);padding:12px 0 10px;z-index:5}
 .bar input{width:100%;min-height:38px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:6px 12px;font-size:14px;font-family:inherit}
-.bar .label{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:var(--mut);margin:12px 0 6px}
-.clusters{display:flex;flex-wrap:wrap;gap:6px}
-.clusters button{min-height:34px;border-radius:6px;padding:5px 12px;font-size:13px;font-weight:700;background:var(--paper);border:1px solid var(--line);color:var(--ink);cursor:pointer;font-family:inherit}
-.clusters button .cnt{color:var(--mut);font-weight:400;margin-left:2px}
-.clusters button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
-.clusters button[aria-pressed="true"] .cnt{color:#fff;opacity:.8}
+#activeFilter{display:none;margin:8px 0 0}
+#activeFilter button{border:1px solid var(--acc);background:var(--callout);color:var(--acc);border-radius:6px;padding:3px 8px;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit}
 #count{color:var(--mut);font-size:12px;margin:8px 0 0}
+.tagpanel{display:none;margin-top:16px}
+.tagpanel.open{display:block}
+.tagrow{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:8px}
+.tagrow h3{margin:0 0 4px;font-size:15px;font-weight:800}
+.tagrow h3 .cnt{color:var(--mut);font-weight:400;font-size:13px;margin-left:4px}
+.tagrow p{margin:0;font-size:12px;color:var(--mut)}
+.tagrow .kws{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--acc);margin:6px 0 0}
+.tagrow .kws button{background:none;border:none;padding:0;margin-right:10px;font:inherit;color:var(--acc);cursor:pointer}
+.tagrow .kws button:hover{text-decoration:underline}
+.tagrow .go{margin-top:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;padding:5px 12px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit}
+.tagrow .go:hover{border-color:var(--acc);color:var(--acc)}
 .day{margin-top:20px}
 .day-head{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:12px}
 .day-head h2{margin:0;font-family:'IBM Plex Mono',monospace;font-size:19px;font-weight:600}
@@ -72,10 +82,15 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 </div>
 <div class="callout"><b>이번 흐름</b> — 1인칭 인간 영상으로 전신 동작을 배우는 논문이 늘고, G1 실로봇 검증이 대세. MuscleMan은 정격의 몇 배나 되는 중량물을 든다.</div>
 
+<div class="tabs" role="tablist">
+<button id="tab-briefing" role="tab" aria-selected="true">브리핑</button>
+<button id="tab-tags" role="tab" aria-selected="false">태그</button>
+</div>
+
+<div id="panel-briefing">
 <div class="bar">
 <input id="search" type="search" placeholder="검색 — 제목, 키워드, 내용으로 찾기" aria-label="검색">
-<p class="label">CLUSTER</p>
-<div class="clusters" id="clusters"></div>
+<p id="activeFilter"><button id="clearFilter" type="button"></button></p>
 <p id="count"></p>
 </div>
 
@@ -244,6 +259,8 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 <p class="foot">확인 중: Arcadian, OCLO — 2026-12-11 브리핑 페이지에 포함됨, arXiv ID 확인 중. 프리프린트는 peer review 전일 수 있다. 출처: Instagram @robotics.n.ai 중심, 비슷한 논문 소개 계정들.</p>
 </div>
 </div>
+<div class="tagpanel" id="panel-tags"></div>
+</div>
 <script>
 // 클러스터링: 논문은 클러스터 1개에만 속한다. data-cluster가 없는 카드는
 // 키워드로 자동 분류한다. 규칙 순서는 중요하다(위에서부터 먼저 매칭).
@@ -267,19 +284,50 @@ function clusterOf(card){
 }
 const cards=[...document.querySelectorAll('.card')];
 cards.forEach(c=>{ c.dataset.cluster=clusterOf(c); });
-const clustersEl=document.getElementById('clusters');
 const searchEl=document.getElementById('search');
 const countEl=document.getElementById('count');
 const noresult=document.getElementById('noresult');
-const counts={}; cards.forEach(c=>{ counts[c.dataset.cluster]=(counts[c.dataset.cluster]||0)+1; });
-clustersEl.innerHTML=CLUSTER_ORDER.filter(n=>counts[n]).map(n=>`<button data-cluster="${n}" aria-pressed="false">${n}<span class="cnt">${counts[n]}</span></button>`).join('');
+const activeFilterEl=document.getElementById('activeFilter');
+const clearFilterBtn=document.getElementById('clearFilter');
+const tabBriefing=document.getElementById('tab-briefing');
+const tabTags=document.getElementById('tab-tags');
+const panelBriefing=document.getElementById('panel-briefing');
+const panelTags=document.getElementById('panel-tags');
 let activeCluster=null;
-clustersEl.addEventListener('click',e=>{
-  const b=e.target.closest('button'); if(!b) return;
-  activeCluster=(activeCluster===b.dataset.cluster)?null:b.dataset.cluster;
-  clustersEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.cluster===activeCluster)));
-  apply();
+
+// 태그 탭: 클러스터별 섹션을 카드에서 자동 생성한다. 리스트가 늘어나도
+// 브리핑 화면은 그대로 두고, 태그 탭 안에서만 늘어난다.
+const counts={}; const kws={};
+cards.forEach(c=>{
+  const cl=c.dataset.cluster;
+  counts[cl]=(counts[cl]||0)+1;
+  (kws[cl]=kws[cl]||new Set());
+  c.dataset.tags.split(' ').forEach(t=>kws[cl].add(t));
 });
+panelTags.innerHTML=CLUSTER_ORDER.filter(n=>counts[n]).map(n=>{
+  const tags=[...kws[n]].sort((a,b)=>a.localeCompare(b,'ko'));
+  return `<section class="tagrow"><h3>${n}<span class="cnt">${counts[n]}편</span></h3><p>이 클러스터의 논문 ${counts[n]}편</p><p class="kws">${tags.map(t=>`<button data-kw="${t}">#${t}</button>`).join('')}</p><button class="go" data-cluster="${n}">${n} 논문 보기 →</button></section>`;
+}).join('');
+function showTab(which){
+  const briefing=which==='briefing';
+  tabBriefing.setAttribute('aria-selected',String(briefing));
+  tabTags.setAttribute('aria-selected',String(!briefing));
+  panelBriefing.style.display=briefing?'':'none';
+  panelTags.classList.toggle('open',!briefing);
+}
+tabBriefing.addEventListener('click',()=>showTab('briefing'));
+tabTags.addEventListener('click',()=>showTab('tags'));
+panelTags.addEventListener('click',e=>{
+  const go=e.target.closest('.go');
+  if(go){ setCluster(go.dataset.cluster); showTab('briefing'); return; }
+  const kw=e.target.closest('[data-kw]');
+  if(kw){ searchEl.value=kw.dataset.kw; showTab('briefing'); apply(); }
+});
+function setCluster(name){
+  activeCluster=(activeCluster===name)?null:name;
+  apply();
+}
+clearFilterBtn.addEventListener('click',()=>{ setCluster(activeCluster); });
 searchEl.addEventListener('input',apply);
 function apply(){
   const q=searchEl.value.trim().toLowerCase();
@@ -293,6 +341,12 @@ function apply(){
   });
   countEl.textContent=`${cards.length}편 중 ${shown}편`;
   noresult.style.display=shown?'none':'block';
+  if(activeCluster){
+    activeFilterEl.style.display='block';
+    clearFilterBtn.textContent=`필터: ${activeCluster} ×`;
+  } else {
+    activeFilterEl.style.display='none';
+  }
 }
 apply();
 </script>
