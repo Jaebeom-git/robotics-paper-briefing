@@ -1,0 +1,25 @@
+{
+ "date": "2026-11-25",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "toward-agentic-robotics",
+   "title": "Toward Agentic Robotics — 에이전틱 로보틱스 하네스 대규모 연구",
+   "date": "2026-11-25",
+   "arxiv": "2611.34778",
+   "cluster": "에이전트",
+   "tags": [
+    "에이전틱로보틱스",
+    "하네스",
+    "VLM",
+    "VLA"
+   ],
+   "summary": "47만+ 롤아웃 대규모 <mark>하네스 설계 연구</mark>, 참조 레시피 X-Harness가 동결 정책을 최대 <span class='fig'>+42.8점</span> 끌어올림",
+   "image": "https://arxiv.org/html/2611.34778v1/fig_improve.png",
+   "project": null,
+   "code": "https://github.com/google-research/x-as-policies",
+   "citations": null,
+   "stars": 106
+  }
+ ]
+}

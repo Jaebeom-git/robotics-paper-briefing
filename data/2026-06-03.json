@@ -1,0 +1,25 @@
+{
+ "date": "2026-06-03",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "grail",
+   "title": "GRAIL — 월드모델로 합성한 로코매니퓰레이션 데이터",
+   "date": "2026-06-03",
+   "arxiv": "2606.05160",
+   "cluster": "월드모델",
+   "tags": [
+    "월드모델",
+    "전신제어",
+    "데이터합성",
+    "G1"
+   ],
+   "summary": "비디오 월드모델을 3D 장면에 접지해 3.5만 개 동작을 합성하고 실 G1으로 <mark>물건 집기</mark>에 성공한다. 집기 <span class='fig'>84%</span> · 계단 오르기 90%",
+   "image": "https://research.nvidia.com/labs/dair/grail/static/images/paper/hoi_generation.jpeg",
+   "project": "https://research.nvidia.com/labs/dair/grail/",
+   "code": "https://github.com/NVlabs/GRAIL",
+   "citations": null,
+   "stars": 656
+  }
+ ]
+}

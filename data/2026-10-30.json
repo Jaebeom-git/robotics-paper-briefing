@@ -1,0 +1,25 @@
+{
+ "date": "2026-10-30",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "movens-zero",
+   "title": "Movens-Zero — 휴먼 비디오로 만든 모션 파운데이션",
+   "date": "2026-10-30",
+   "arxiv": "2610.41877",
+   "cluster": "전신제어",
+   "tags": [
+    "모션파운데이션",
+    "멀티모달",
+    "휴먼비디오",
+    "G1"
+   ],
+   "summary": "1,500만 휴먼 동작·1만 시간+ 데이터로 만든 <mark>모션 파운데이션 모델</mark>, 텍스트 검색 R@3 <span class='fig'>12.72%→62.57%</span>",
+   "image": "https://movens-zero.github.io/media/figures/intro_v2.webp?v=paper7b9489e",
+   "project": "https://movens-zero.github.io",
+   "code": "https://github.com/wendell0218/Movens-Zero",
+   "citations": null,
+   "stars": 42
+  }
+ ]
+}

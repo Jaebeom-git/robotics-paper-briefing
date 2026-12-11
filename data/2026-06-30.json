@@ -1,0 +1,25 @@
+{
+ "date": "2026-06-30",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "aspire",
+   "title": "ASPIRE — 에이전트가 스스로 쌓는 스킬 라이브러리",
+   "date": "2026-06-30",
+   "arxiv": "2607.00272",
+   "cluster": "에이전트",
+   "tags": [
+    "에이전틱스킬",
+    "코드정책",
+    "스킬라이브러리",
+    "LIBERO"
+   ],
+   "summary": "코딩 에이전트가 로봇 프로그램을 스스로 디버깅하며 <mark>스킬 라이브러리</mark>를 쌓아 LIBERO-Pro 80개 태스크 평균 <span class='fig'>99%</span> 달성",
+   "image": "https://research.nvidia.com/labs/gear/aspire/assets/figures/method/how_aspire_works.png?v=2",
+   "project": "https://research.nvidia.com/labs/gear/aspire/",
+   "code": "https://github.com/NVlabs/ASPIRE",
+   "citations": null,
+   "stars": 1130
+  }
+ ]
+}

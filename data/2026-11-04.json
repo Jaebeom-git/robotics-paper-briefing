@@ -1,0 +1,25 @@
+{
+ "date": "2026-11-04",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "halo",
+   "title": "HALO — 시뮬레이션만으로 배우는 지각 전신운동",
+   "date": "2026-11-04",
+   "arxiv": "2611.06908",
+   "cluster": "전신제어",
+   "tags": [
+    "지각운동",
+    "시뮬레이션학습",
+    "제로샷전이",
+    "G1"
+   ],
+   "summary": "1,000개 가상 가정에서 합성한 데이터만으로 학습해 미지의 실환경 6곳 360회 시도에서 <span class='fig'>91%</span> <mark>성공</mark>",
+   "image": "https://apple-aiml-research.github.io/ml-halo/assets/fig-stack.webp",
+   "project": "https://apple-aiml-research.github.io/ml-halo/",
+   "code": "https://github.com/apple-aiml-research/ml-halo",
+   "citations": null,
+   "stars": 565
+  }
+ ]
+}

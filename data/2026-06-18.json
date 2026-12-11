@@ -1,0 +1,25 @@
+{
+ "date": "2026-06-18",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "enpire",
+   "title": "ENPIRE — 코딩 에이전트의 실세계 정책 자기개선",
+   "date": "2026-06-18",
+   "arxiv": "2606.19980",
+   "cluster": "에이전트",
+   "tags": [
+    "코딩에이전트",
+    "자기개선",
+    "실세계정책",
+    "물리적피드백"
+   ],
+   "summary": "코딩 에이전트 팀이 자동 리셋·검증 루프로 실세계 정책을 자율 개선해 <mark>정교 조작</mark> 태스크 성공률 <span class='fig'>99%(pass@8)</span> 달성",
+   "image": "https://research.nvidia.com/labs/gear/enpire/robot_farm.min.jpg",
+   "project": "https://research.nvidia.com/labs/gear/enpire",
+   "code": null,
+   "citations": null,
+   "stars": null
+  }
+ ]
+}

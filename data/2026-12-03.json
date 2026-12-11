@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-03",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "agentic-data-curation",
+   "title": "Agentic Data Curation — 코딩 에이전트의 데이터 큐레이션",
+   "date": "2026-12-03",
+   "arxiv": "2612.06252",
+   "cluster": "에이전트",
+   "tags": [
+    "코딩에이전트",
+    "데이터큐레이션",
+    "Sim-to-real",
+    "교사학생격차"
+   ],
+   "summary": "코딩 에이전트가 <mark>데이터 생성 코드</mark>를 직접 고쳐 11개 태스크 평균 성공률 <span class='fig'>34.5%→98.0%</span> 달성, 실로봇 제로샷 전이",
+   "image": "https://arxiv.org/html/2612.06252v1/fig1_teaser_v35.png",
+   "project": "https://xinyuezhu.com/agentic-data-curation/",
+   "code": "https://github.com/XinyueZhuXY/agentic-data-curation",
+   "citations": null,
+   "stars": 50
+  }
+ ]
+}

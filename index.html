@@ -289,7 +289,7 @@ async function load(){
   try{
     const idx=await (await fetch('data/index.json')).json();
     document.getElementById('totalCount').textContent=idx.total;
-    document.getElementById('briefCount').textContent=idx.dates.length;
+    document.getElementById('briefCount').textContent=idx.briefings ?? idx.dates.length;
     document.getElementById('flowText').textContent=idx.flow;
     document.getElementById('footText').textContent=(idx.pending&&idx.pending.length?`확인 중: ${idx.pending.join(', ')} — arXiv ID 확인 중. `:'')+'프리프린트는 peer review 전일 수 있다. 출처: Instagram @robotics.n.ai 중심, 비슷한 논문 소개 계정들.';
     const daysEl=document.getElementById('days');

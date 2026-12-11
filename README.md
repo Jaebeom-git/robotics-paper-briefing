@@ -32,4 +32,4 @@
 
 ## 🗓️ 최근 브리핑
 
-- **2026-12-11** — WE-Dream, EMBODY, HumiAct, CURRY, DexIC, MuscleMan, ADLIB, BodyHarness, Social Humanoid, RISE, ViT-H, AgentMimic, Humanoid World
+- **2026-12-11** — WE-Dream, EMBODY, HumiAct, CURRY, DexIC, MuscleMan, ADLIB, BodyHarness, Social Humanoid, RISE, ViT-H, AgentMimic, Humanoid World (13편) + 지난 6개월 추기 10편 (GRAIL, ENPIRE, ASPIRE, RoboTTT, CLIFT, SuperMimic, Movens-Zero, HALO, Toward Agentic Robotics, Agentic Data Curation)

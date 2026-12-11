@@ -1,0 +1,25 @@
+{
+ "date": "2026-10-20",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "supermimic",
+   "title": "SuperMimic — 월드모델로 배우는 전신제어",
+   "date": "2026-10-20",
+   "arxiv": "2610.28480",
+   "cluster": "월드모델",
+   "tags": [
+    "월드모델",
+    "전신제어",
+    "모션트래킹",
+    "G1"
+   ],
+   "summary": "미분가능 월드모델 하나로 전신제어기를 학습해 GPU 1개·3시간 만에 <span class='fig'>129,514개 동작</span> 중 <mark>실패 0건</mark> 달성",
+   "image": "https://supermimic.github.io/media/demo/demo_poster_F5F5F7.jpg",
+   "project": "https://supermimic.github.io",
+   "code": "https://github.com/HybridRobotics/supermimic",
+   "citations": null,
+   "stars": 2355
+  }
+ ]
+}

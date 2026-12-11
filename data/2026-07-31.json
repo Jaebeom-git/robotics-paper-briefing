@@ -1,0 +1,25 @@
+{
+ "date": "2026-07-31",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "clift",
+   "title": "CLIFT — 폐쇄형 VLA를 열지 않고 미세조정",
+   "date": "2026-07-31",
+   "arxiv": "2607.29172",
+   "cluster": "전이",
+   "tags": [
+    "VLA미세조정",
+    "폐쇄형모델",
+    "폐루프학습",
+    "G1"
+   ],
+   "summary": "폐쇄형 Gemini Robotics를 SFT API만으로 <mark>폐루프 미세조정</mark>해 G1 3개 태스크 성공률 <span class='fig'>93→100%</span> 달성",
+   "image": "https://thomaschen98.github.io/clift/static/images/teaser.png",
+   "project": "https://thomaschen98.github.io/clift/",
+   "code": null,
+   "citations": null,
+   "stars": null
+  }
+ ]
+}
