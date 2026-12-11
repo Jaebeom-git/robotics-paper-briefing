@@ -1,0 +1,24 @@
+{
+ "date": "2026-10-21",
+ "note": "2026-12-11 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2610.30061",
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-10-21",
+   "id": "rise",
+   "image": "https://osheraz.github.io/RISE/assets/rise_teaser_poster.jpg",
+   "project": "https://osheraz.github.io/RISE/",
+   "summary": "테스트 시점에 모션을 조향해 <mark>지각 기반 낙상 회복</mark>을 수행한다. 시뮬레이션 회복률 <span class='fig'>93.0%</span>",
+   "tags": [
+    "낙상회복",
+    "모션스티어링",
+    "지각"
+   ],
+   "title": "RISE — 지각 기반 휴머노이드 낙상 회복 스티어링",
+   "citations": null,
+   "stars": null
+  }
+ ]
+}

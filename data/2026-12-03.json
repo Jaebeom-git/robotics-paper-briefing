@@ -3,6 +3,24 @@
  "note": "추기",
  "papers": [
   {
+   "arxiv": "2612.05833",
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-03",
+   "id": "adlib",
+   "image": "https://dnjsxor999.github.io/Agentic-Motion-Adaptation/static/images/og.png",
+   "project": "https://dnjsxor999.github.io/Agentic-Motion-Adaptation/",
+   "summary": "언어 에이전트가 동작을 고르고, 빠른 결정 모델이 장면 변화에 맞춰 동작을 <mark>조용히 수정</mark>한다. 동적 태스크 <span class='fig'>80.7%</span>",
+   "tags": [
+    "에이전틱모션",
+    "동적장면",
+    "재계획"
+   ],
+   "title": "ADLIB — 장면 변화에 맞춰 동작을 조용히 고치는 에이전트",
+   "citations": null,
+   "stars": null
+  },
+  {
    "id": "agentic-data-curation",
    "title": "Agentic Data Curation — 코딩 에이전트의 데이터 큐레이션",
    "date": "2026-12-03",

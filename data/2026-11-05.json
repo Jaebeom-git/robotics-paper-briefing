@@ -1,0 +1,24 @@
+{
+ "date": "2026-11-05",
+ "note": "2026-12-11 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2611.08407",
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-11-05",
+   "id": "social-humanoid",
+   "image": "https://von31.github.io/social-humanoid/assets/images/system_overview.png",
+   "project": "https://von31.github.io/social-humanoid/",
+   "summary": "악수, 하이파이브, 포옹 같은 <mark>사회적으로 반응하는 전신 상호작용</mark>. <span class='fig'>260시간</span> 상호작용 벤치마크",
+   "tags": [
+    "사회적상호작용",
+    "전신제어",
+    "벤치마크"
+   ],
+   "title": "Social Humanoid — 악수·하이파이브·포옹하는 사회적 휴머노이드",
+   "citations": null,
+   "stars": null
+  }
+ ]
+}

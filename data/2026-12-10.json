@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-10",
+ "note": "2026-12-11 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.16041",
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-10",
+   "id": "bodyharness",
+   "image": "https://arxiv.org/html/2612.16041v1/figures/figure-1-realrobot.png",
+   "project": null,
+   "summary": "사전학습된 VLM과 효율적으로 학습한 <mark>모터 전문가</mark>를 결합한다. 시뮬레이션 <span class='fig'>96.7%</span>, 실세계 <span class='fig'>85%</span>",
+   "tags": [
+    "VLM",
+    "모터전문가",
+    "전신제어"
+   ],
+   "title": "BodyHarness — VLM + 모터 전문가로 배우는 전신 제어",
+   "citations": null,
+   "stars": null
+  }
+ ]
+}

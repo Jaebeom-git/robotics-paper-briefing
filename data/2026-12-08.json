@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-08",
+ "note": "2026-12-11 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.12289",
+   "cluster": "전이",
+   "code": "https://github.com/jasoon-chen/AgentMimic",
+   "date": "2026-12-08",
+   "id": "agentmimic",
+   "image": "https://agentmimic.github.io/static/images/hero/hero_og.webp",
+   "project": "https://agentmimic.github.io/",
+   "summary": "그래디언트 학습 없이 에이전틱 가중치 편집으로 G1 전신 추적 정책을 더 큰 <mark>H2로 전이</mark>한다.",
+   "tags": [
+    "정책전이",
+    "가중치편집",
+    "G1",
+    "H2"
+   ],
+   "title": "AgentMimic — G1 정책을 H2로 옮기는 에이전틱 가중치 편집",
+   "citations": null,
+   "stars": 29
+  }
+ ]
+}

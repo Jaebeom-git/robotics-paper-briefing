@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-07",
+ "note": "2026-12-11 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.10741",
+   "cluster": "월드모델",
+   "code": "https://github.com/YueWangWE/WE-Dream",
+   "date": "2026-12-07",
+   "id": "we-dream",
+   "image": "https://yuewangwe.github.io/WE-Dream/assets/social/homepage-3a3ff0444ede.jpg",
+   "project": "https://yuewangwe.github.io/WE-Dream/",
+   "summary": "인간 시점 영상만으로 <mark>전신 동작</mark>을 배우는 16B 월드-액션 모델. 실로봇 성공률 <span class='fig'>90.0%</span>",
+   "tags": [
+    "월드모델",
+    "전신제어",
+    "인간영상",
+    "일반화"
+   ],
+   "title": "WE-Dream — 사람 영상 1만 시간으로 배우는 휴머노이드",
+   "citations": null,
+   "stars": 22
+  },
+  {
+   "arxiv": "2612.10702",
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-07",
+   "id": "embody",
+   "image": "https://arxiv.org/html/2612.10702v1/teaser.png",
+   "project": null,
+   "summary": "1인칭 영상 하나만으로 강체·관절 물체까지 <mark>전신 로코-매니퓰레이션</mark>을 생성한다.",
+   "tags": [
+    "1인칭영상",
+    "전신제어",
+    "인간영상"
+   ],
+   "title": "EMBODY — 1인칭 영상 하나로 전신 로코-매니퓰레이션",
+   "citations": null,
+   "stars": null
+  },
+  {
+   "arxiv": "2612.10181",
+   "cluster": "조작",
+   "code": null,
+   "date": "2026-12-07",
+   "id": "muscleman",
+   "image": "https://muscleman-robot.github.io/static/img/posters/hw_barbell.jpg",
+   "project": "https://muscleman-robot.github.io/",
+   "summary": "제약 인식 전신 제어로 개조 없는 Unitree G1이 <mark>무거운 물체</mark>를 들어 올리고 운반한다. <span class='fig'>20.4kg</span> 바벨 클린 앤 저크",
+   "tags": [
+    "중량물",
+    "전신제어",
+    "G1",
+    "제약인식"
+   ],
+   "title": "MuscleMan — 중량물을 다루는 전신 덱스터러스 로코-매니퓰레이션",
+   "citations": null,
+   "stars": null
+  },
+  {
+   "arxiv": "2612.11498",
+   "cluster": "벤치마크",
+   "code": null,
+   "date": "2026-12-07",
+   "id": "humanoid-world",
+   "image": "https://humanoidworld.github.io/assets/figs/first.jpg",
+   "project": "https://humanoidworld.github.io/",
+   "summary": "50개 실제 실내 장면을 재구성한 <mark>Sim-to-real 벤치마크</mark>. <span class='fig'>50개 장면, 약 1,000개 에셋, 100개 태스크</span>",
+   "tags": [
+    "Sim-to-real",
+    "벤치마크",
+    "실내장면"
+   ],
+   "title": "Humanoid World — Sim-to-real 벤치마크",
+   "citations": null,
+   "stars": null
+  }
+ ]
+}

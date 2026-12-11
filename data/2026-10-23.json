@@ -1,0 +1,24 @@
+{
+ "date": "2026-10-23",
+ "note": "2026-12-11 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2610.32966",
+   "cluster": "월드모델",
+   "code": "https://github.com/awfuact/vit-h",
+   "date": "2026-10-23",
+   "id": "vit-h",
+   "image": "https://awfuact.github.io/vit-h/static/images/teaser.png",
+   "project": "https://awfuact.github.io/vit-h/",
+   "summary": "재구성·리타게팅을 거치지 않고 생성 비디오를 <mark>휴머노이드 제어</mark>로 직접 바꾼다. 오프라인 추적 <span class='fig'>80.0%</span>",
+   "tags": [
+    "비디오투제어",
+    "생성모델",
+    "텔레오퍼레이션"
+   ],
+   "title": "ViT-H — 비디오를 휴머노이드 제어로 직접 바꾸는 생성 모델",
+   "citations": null,
+   "stars": 0
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-01",
+ "note": "2026-12-11 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.01123",
+   "cluster": "조작",
+   "code": null,
+   "date": "2026-12-01",
+   "id": "dexic",
+   "image": "https://ldt29.github.io/DexIC/posters/h2-nine-objects.jpg",
+   "project": "https://ldt29.github.io/DexIC/",
+   "summary": "미분 가능한 손가락-물체 월드모델 제어와 LLM이 만든 <mark>스킬 합성</mark>으로 다지 리프팅을 수행한다. 완료율 <span class='fig'>21.9% → 87.5%</span>",
+   "tags": [
+    "덱스터러스핸드",
+    "월드모델",
+    "스킬합성"
+   ],
+   "title": "DexIC — 미분 가능한 손가락-물체 월드모델 제어",
+   "citations": null,
+   "stars": null
+  }
+ ]
+}
