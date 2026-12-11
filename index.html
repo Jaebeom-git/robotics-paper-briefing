@@ -8,49 +8,47 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef2f5;--paper:#fbfcfd;--ink:#14202b;--mut:#5b6b78;--line:#d5dee6;--acc:#e4572e;--teal:#0e7c7b;--blue:#2456a6;--vio:#6c4ab0;--chip:#e7edf2;--mark:#ffe3d3}
+:root{--bg:#f2f2f2;--paper:#ffffff;--ink:#2e3338;--mut:#737373;--line:#e2e2e2;--acc:#7c3aed;--chip:#f0f0f0;--mark:#ede9fe;--callout:#f5f3ff}
 *{box-sizing:border-box}
-body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-.mono{font-family:'IBM Plex Mono',monospace}
-.wrap{max-width:1080px;margin:0 auto;padding:22px 20px 56px}
-.top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:14px}
-.top h1{margin:0;font-size:clamp(26px,4.5vw,40px);font-weight:900;letter-spacing:-.03em}
-.top .total{font-size:14px;font-weight:700;color:var(--mut);white-space:nowrap}
-.top .total b{color:var(--acc);font-size:18px}
-.flow{background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 16px;font-size:14.5px;margin-top:14px}
-.flow b{color:var(--acc)}
+body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 20px 56px}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:0 0 6px}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.top h1{margin:0;font-size:clamp(26px,4.5vw,38px);font-weight:900;letter-spacing:-.03em}
+.top .total{font-size:13px;color:var(--mut);white-space:nowrap}
+.top .total b{color:var(--acc);font-size:17px}
+.callout{border-left:3px solid var(--acc);background:var(--callout);border-radius:0 8px 8px 0;padding:10px 14px;font-size:14.5px;margin-top:16px}
+.callout b{color:var(--acc)}
 .bar{position:sticky;top:0;background:var(--bg);padding:12px 0 10px;z-index:5}
-.bar input{flex:1;min-width:170px;min-height:38px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:6px 14px;font-size:14px;font-family:inherit}
-.bar .row{display:flex;gap:8px;align-items:center}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.chips button{min-height:38px;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;background:var(--paper);border:1px solid var(--line);color:var(--ink);cursor:pointer;font-family:inherit}
-.chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-#count{color:var(--mut);font-size:13px;margin:6px 0 0}
+.bar input{width:100%;min-height:38px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:6px 12px;font-size:14px;font-family:inherit}
+.bar .label{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:var(--mut);margin:12px 0 6px}
+.clusters{display:flex;flex-wrap:wrap;gap:6px}
+.clusters button{min-height:34px;border-radius:6px;padding:5px 12px;font-size:13px;font-weight:700;background:var(--paper);border:1px solid var(--line);color:var(--ink);cursor:pointer;font-family:inherit}
+.clusters button .cnt{color:var(--mut);font-weight:400;margin-left:2px}
+.clusters button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.clusters button[aria-pressed="true"] .cnt{color:#fff;opacity:.8}
+#count{color:var(--mut);font-size:12px;margin:8px 0 0}
 .day{margin-top:20px}
-.day-head{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:12px}
-.day-head h2{margin:0;font-family:'IBM Plex Mono',monospace;font-size:20px;font-weight:900}
-.day-head .n{color:var(--acc);font-weight:800;font-size:14px}
-.day-head .note{margin-left:auto;font-size:13px;color:var(--mut)}
+.day-head{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:12px}
+.day-head h2{margin:0;font-family:'IBM Plex Mono',monospace;font-size:19px;font-weight:600}
+.day-head .n{color:var(--acc);font-weight:700;font-size:13px}
+.day-head .note{margin-left:auto;font-size:12px;color:var(--mut)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:0 0 14px;overflow:hidden;display:flex;flex-direction:column}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:0 0 14px;overflow:hidden;display:flex;flex-direction:column}
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--chip)}
 .card .body{padding:14px 16px 0;display:flex;flex-direction:column;gap:7px;flex:1}
-.meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--mut);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.tag{border-radius:999px;padding:2px 9px;font-weight:800;font-size:12px;background:var(--chip);color:var(--ink)}
-.tag.acc{color:var(--acc)}
-.tag.blue{color:var(--blue)}
-.tag.vio{color:var(--vio)}
-.tag.teal{color:var(--teal)}
-.card h3{margin:0;font-size:20px;font-weight:900;letter-spacing:-.02em;line-height:1.35}
+.meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--mut)}
+.cluster{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:var(--acc);font-weight:600}
+.card h3{margin:0;font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1.35}
 .one{font-size:15px;margin:0}
 .one mark{background:var(--mark);font-weight:800;padding:0 3px;border-radius:3px}
 .fig{font-weight:900;font-size:17px;color:var(--acc);white-space:nowrap}
-.kw{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
-.kw li{font-size:12px;font-weight:700;color:var(--mut);background:var(--chip);border-radius:999px;padding:2px 9px}
+.kw{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--acc);margin:0}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:7px}
-.links a{min-height:36px;display:inline-flex;align-items:center;padding:5px 13px;border-radius:999px;border:1.5px solid var(--ink);font-weight:800;font-size:13.5px;color:var(--ink);text-decoration:none}
-.links a:hover{opacity:.85}
+.links a{min-height:36px;display:inline-flex;align-items:center;padding:5px 13px;border-radius:6px;border:1px solid var(--line);font-weight:700;font-size:13.5px;color:var(--ink);text-decoration:none}
+.links a:hover{border-color:var(--acc);color:var(--acc)}
 .links a.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+.links a.primary:hover{opacity:.9;color:#fff}
 .nolink{font-size:12.5px;color:var(--mut);align-self:center}
 #noresult{display:none;color:var(--mut);padding:24px 0}
 .foot{color:var(--mut);font-size:12px;margin-top:28px}
@@ -61,21 +59,23 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
   .bar{position:static}
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#0d141b;--paper:#151f29;--ink:#e8eff5;--mut:#93a3b0;--line:#2a3a48;--acc:#ff7a4d;--teal:#3ec6c0;--blue:#7aa7ff;--vio:#b79cff;--chip:#1e2b38;--mark:#4a2c1e}
+  :root{--bg:#1e1e1e;--paper:#262626;--ink:#dcddde;--mut:#9a9a9a;--line:#3a3a3a;--acc:#a882ff;--chip:#2f2f2f;--mark:#3b2d5e;--callout:#2b2438}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
+<p class="eyebrow">Robotics · Humanoid — Daily Briefing</p>
 <div class="top">
 <h1>로봇·휴머노이드 논문 브리핑</h1>
 <span class="total">누적 <b>13</b>편 · 브리핑 1회</span>
 </div>
-<div class="flow"><b>이번 흐름</b> — 1인칭 인간 영상으로 전신 동작을 배우는 논문이 늘고, G1 실로봇 검증이 대세. MuscleMan은 정격의 몇 배나 되는 중량물을 든다.</div>
+<div class="callout"><b>이번 흐름</b> — 1인칭 인간 영상으로 전신 동작을 배우는 논문이 늘고, G1 실로봇 검증이 대세. MuscleMan은 정격의 몇 배나 되는 중량물을 든다.</div>
 
 <div class="bar">
-<div class="row"><input id="search" type="search" placeholder="검색 — 제목, 키워드, 내용으로 찾기" aria-label="검색"></div>
-<div class="chips" id="chips"></div>
+<input id="search" type="search" placeholder="검색 — 제목, 키워드, 내용으로 찾기" aria-label="검색">
+<p class="label">CLUSTER</p>
+<div class="clusters" id="clusters"></div>
 <p id="count"></p>
 </div>
 
@@ -83,145 +83,158 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 <div class="day-head"><h2>2026.12.11</h2><span class="n">13편</span><span class="note">첫 브리핑 · arXiv cs.RO</span></div>
 <div class="grid" id="grid">
 
-<article class="card" data-tags="월드모델 전신제어 인간영상 일반화" data-search="WE-Dream 사람 영상 1만 시간으로 배우는 휴머노이드 월드모델 전신제어 인간영상 일반화 16B 월드-액션 모델 90.0%">
+<article class="card" data-cluster="월드모델" data-tags="월드모델 전신제어 인간영상 일반화" data-search="WE-Dream 사람 영상 1만 시간으로 배우는 휴머노이드 월드모델 전신제어 인간영상 일반화 16B 월드-액션 모델 90.0%">
 <img src="https://yuewangwe.github.io/WE-Dream/assets/social/homepage-3a3ff0444ede.jpg" alt="WE-Dream 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag blue">기반모델</span><span>12.07 · arXiv:2612.10741</span></div>
+<div class="meta">12.07 · arXiv:2612.10741</div>
+<span class="cluster">월드모델</span>
 <h3>WE-Dream — 사람 영상 1만 시간으로 배우는 휴머노이드</h3>
 <p class="one">인간 시점 영상만으로 <mark>전신 동작</mark>을 배우는 16B 월드-액션 모델. 실로봇 성공률 <span class="fig">90.0%</span></p>
-<ul class="kw"><li>#월드모델</li><li>#전신제어</li><li>#인간영상</li><li>#일반화</li></ul>
+<p class="kw">#월드모델 #전신제어 #인간영상 #일반화</p>
 <div class="links"><a class="primary" href="https://yuewangwe.github.io/WE-Dream/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.10741">arXiv ↗</a><a href="https://github.com/YueWangWE/WE-Dream">코드 ↗</a></div>
 </div>
 </article>
 
-<article class="card" data-tags="1인칭영상 전신제어 로코매니퓰레이션" data-search="EMBODY 1인칭 영상 하나로 전신 로코-매니퓰레이션 1인칭영상 전신제어 로코매니퓰레이션">
+<article class="card" data-cluster="전신제어" data-tags="1인칭영상 전신제어 인간영상" data-search="EMBODY 1인칭 영상 하나로 전신 로코-매니퓰레이션 1인칭영상 전신제어 인간영상">
 <img src="https://arxiv.org/html/2612.10702v1/teaser.png" alt="EMBODY 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag acc">전신제어</span><span>12.07 · arXiv:2612.10702</span></div>
+<div class="meta">12.07 · arXiv:2612.10702</div>
+<span class="cluster">전신제어</span>
 <h3>EMBODY — 1인칭 영상 하나로 전신 로코-매니퓰레이션</h3>
 <p class="one">1인칭 영상 하나만으로 강체·관절 물체까지 <mark>전신 로코-매니퓰레이션</mark>을 생성한다.</p>
-<ul class="kw"><li>#1인칭영상</li><li>#전신제어</li><li>#로코매니퓰레이션</li></ul>
+<p class="kw">#1인칭영상 #전신제어 #인간영상</p>
 <div class="links"><a href="https://arxiv.org/abs/2612.10702">arXiv ↗</a><span class="nolink">프로젝트 페이지 확인 안 됨</span></div>
 </div>
 </article>
 
-<article class="card" data-tags="전신제어 내비게이션 VLA GR00T" data-search="HumiAct 내비게이션과 조작을 분리하지 않는 전신 제어 전신제어 내비게이션 VLA GR00T LLM 플래너">
+<article class="card" data-cluster="에이전트" data-tags="전신제어 내비게이션 VLA GR00T" data-search="HumiAct 내비게이션과 조작을 분리하지 않는 전신 제어 전신제어 내비게이션 VLA GR00T LLM 플래너">
 <img src="https://arxiv.org/html/2611.37799v1/HumiAct_Fig1.png" alt="HumiAct 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag vio">에이전트</span><span>11.27 · arXiv:2611.37799</span></div>
+<div class="meta">11.27 · arXiv:2611.37799</div>
+<span class="cluster">에이전트</span>
 <h3>HumiAct — 내비게이션과 조작을 분리하지 않는 전신 제어</h3>
 <p class="one">LLM 플래너 + 공유 VLA + 전신 컨트롤러로 <mark>내비게이션과 조작</mark>을 통합한다.</p>
-<ul class="kw"><li>#전신제어</li><li>#내비게이션</li><li>#VLA</li><li>#GR00T</li></ul>
+<p class="kw">#전신제어 #내비게이션 #VLA #GR00T</p>
 <div class="links"><a href="https://arxiv.org/abs/2611.37799">arXiv ↗</a><span class="nolink">프로젝트 페이지 확인 안 됨</span></div>
 </div>
 </article>
 
-<article class="card" data-tags="잔차보정 시점조건 G1 50Hz" data-search="CURRY 안정적인 기본 정책 위의 시점 조건 잔차 보정 잔차보정 시점조건 G1 50Hz 농구">
+<article class="card" data-cluster="전신제어" data-tags="잔차보정 시점조건 G1 50Hz" data-search="CURRY 안정적인 기본 정책 위의 시점 조건 잔차 보정 잔차보정 시점조건 G1 50Hz 농구">
 <img src="https://terryzhang30.github.io/curry/static/images/real-basketball-highlights.webp" alt="CURRY 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag acc">전신제어</span><span>12.04 · arXiv:2612.06923</span></div>
+<div class="meta">12.04 · arXiv:2612.06923</div>
+<span class="cluster">전신제어</span>
 <h3>CURRY — 안정적인 기본 정책 위의 시점 조건 잔차 보정</h3>
 <p class="one">안정적인 고유수용성 기본 정책 위에 시점 조건 <mark>잔차 보정</mark>을 얹어 <span class="fig">50Hz</span>로 동작한다.</p>
-<ul class="kw"><li>#잔차보정</li><li>#시점조건</li><li>#G1</li><li>#50Hz</li></ul>
+<p class="kw">#잔차보정 #시점조건 #G1 #50Hz</p>
 <div class="links"><a class="primary" href="https://terryzhang30.github.io/curry/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.06923">arXiv ↗</a></div>
 </div>
 </article>
 
-<article class="card" data-tags="덱스터러스핸드 월드모델 스킬합성" data-search="DexIC 미분 가능한 손가락-물체 월드모델 제어 덱스터러스핸드 월드모델 스킬합성 21.9% 87.5%">
+<article class="card" data-cluster="조작" data-tags="덱스터러스핸드 월드모델 스킬합성" data-search="DexIC 미분 가능한 손가락-물체 월드모델 제어 덱스터러스핸드 월드모델 스킬합성 21.9% 87.5%">
 <img src="https://ldt29.github.io/DexIC/posters/h2-nine-objects.jpg" alt="DexIC 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag acc">전신제어</span><span>12.01 · arXiv:2612.01123</span></div>
+<div class="meta">12.01 · arXiv:2612.01123</div>
+<span class="cluster">조작</span>
 <h3>DexIC — 미분 가능한 손가락-물체 월드모델 제어</h3>
 <p class="one">미분 가능한 손가락-물체 월드모델 제어와 LLM이 만든 <mark>스킬 합성</mark>으로 다지 리프팅을 수행한다. 완료율 <span class="fig">21.9% → 87.5%</span></p>
-<ul class="kw"><li>#덱스터러스핸드</li><li>#월드모델</li><li>#스킬합성</li></ul>
+<p class="kw">#덱스터러스핸드 #월드모델 #스킬합성</p>
 <div class="links"><a class="primary" href="https://ldt29.github.io/DexIC/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.01123">arXiv ↗</a></div>
 </div>
 </article>
 
-<article class="card" data-tags="중량물 전신조작 G1 제약인식" data-search="MuscleMan 중량물을 다루는 전신 덱스터러스 로코-매니퓰레이션 중량물 전신조작 G1 제약인식 20.4kg 바벨">
+<article class="card" data-cluster="조작" data-tags="중량물 전신제어 G1 제약인식" data-search="MuscleMan 중량물을 다루는 전신 덱스터러스 로코-매니퓰레이션 중량물 전신조작 G1 제약인식 20.4kg 바벨">
 <img src="https://muscleman-robot.github.io/static/img/posters/teaser_16x9.jpg?v=11" alt="MuscleMan 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag acc">전신제어</span><span>12.07 · arXiv:2612.10181</span></div>
+<div class="meta">12.07 · arXiv:2612.10181</div>
+<span class="cluster">조작</span>
 <h3>MuscleMan — 중량물을 다루는 전신 덱스터러스 로코-매니퓰레이션</h3>
 <p class="one">제약 인식 전신 제어로 개조 없는 Unitree G1이 <mark>무거운 물체</mark>를 들어 올리고 운반한다. <span class="fig">20.4kg</span> 바벨 클린 앤 저크</p>
-<ul class="kw"><li>#중량물</li><li>#전신조작</li><li>#G1</li><li>#제약인식</li></ul>
+<p class="kw">#중량물 #전신제어 #G1 #제약인식</p>
 <div class="links"><a class="primary" href="https://muscleman-robot.github.io/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.10181">arXiv ↗</a></div>
 </div>
 </article>
 
-<article class="card" data-tags="에이전틱모션 동적장면 재계획" data-search="ADLIB 장면 변화에 맞춰 동작을 조용히 고치는 에이전트 에이전틱모션 동적장면 재계획 80.7%">
+<article class="card" data-cluster="에이전트" data-tags="에이전틱모션 동적장면 재계획" data-search="ADLIB 장면 변화에 맞춰 동작을 조용히 고치는 에이전트 에이전틱모션 동적장면 재계획 80.7%">
 <img src="https://dnjsxor999.github.io/Agentic-Motion-Adaptation/static/images/og.png" alt="ADLIB 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag vio">에이전트</span><span>12.03 · arXiv:2612.05833</span></div>
+<div class="meta">12.03 · arXiv:2612.05833</div>
+<span class="cluster">에이전트</span>
 <h3>ADLIB — 장면 변화에 맞춰 동작을 조용히 고치는 에이전트</h3>
 <p class="one">언어 에이전트가 동작을 고르고, 빠른 결정 모델이 장면 변화에 맞춰 동작을 <mark>조용히 수정</mark>한다. 동적 태스크 <span class="fig">80.7%</span></p>
-<ul class="kw"><li>#에이전틱모션</li><li>#동적장면</li><li>#재계획</li></ul>
+<p class="kw">#에이전틱모션 #동적장면 #재계획</p>
 <div class="links"><a class="primary" href="https://dnjsxor999.github.io/Agentic-Motion-Adaptation/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.05833">arXiv ↗</a></div>
 </div>
 </article>
 
-<article class="card" data-tags="VLM 모터전문가 전신제어" data-search="BodyHarness VLM 모터 전문가로 배우는 전신 제어 VLM 모터전문가 전신제어 96.7% 85%">
+<article class="card" data-cluster="전신제어" data-tags="VLM 모터전문가 전신제어" data-search="BodyHarness VLM 모터 전문가로 배우는 전신 제어 VLM 모터전문가 전신제어 96.7% 85%">
 <img src="https://arxiv.org/html/2612.16041v1/figures/figure-1-realrobot.png" alt="BodyHarness 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag blue">기반모델</span><span>12.10 · arXiv:2612.16041</span></div>
+<div class="meta">12.10 · arXiv:2612.16041</div>
+<span class="cluster">전신제어</span>
 <h3>BodyHarness — VLM + 모터 전문가로 배우는 전신 제어</h3>
 <p class="one">사전학습된 VLM과 효율적으로 학습한 <mark>모터 전문가</mark>를 결합한다. 시뮬레이션 <span class="fig">96.7%</span>, 실세계 <span class="fig">85%</span></p>
-<ul class="kw"><li>#VLM</li><li>#모터전문가</li><li>#전신제어</li></ul>
+<p class="kw">#VLM #모터전문가 #전신제어</p>
 <div class="links"><a href="https://arxiv.org/abs/2612.16041">arXiv ↗</a><span class="nolink">프로젝트 페이지 확인 안 됨</span></div>
 </div>
 </article>
 
-<article class="card" data-tags="사회적상호작용 전신상호작용 벤치마크" data-search="Social Humanoid 악수 하이파이브 포옹하는 사회적 휴머노이드 사회적상호작용 전신상호작용 벤치마크 260시간">
+<article class="card" data-cluster="전신제어" data-tags="사회적상호작용 전신제어 벤치마크" data-search="Social Humanoid 악수 하이파이브 포옹하는 사회적 휴머노이드 사회적상호작용 전신상호작용 벤치마크 260시간">
 <img src="https://von31.github.io/social-humanoid/assets/images/system_overview.png" alt="Social Humanoid 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag acc">전신제어</span><span>11.05 · arXiv:2611.08407</span></div>
+<div class="meta">11.05 · arXiv:2611.08407</div>
+<span class="cluster">전신제어</span>
 <h3>Social Humanoid — 악수·하이파이브·포옹하는 사회적 휴머노이드</h3>
 <p class="one">악수, 하이파이브, 포옹 같은 <mark>사회적으로 반응하는 전신 상호작용</mark>. <span class="fig">260시간</span> 상호작용 벤치마크</p>
-<ul class="kw"><li>#사회적상호작용</li><li>#전신상호작용</li><li>#벤치마크</li></ul>
+<p class="kw">#사회적상호작용 #전신제어 #벤치마크</p>
 <div class="links"><a class="primary" href="https://von31.github.io/social-humanoid/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2611.08407">arXiv ↗</a></div>
 </div>
 </article>
 
-<article class="card" data-tags="낙상회복 모션스티어링 지각" data-search="RISE 지각 기반 휴머노이드 낙상 회복 스티어링 낙상회복 모션스티어링 지각 93.0%">
+<article class="card" data-cluster="전신제어" data-tags="낙상회복 모션스티어링 지각" data-search="RISE 지각 기반 휴머노이드 낙상 회복 스티어링 낙상회복 모션스티어링 지각 93.0%">
 <img src="https://osheraz.github.io/RISE/assets/rise_teaser_poster.jpg" alt="RISE 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag acc">전신제어</span><span>10.21 · arXiv:2610.30061</span></div>
+<div class="meta">10.21 · arXiv:2610.30061</div>
+<span class="cluster">전신제어</span>
 <h3>RISE — 지각 기반 휴머노이드 낙상 회복 스티어링</h3>
 <p class="one">테스트 시점에 모션을 조향해 <mark>지각 기반 낙상 회복</mark>을 수행한다. 시뮬레이션 회복률 <span class="fig">93.0%</span></p>
-<ul class="kw"><li>#낙상회복</li><li>#모션스티어링</li><li>#지각</li></ul>
+<p class="kw">#낙상회복 #모션스티어링 #지각</p>
 <div class="links"><a class="primary" href="https://osheraz.github.io/RISE/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2610.30061">arXiv ↗</a></div>
 </div>
 </article>
 
-<article class="card" data-tags="비디오투제어 생성모델 텔레오퍼레이션" data-search="ViT-H 비디오를 휴머노이드 제어로 직접 바꾸는 생성 모델 비디오투제어 생성모델 텔레오퍼레이션 80.0% 400ms">
+<article class="card" data-cluster="월드모델" data-tags="비디오투제어 생성모델 텔레오퍼레이션" data-search="ViT-H 비디오를 휴머노이드 제어로 직접 바꾸는 생성 모델 비디오투제어 생성모델 텔레오퍼레이션 80.0% 400ms">
 <img src="https://awfuact.github.io/vit-h/static/images/teaser.png" alt="ViT-H 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag blue">기반모델</span><span>10.23 · arXiv:2610.32966</span></div>
+<div class="meta">10.23 · arXiv:2610.32966</div>
+<span class="cluster">월드모델</span>
 <h3>ViT-H — 비디오를 휴머노이드 제어로 직접 바꾸는 생성 모델</h3>
 <p class="one">재구성·리타게팅을 거치지 않고 생성 비디오를 <mark>휴머노이드 제어</mark>로 직접 바꾼다. 오프라인 추적 <span class="fig">80.0%</span></p>
-<ul class="kw"><li>#비디오투제어</li><li>#생성모델</li><li>#텔레오퍼레이션</li></ul>
+<p class="kw">#비디오투제어 #생성모델 #텔레오퍼레이션</p>
 <div class="links"><a class="primary" href="https://awfuact.github.io/vit-h/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2610.32966">arXiv ↗</a><a href="https://github.com/awfuact/vit-h">코드 ↗</a></div>
 </div>
 </article>
 
-<article class="card" data-tags="정책전이 가중치편집 G1 H2" data-search="AgentMimic G1 정책을 H2로 옮기는 에이전틱 가중치 편집 정책전이 가중치편집 G1 H2">
+<article class="card" data-cluster="전이" data-tags="정책전이 가중치편집 G1 H2" data-search="AgentMimic G1 정책을 H2로 옮기는 에이전틱 가중치 편집 정책전이 가중치편집 G1 H2">
 <img src="https://agentmimic.github.io/static/images/hero/hero_og.webp" alt="AgentMimic 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag acc">전신제어</span><span>12.08 · arXiv:2612.12289</span></div>
+<div class="meta">12.08 · arXiv:2612.12289</div>
+<span class="cluster">전이</span>
 <h3>AgentMimic — G1 정책을 H2로 옮기는 에이전틱 가중치 편집</h3>
 <p class="one">그래디언트 학습 없이 에이전틱 가중치 편집으로 G1 전신 추적 정책을 더 큰 <mark>H2로 전이</mark>한다.</p>
-<ul class="kw"><li>#정책전이</li><li>#가중치편집</li><li>#G1</li><li>#H2</li></ul>
+<p class="kw">#정책전이 #가중치편집 #G1 #H2</p>
 <div class="links"><a class="primary" href="https://agentmimic.github.io/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.12289">arXiv ↗</a><a href="https://github.com/jasoon-chen/AgentMimic">코드 ↗</a></div>
 </div>
 </article>
 
-<article class="card" data-tags="Sim-to-real 벤치마크 실내장면" data-search="Humanoid World Sim-to-real 벤치마크 Sim-to-real 벤치마크 실내장면 50개 장면 1000개 에셋 100개 태스크">
+<article class="card" data-cluster="벤치마크" data-tags="Sim-to-real 벤치마크 실내장면" data-search="Humanoid World Sim-to-real 벤치마크 Sim-to-real 벤치마크 실내장면 50개 장면 1000개 에셋 100개 태스크">
 <img src="https://humanoidworld.github.io/assets/figs/first.jpg" alt="Humanoid World 미리보기" loading="lazy">
 <div class="body">
-<div class="meta"><span class="tag blue">기반모델</span><span>12.07 · arXiv:2612.11498</span></div>
+<div class="meta">12.07 · arXiv:2612.11498</div>
+<span class="cluster">벤치마크</span>
 <h3>Humanoid World — Sim-to-real 벤치마크</h3>
 <p class="one">50개 실제 실내 장면을 재구성한 <mark>Sim-to-real 벤치마크</mark>. <span class="fig">50개 장면, 약 1,000개 에셋, 100개 태스크</span></p>
-<ul class="kw"><li>#Sim-to-real</li><li>#벤치마크</li><li>#실내장면</li></ul>
+<p class="kw">#Sim-to-real #벤치마크 #실내장면</p>
 <div class="links"><a class="primary" href="https://humanoidworld.github.io/">프로젝트 페이지 ↗</a><a href="https://arxiv.org/abs/2612.11498">arXiv ↗</a></div>
 </div>
 </article>
@@ -232,18 +245,39 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 </div>
 </div>
 <script>
+// 클러스터링: 논문은 클러스터 1개에만 속한다. data-cluster가 없는 카드는
+// 키워드로 자동 분류한다. 규칙 순서는 중요하다(위에서부터 먼저 매칭).
+const CLUSTER_RULES=[
+  ['에이전트',['에이전틱모션','재계획','VLA','내비게이션']],
+  ['전이',['정책전이','가중치편집']],
+  ['조작',['덱스터러스핸드','스킬합성','중량물','제약인식']],
+  ['월드모델',['월드모델','비디오투제어','생성모델']],
+  ['벤치마크',['Sim-to-real']],
+  ['전신제어',[]]
+];
+const CLUSTER_ORDER=['전신제어','월드모델','에이전트','조작','벤치마크','전이'];
+function clusterOf(card){
+  if(card.dataset.cluster) return card.dataset.cluster;
+  const tags=card.dataset.tags.split(' ');
+  for(const [name,keys] of CLUSTER_RULES){
+    if(name==='전신제어') return '전신제어';
+    if(keys.some(k=>tags.includes(k))) return name;
+  }
+  return '전신제어';
+}
 const cards=[...document.querySelectorAll('.card')];
-const chipsEl=document.getElementById('chips');
+cards.forEach(c=>{ c.dataset.cluster=clusterOf(c); });
+const clustersEl=document.getElementById('clusters');
 const searchEl=document.getElementById('search');
 const countEl=document.getElementById('count');
 const noresult=document.getElementById('noresult');
-const allTags=[...new Set(cards.flatMap(c=>c.dataset.tags.split(' ')))].sort((a,b)=>a.localeCompare(b,'ko'));
-let activeTag=null;
-chipsEl.innerHTML=allTags.map(t=>`<button data-tag="${t}" aria-pressed="false">#${t}</button>`).join('');
-chipsEl.addEventListener('click',e=>{
+const counts={}; cards.forEach(c=>{ counts[c.dataset.cluster]=(counts[c.dataset.cluster]||0)+1; });
+clustersEl.innerHTML=CLUSTER_ORDER.filter(n=>counts[n]).map(n=>`<button data-cluster="${n}" aria-pressed="false">${n}<span class="cnt">${counts[n]}</span></button>`).join('');
+let activeCluster=null;
+clustersEl.addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b) return;
-  activeTag=(activeTag===b.dataset.tag)?null:b.dataset.tag;
-  chipsEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.tag===activeTag)));
+  activeCluster=(activeCluster===b.dataset.cluster)?null:b.dataset.cluster;
+  clustersEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.cluster===activeCluster)));
   apply();
 });
 searchEl.addEventListener('input',apply);
@@ -251,9 +285,9 @@ function apply(){
   const q=searchEl.value.trim().toLowerCase();
   let shown=0;
   cards.forEach(c=>{
-    const okTag=!activeTag||c.dataset.tags.split(' ').includes(activeTag);
+    const okC=!activeCluster||c.dataset.cluster===activeCluster;
     const okQ=!q||c.dataset.search.toLowerCase().includes(q);
-    const ok=okTag&&okQ;
+    const ok=okC&&okQ;
     c.style.display=ok?'':'none';
     if(ok) shown++;
   });
