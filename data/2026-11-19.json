@@ -1,0 +1,25 @@
+{
+ "date": "2026-11-19",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "pgx",
+   "title": "PGX — 긴 로코-매니퓰레이션을 물리적으로 정밀하게 실행",
+   "date": "2026-11-19",
+   "arxiv": "2611.26596",
+   "cluster": "에이전트",
+   "tags": [
+    "에이전틱모션",
+    "VLA",
+    "전신제어",
+    "G1"
+   ],
+   "summary": "VLA는 조작만 맡기고, 상태머신·좌표 고정이 <mark>긴 작업의 순서와 정밀도</mark>를 맡는다. 커피 가져오기 <span class='fig'>35% → 80%</span>",
+   "image": "https://kl-research.github.io/pgx/assets/images/coffee-groot-poster-0923.webp",
+   "project": "https://kl-research.github.io/pgx/",
+   "code": null,
+   "citations": null,
+   "stars": null
+  }
+ ]
+}

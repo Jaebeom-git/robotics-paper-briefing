@@ -1,0 +1,25 @@
+{
+ "date": "2026-11-30",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "humano",
+   "title": "HUMANO — 범용 휴머노이드 로코-매니퓰레이션 벤치마크",
+   "date": "2026-11-30",
+   "arxiv": "2611.41337",
+   "cluster": "벤치마크",
+   "tags": [
+    "벤치마크",
+    "전신제어",
+    "Sim-to-real",
+    "G1"
+   ],
+   "summary": "100개 태스크·90개 장면의 <mark>범용 휴머노이드 벤치마크</mark>로 6개 정책을 같은 조건에서 비교한다. GR00T N1.7 <span class='fig'>28.5%</span>",
+   "image": "https://arxiv.org/html/2611.41337v1/teaser.png",
+   "project": "https://symbiosis-robotics.github.io/HUMANO/",
+   "code": "https://github.com/Symbiosis-Robotics/HUMANO",
+   "citations": null,
+   "stars": 33
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2026-08-18",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "gigabrain-wbc",
+   "title": "GigaBrain-WBC-0.5 — 환경과 상호작용하는 행동 월드모델",
+   "date": "2026-08-18",
+   "arxiv": "2608.18234",
+   "cluster": "월드모델",
+   "tags": [
+    "월드모델",
+    "전신제어",
+    "지형상호작용",
+    "낙상회복"
+   ],
+   "summary": "행동 월드모델이 다음 행동·상태를 예측해 <mark>지형 상호작용</mark>과 낙상 회복을 한 정책으로 수행한다. 낙상 회복 <span class='fig'>99.3%</span>",
+   "image": "https://arxiv.org/html/2608.18234v1/teaser.png",
+   "project": "https://shepherd1226.github.io/gigabrain-wbc-0.5/",
+   "code": "https://github.com/open-gigaai/giga-brain-wbc",
+   "citations": null,
+   "stars": 26
+  }
+ ]
+}

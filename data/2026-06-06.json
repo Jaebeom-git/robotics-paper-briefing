@@ -1,0 +1,25 @@
+{
+ "date": "2026-06-06",
+ "note": "추기",
+ "papers": [
+  {
+   "id": "perceptive-bfm",
+   "title": "Perceptive BFM — 지형에 맞춰 인간 동작을 바꾸는 전신 추적",
+   "date": "2026-06-06",
+   "arxiv": "2606.08059",
+   "cluster": "전신제어",
+   "tags": [
+    "전신제어",
+    "지형인식",
+    "인간영상",
+    "G1"
+   ],
+   "summary": "지형을 보는 <mark>전신 추적</mark>으로 인간 동작을 계단·경사에서도 그대로 재현한다. 지형 시험 <span class='fig'>94.0%</span>",
+   "image": "https://acodedog.github.io/perceptive-bfm/assets/images/hero.jpg",
+   "project": "https://acodedog.github.io/perceptive-bfm/",
+   "code": "https://github.com/Mondo-Robotics/PMT",
+   "citations": null,
+   "stars": 323
+  }
+ ]
+}
