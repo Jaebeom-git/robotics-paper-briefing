@@ -17,7 +17,10 @@
 | 파일 | 설명 |
 | --- | --- |
 | [`briefings.md`](briefings.md) | 날짜순 누적 브리핑 — 최신이 맨 위 |
+| [`index.html`](index.html) | 카드뉴스 페이지 — GitHub Pages로 열면 카드 형식으로 보인다 |
 | `README.md` | 이 파일 |
+
+GitHub Pages를 켜면 `https://jaebeom-git.github.io/robotics-paper-briefing/` 에서 카드뉴스 페이지로 볼 수 있다. 레포 Settings → Pages → Deploy from branch `main`, `/ (root)` 로 설정한다.
 
 ## 🗓️ 최근 브리핑
 
