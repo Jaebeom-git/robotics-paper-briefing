@@ -27,6 +27,11 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 #activeFilter{display:none;margin:8px 0 0}
 #activeFilter button{border:1px solid var(--acc);background:var(--callout);color:var(--acc);border-radius:6px;padding:3px 8px;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit}
 #count{color:var(--mut);font-size:12px;margin:8px 0 0}
+.sort{display:flex;gap:6px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.sort button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;padding:4px 10px;font-size:12.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.sort button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.sort .metrics-note{font-size:11.5px;color:var(--mut);margin-left:2px}
+.metrics{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--mut);margin:0}
 .tagpanel{display:none;margin-top:16px}
 .tagpanel.open{display:block}
 .tagrow{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:8px}
@@ -93,9 +98,16 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 <input id="search" type="search" placeholder="검색 — 제목, 키워드, 내용으로 찾기" aria-label="검색">
 <p id="activeFilter"><button id="clearFilter" type="button"></button></p>
 <p id="count"></p>
+<div class="sort" role="group" aria-label="정렬">
+<button data-sort="latest" aria-pressed="true">최신순</button>
+<button data-sort="oldest" aria-pressed="false">오래된순</button>
+<button data-sort="popular" aria-pressed="false">인기순</button>
+<span class="metrics-note" id="metricsNote"></span>
+</div>
 </div>
 
 <div id="days"><p id="loading">불러오는 중…</p></div>
+<div id="flat" style="display:none"><div class="grid" id="flatGrid"></div></div>
 <p id="noresult">검색 결과가 없어.</p>
 <p class="foot" id="footText"></p>
 </div>
@@ -126,12 +138,18 @@ function clusterOf(p){
 }
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const stripHtml=s=>s.replace(/<[^>]+>/g,'');
-function cardHtml(p){
+function metricsText(p){
+  const cit=(p.citations==null)?'–':p.citations;
+  const st=(p.code==null)?'':` · 코드 ★ ${(p.stars==null)?'–':p.stars}`;
+  return `인용 ${cit}${st}`;
+}
+function scoreOf(p){ return (p.citations||0)+(p.stars||0); }
+function cardHtml(p,dayDate){
   const cl=clusterOf(p);
   const search=[p.title,p.tags.join(' '),stripHtml(p.summary),p.arxiv].join(' ');
   const links=[p.project?`<a class="primary" href="${esc(p.project)}">프로젝트 페이지 ↗</a>`:`<span class="nolink">프로젝트 페이지 확인 안 됨</span>`,`<a href="https://arxiv.org/abs/${esc(p.arxiv)}">arXiv ↗</a>`,p.code?`<a href="${esc(p.code)}">코드 ↗</a>`:''].join('');
   const metaDate=p.date.slice(5).replace('-','.');
-  return `<article class="card" data-cluster="${esc(cl)}" data-tags="${esc(p.tags.join(' '))}" data-search="${esc(search)}">
+  return `<article class="card" data-cluster="${esc(cl)}" data-tags="${esc(p.tags.join(' '))}" data-search="${esc(search)}" data-date="${esc(p.date)}" data-day="${esc(dayDate)}" data-arxiv="${esc(p.arxiv)}" data-score="${scoreOf(p)}">
 <img src="${esc(p.image)}" alt="${esc(p.id)} 미리보기" loading="lazy">
 <div class="body">
 <div class="meta">${metaDate} · arXiv:${esc(p.arxiv)}</div>
@@ -139,6 +157,7 @@ function cardHtml(p){
 <h3>${esc(p.title)}</h3>
 <p class="one">${p.summary}</p>
 <p class="kw">${p.tags.map(t=>'#'+esc(t)).join(' ')}</p>
+<p class="metrics">${metricsText(p)}</p>
 <div class="links">${links}</div>
 </div>
 </article>`;
@@ -154,6 +173,8 @@ const panelBriefing=document.getElementById('panel-briefing');
 const panelTags=document.getElementById('panel-tags');
 let activeCluster=null;
 let cards=[];
+let sortMode='latest';
+let allDays=[];
 function showTab(which){
   const briefing=which==='briefing';
   tabBriefing.setAttribute('aria-selected',String(briefing));
@@ -194,6 +215,76 @@ function apply(){
     activeFilterEl.style.display='none';
   }
 }
+// 정렬: 최신순·오래된순은 날짜 섹션 유지, 인기순은 섹션을 풀고 점수순 평면 나열.
+// 인기 점수 = 인용 수 + 코드 스타 수. 두 지표는 카드에 그대로 보여서 기준이 투명하다.
+function resort(){
+  document.querySelectorAll('.sort button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.sort===sortMode)));
+  const days=document.getElementById('days');
+  const flat=document.getElementById('flat');
+  const flatGrid=document.getElementById('flatGrid');
+  if(sortMode==='popular'){
+    days.style.display='none'; flat.style.display='';
+    const sorted=[...cards].sort((a,b)=>(+b.dataset.score-+a.dataset.score)||b.dataset.date.localeCompare(a.dataset.date));
+    sorted.forEach(c=>flatGrid.appendChild(c));
+  } else {
+    flat.style.display='none'; days.style.display='';
+    const sections=[...days.querySelectorAll('.day')];
+    const byDay={};
+    cards.forEach(c=>{ (byDay[c.dataset.day]=byDay[c.dataset.day]||[]).push(c); });
+    sections.forEach(s=>{
+      const grid=s.querySelector('.grid');
+      const cs=(byDay[s.dataset.date]||[]).sort((a,b)=>sortMode==='oldest'?a.dataset.date.localeCompare(b.dataset.date):b.dataset.date.localeCompare(a.dataset.date));
+      cs.forEach(c=>grid.appendChild(c));
+    });
+    const secs=[...sections].sort((a,b)=>sortMode==='oldest'?a.dataset.date.localeCompare(b.dataset.date):b.dataset.date.localeCompare(a.dataset.date));
+    secs.forEach(s=>days.appendChild(s));
+  }
+  apply();
+}
+function applyMetrics(cit,stars){
+  cards.forEach(c=>{
+    const a=c.dataset.arxiv;
+    if(a in cit) c._cit=cit[a];
+    const link=c.querySelector('.links a[href*="github.com"]');
+    const repo=link?link.href.replace('https://github.com/',''):null;
+    if(repo && repo in stars) c._stars=stars[repo];
+    const m=c.querySelector('.metrics');
+    if(m) m.textContent=`인용 ${c._cit==null?'–':c._cit}`+(repo?` · 코드 ★ ${c._stars==null?'–':c._stars}`:'');
+    c.dataset.score=(c._cit||0)+(c._stars||0);
+  });
+  if(sortMode==='popular') resort();
+}
+// 페이지를 열 때마다 인용·스타를 실시간으로 갱신한다. 저장된 값이 먼저 보이고,
+// API가 되면(1시간 캐시) 숫자를 갈아끼운다. API가 막히면 저장값 그대로 둔다.
+async function refreshMetrics(){
+  const note=document.getElementById('metricsNote');
+  const today=new Date().toISOString().slice(0,10);
+  try{
+    let cached=null;
+    try{ cached=JSON.parse(localStorage.getItem('robotBriefMetrics')||'null'); }catch(e){}
+    if(cached && (Date.now()-cached.ts)<3600e3 && cached.cit){
+      applyMetrics(cached.cit,cached.stars||{});
+      note.textContent=`인용·스타 ${cached.date} 기준`;
+      return;
+    }
+    const ids=[...new Set(cards.map(c=>c.dataset.arxiv))];
+    const res=await fetch('https://api.semanticscholar.org/graph/v1/paper/batch?fields=citationCount',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ids:ids.map(a=>'arXiv:'+a)})});
+    if(!res.ok) throw new Error('S2 '+res.status);
+    const arr=await res.json();
+    const cit={};
+    arr.forEach((p,i)=>{ if(p&&typeof p.citationCount==='number') cit[ids[i]]=p.citationCount; });
+    const repos=[...new Set(cards.map(c=>{const a=c.querySelector('.links a[href*="github.com"]');return a?a.href.replace('https://github.com/',''):null;}).filter(Boolean))];
+    const stars={};
+    await Promise.all(repos.map(async r=>{
+      try{ const rr=await fetch('https://api.github.com/repos/'+r); if(rr.ok){ const j=await rr.json(); stars[r]=j.stargazers_count; } }catch(e){}
+    }));
+    applyMetrics(cit,stars);
+    try{ localStorage.setItem('robotBriefMetrics',JSON.stringify({ts:Date.now(),date:today,cit,stars})); }catch(e){}
+    note.textContent=`인용·스타 ${today} 기준 · 실시간`;
+  }catch(e){
+    note.textContent+=' · 실시간 갱신 안 됨';
+  }
+}
 async function load(){
   try{
     const idx=await (await fetch('data/index.json')).json();
@@ -205,12 +296,19 @@ async function load(){
     daysEl.innerHTML='';
     for(const d of idx.dates){
       const day=await (await fetch(`data/${d}.json`)).json();
+      allDays.push(day);
       const sec=document.createElement('div');
       sec.className='day';
-      sec.innerHTML=`<div class="day-head"><h2>${esc(d.replace(/-/g,'.'))}</h2><span class="n">${day.papers.length}편</span><span class="note">${esc(day.note||'')}</span></div><div class="grid">${day.papers.map(cardHtml).join('')}</div>`;
+      sec.dataset.date=d;
+      sec.innerHTML=`<div class="day-head"><h2>${esc(d.replace(/-/g,'.'))}</h2><span class="n">${day.papers.length}편</span><span class="note">${esc(day.note||'')}</span></div><div class="grid">${day.papers.map(p=>cardHtml(p,d)).join('')}</div>`;
       daysEl.appendChild(sec);
     }
     cards=[...document.querySelectorAll('.card')];
+    const byArxiv={}; allDays.forEach(dy=>dy.papers.forEach(p=>byArxiv[p.arxiv]=p));
+    cards.forEach(c=>{ const p=byArxiv[c.dataset.arxiv]||{}; c._cit=(p.citations==null)?null:p.citations; c._stars=(p.stars==null)?null:p.stars; });
+    document.getElementById('metricsNote').textContent=`인용·스타 ${idx.metrics_updated||idx.updated} 기준`;
+    document.querySelectorAll('.sort button').forEach(b=>b.addEventListener('click',()=>{ sortMode=b.dataset.sort; resort(); }));
+    refreshMetrics();
     // 태그 탭: 클러스터별 섹션을 카드에서 자동 생성한다. 리스트가 늘어나도
     // 브리핑 화면은 그대로 두고, 태그 탭 안에서만 늘어난다.
     const counts={}; const kws={};

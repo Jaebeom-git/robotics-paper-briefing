@@ -62,6 +62,15 @@ README.md             # 첫 화면. 최근 브리핑 목록과 마지막 업데�
 - 공개 코드가 확인된 논문만 `코드` 링크를 단다. 프로젝트 페이지나 arXiv에서 `github.com` 링크를 찾아 `curl HEAD`로 200을 확인한다.
 - 확인된 코드(2026-12-11 기준): WE-Dream `https://github.com/YueWangWE/WE-Dream`, ViT-H `https://github.com/awfuact/vit-h`, AgentMimic `https://github.com/jasoon-chen/AgentMimic`. Humanoid World는 리뷰 시점에 코드 공개가 없다고 논문에 명시돼 있다.
 
+## 정렬과 인기 지표(인용·스타)
+
+- 페이지는 정렬 버튼 3개를 제공한다: **최신순**(기본, 논문 arXiv 날짜 내림차순), **오래된순**(오름차순), **인기순**.
+- 인기 점수 = **인용 수 + 코드 스타 수**. 두 지표는 카드에 그대로 보여서(`인용 N · 코드 ★ M`) 기준이 투명하다. 인용이 없는 논문은 0으로 친다.
+- 데이터에는 논문마다 `citations`(인용 수, 모르면 `null`)와 `stars`(코드 스타 수, 코드가 없으면 `null`)를 저장한다. `data/index.json`에는 `metrics_updated`(마지막 측정일)를 둔다.
+- **페이지를 열 때마다 실시간 갱신된다.** `index.html`은 열릴 때 Semantic Scholar 배치 API로 인용 수를, GitHub API로 코드 스타 수를 가져와 숫자를 갈아끼운다(1시간 캐시). API가 막히면(429 등) 저장된 값 그대로 보여준다. 브라우저에서 직접 API를 부르므로 서버가 따로 필요 없다. 두 API 모두 CORS를 허용한다(`Access-Control-Allow-Origin: *`).
+- **매일 아침에는 저장값도 갱신한다.** Semantic Scholar 배치 1회(`POST https://api.semanticscholar.org/graph/v1/paper/batch?fields=citationCount`, ids는 `arXiv:<id>` 형식) + 코드가 있는 레포마다 GitHub API 1회(`GET https://api.github.com/repos/<owner>/<repo>` → `stargazers_count`)로 새 값을 받아 데이터 파일에 쓴다. Semantic Scholar는 키 없이 IP당 100회/5분 제한이라 429가 자주 뜬다. 429가 뜨면 그날은 저장값을 두고 넘어간다. 자주 막히면 무료 API 키를 받아 `S2_API_KEY`로 쓰는 것을 검토한다.
+- 주의: 논문이 나온 지 며칠 안 됐을 때는 인용이 거의 0이라 인기순이 큰 의미가 없다. 시간이 지나면서 쌓여야 의미가 생긴다. 스타도 코드가 공개된 논문(2026-12-11 기준 3편)에만 있다.
+
 ## 클러스터링과 키워드 정규화
 
 - 논문은 6개 클러스터 중 정확히 1개에만 속한다: **전신제어, 월드모델, 에이전트, 조작, 벤치마크, 전이**.
