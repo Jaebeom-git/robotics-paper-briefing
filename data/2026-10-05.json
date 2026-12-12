@@ -1,0 +1,25 @@
+{
+ "date": "2026-10-05",
+ "note": "2026-12-11 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2610.05678",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-10-05",
+   "id": "oclo",
+   "image": "https://arxiv.org/html/2610.05678v2/cand_11.png",
+   "project": "https://oclo-humanoid.github.io/",
+   "stars": null,
+   "summary": "두 손 목표만 주면 <mark>온라인 자세 생성</mark>으로 골반 높이·몸통 방향을 스스로 정한다. 도달 성공률 <span class='fig'>77.8%</span> (사전정보 없으면 37.8%), G1 실기 9개 작업",
+   "tags": [
+    "전신제어",
+    "순응제어",
+    "G1",
+    "데이터프리"
+   ],
+   "title": "OCLO — 사람 데이터 없이 자세를 스스로 정하는 전신 제어"
+  }
+ ]
+}
