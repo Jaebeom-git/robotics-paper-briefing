@@ -1,6 +1,7 @@
 {
  "dates": [
   "2026-12-10",
+  "2026-12-09",
   "2026-12-08",
   "2026-12-07",
   "2026-12-04",
@@ -24,14 +25,14 @@
   "2026-06-06",
   "2026-06-03"
  ],
- "flow": "1인칭 인간 영상으로 전신 동작을 배우는 논문이 늘고, G1 실로봇 검증이 대세. MuscleMan은 정격의 몇 배나 되는 중량물을 든다.",
+ "flow": "월드모델·VLA 지연 해소가 대세 — 예측을 줄이거나(PAD-WAM) 앞당겨 보는(WM4VLA) 논문이 늘고, 실기 벤치마크(MIRACLE·PhAIL)가 시뮬 성적의 한계를 드러낸다.",
  "pending": [
   "Arcadian",
   "OCLO"
  ],
- "total": 27,
- "updated": "2026-12-11",
- "metrics_updated": "2026-12-11",
- "metrics_note": "인용: Semantic Scholar API 429로 저장값 없음(페이지 열 때 실시간 조회). 스타: GitHub API 측정값.",
- "briefings": 1
+ "total": 39,
+ "updated": "2026-12-12",
+ "metrics_updated": "2026-12-12",
+ "metrics_note": "인용: Semantic Scholar API 429로 저장값 없음(페이지 열 때 실시간 조회). 스타: GitHub API 측정값 (2026-12-12).",
+ "briefings": 2
 }

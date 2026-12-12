@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-09",
+ "note": "2026-12-12 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.14844",
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-09",
+   "id": "pad-wam",
+   "image": "https://arxiv.org/html/2612.14844v1/method_figure_action_chunk.png",
+   "project": null,
+   "summary": "미래 예측을 <mark>필요할 때만 호출</mark>하는 월드액션모델. LIBERO-Plus <span class='fig'>73.7%</span> (항상 예측 68.4%), 추론 1.35배 가속",
+   "tags": [
+    "월드모델",
+    "예측게이팅",
+    "조작",
+    "효율"
+   ],
+   "title": "PAD-WAM — 필요할 때만 예측하는 월드액션모델",
+   "citations": null,
+   "stars": null
+  },
+  {
+   "arxiv": "2612.14929",
+   "cluster": "에이전트",
+   "code": "https://github.com/LAMDA-effML/SpecRUA",
+   "date": "2026-12-09",
+   "id": "specrua",
+   "image": "https://arxiv.org/html/2612.14929v1/SpecRUA_Overall_Pipeline_r1.svg",
+   "project": null,
+   "summary": "LLM 로봇 에이전트의 도구 호출을 <mark>추측 실행</mark>으로 겹쳐 지연을 줄인다. 종단 지연 <span class='fig'>최대 −19.0%</span>, LLM 토큰 −20.3%",
+   "tags": [
+    "에이전트",
+    "LLM",
+    "지연해소",
+    "추측실행"
+   ],
+   "title": "SpecRUA — 추측 실행으로 빨라지는 로봇 에이전트",
+   "citations": null,
+   "stars": 3
+  }
+ ]
+}

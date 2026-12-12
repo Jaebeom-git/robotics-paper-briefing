@@ -3,6 +3,25 @@
  "note": "2026-12-11 브리핑에서 소개",
  "papers": [
   {
+   "arxiv": "2612.14021",
+   "cluster": "전이",
+   "code": "https://github.com/allenai/RobotDLSS",
+   "date": "2026-12-08",
+   "id": "robotdlss",
+   "image": "https://arxiv.org/html/2612.14021v1/method.png",
+   "project": "https://allenai.github.io/RobotDLSS",
+   "summary": "실제 사진 몇 장만으로 시뮬레이션 영상을 <mark>픽셀 정렬 실사 렌더링</mark>하는 1-step 확산 모델. H100에서 <span class='fig'>14.5 FPS</span>",
+   "tags": [
+    "sim-to-real",
+    "렌더링",
+    "확산모델",
+    "데이터확장"
+   ],
+   "title": "RobotDLSS — 사진 몇 장으로 시뮬 영상을 실사처럼",
+   "citations": null,
+   "stars": 43
+  },
+  {
    "arxiv": "2612.12289",
    "cluster": "전이",
    "code": "https://github.com/jasoon-chen/AgentMimic",

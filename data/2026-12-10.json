@@ -3,6 +3,177 @@
  "note": "2026-12-11 브리핑에서 소개",
  "papers": [
   {
+   "arxiv": "2612.17317",
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-12-10",
+   "id": "canonmimic",
+   "image": "https://canonmimic.github.io/static/images/byor_card.jpg",
+   "project": "https://canonmimic.github.io",
+   "summary": "인터페이스 규약을 <mark>표준(canonical) 형태</mark>로 맞춰 형태가 다른 휴머노이드에 단일 정책으로 제로샷 전이한다. 16개 미확인 휴머노이드 추적 성공률 <span class='fig'>94.4%</span> (기준 69.9%)",
+   "tags": [
+    "제로샷",
+    "동작추적",
+    "정책전이",
+    "휴머노이드"
+   ],
+   "title": "CanonMimic — 처음 보는 휴머노이드에도 제로샷 동작 추적",
+   "citations": null,
+   "stars": null
+  },
+  {
+   "arxiv": "2612.16207",
+   "cluster": "전신제어",
+   "code": "https://github.com/Nangongyeee/Emelia",
+   "date": "2026-12-10",
+   "id": "emelia",
+   "image": "https://arxiv.org/html/2612.16207v1/figures/fig1_teaser.png",
+   "project": "https://nangongyeee.github.io/Emelia/",
+   "summary": "목적지만 주어지면 탐색·숙달·증류 루프로 실행 가능한 <mark>레퍼런스 라이브러리</mark>를 함께 키운다. Unitree G1 실기 <span class='fig'>122/128회 성공, 낙상 0회</span>",
+   "tags": [
+    "전신제어",
+    "자기개선",
+    "G1",
+    "증류"
+   ],
+   "title": "Emelia — 스스로 탐색·숙달·증류하는 전신 조작",
+   "citations": null,
+   "stars": 6
+  },
+  {
+   "arxiv": "2612.16075",
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-10",
+   "id": "oncue",
+   "image": "https://arxiv.org/html/2612.16075v1/fig01.png",
+   "project": null,
+   "summary": "고정된 <mark>전신 정책</mark>을 그대로 두고 팔 명령의 관절 영향을 예측해 빼서 정밀 조작에 재활용한다. 긴 컷샷 <span class='fig'>24회 중 18회 포켓</span> (온보드 센싱만, 재학습 없음)",
+   "tags": [
+    "전신제어",
+    "정책재사용",
+    "정밀조작",
+    "휴머노이드"
+   ],
+   "title": "OnCue — 재학습 없이 전신 정책을 정밀 조작에 재활용",
+   "citations": null,
+   "stars": null
+  },
+  {
+   "arxiv": "2612.16126",
+   "cluster": "조작",
+   "code": "https://github.com/Aneeshers/live-imitation",
+   "date": "2026-12-10",
+   "id": "live-imitation",
+   "image": "https://arxiv.org/html/2612.16126v1/fig1_teaser_grid.png",
+   "project": null,
+   "summary": "오프라인 데모 없이 무작위 초기화에서 인간 개입과 동시에 <mark>라이브 업데이트</mark>한다. 양팔 9개 과제 중 7개를 <span class='fig'>17~40분 만에 88~100%</span> 성공",
+   "tags": [
+    "모방학습",
+    "양팔조작",
+    "온라인학습",
+    "인간개입"
+   ],
+   "title": "Live Imitation — 전원 켜고 수십 분 만에 배우는 로봇",
+   "citations": null,
+   "stars": 103
+  },
+  {
+   "arxiv": "2612.17132",
+   "cluster": "에이전트",
+   "code": "https://github.com/ky-ji/WM4VLA",
+   "date": "2026-12-10",
+   "id": "wm4vla",
+   "image": "https://wm4vla.github.io/assets/img/hero-cover.webp",
+   "project": "https://wm4vla.github.io",
+   "summary": "월드모델이 실행 시점 관측을 미리 예측해 VLA의 <mark>관측-실행 어긋남</mark>을 해소한다. 지연 <span class='fig'>4.18초 → 31.3ms</span> (RTX 4090 1장)",
+   "tags": [
+    "VLA",
+    "월드모델",
+    "실시간제어",
+    "지연해소"
+   ],
+   "title": "WM4VLA — 월드모델이 미래를 봐주는 실시간 VLA",
+   "citations": null,
+   "stars": 17
+  },
+  {
+   "arxiv": "2612.16918",
+   "cluster": "에이전트",
+   "code": "https://github.com/Weiyu0726/MiDiVLA",
+   "date": "2026-12-10",
+   "id": "midivla",
+   "image": "https://weiyu0726.github.io/page/midivla/assets/robot-task-01-poster.jpg",
+   "project": "https://weiyu0726.github.io/midivla/",
+   "summary": "라벨 없는 인터넷 영상에서 <mark>다중 스케일 잠재 행동</mark>을 뽑아 VLA 사전학습 의사 라벨로 쓴다. SimplerEnv <span class='fig'>52.1% → 64.6%</span>",
+   "tags": [
+    "VLA",
+    "사전학습",
+    "잠재행동",
+    "인터넷영상"
+   ],
+   "title": "MiDiVLA — 인터넷 영상으로 VLA 사전학습",
+   "citations": null,
+   "stars": 25
+  },
+  {
+   "arxiv": "2612.16256",
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-10",
+   "id": "geoalign-wam",
+   "image": "https://lzrbit.github.io/GeoAlign-WAM/assets/fig1_motivation.webp",
+   "project": "https://lzrbit.github.io/GeoAlign-WAM/",
+   "summary": "비디오 파운데이션에 로봇 좌표계 <mark>포인트맵</mark>을 결합한 기하 인식 월드액션모델. LIBERO <span class='fig'>97.4%</span>, 실기 3개 작업 평균 84.0%",
+   "tags": [
+    "월드모델",
+    "포인트맵",
+    "조작",
+    "비디오파운데이션"
+   ],
+   "title": "GeoAlign-WAM — 기하를 아는 4D 월드액션모델",
+   "citations": null,
+   "stars": null
+  },
+  {
+   "arxiv": "2612.16936",
+   "cluster": "벤치마크",
+   "code": "https://github.com/Alonso94/MIRACLE",
+   "date": "2026-12-10",
+   "id": "miracle",
+   "image": "https://arxiv.org/html/2612.16936v1/imgs/intro.png",
+   "project": null,
+   "summary": "행동 라벨 없는 데모를 다른 몸체에 공유하는 <mark>모방학습 벤치마크</mark>. 시뮬 1.00점 체크포인트의 실기 점수는 <span class='fig'>0.00~0.70</span> (600회 시행)",
+   "tags": [
+    "벤치마크",
+    "모방학습",
+    "전이",
+    "행동라벨없음"
+   ],
+   "title": "MIRACLE — 몸이 바뀌면 모방학습은 무너지는가",
+   "citations": null,
+   "stars": 0
+  },
+  {
+   "arxiv": "2612.16633",
+   "cluster": "벤치마크",
+   "code": null,
+   "date": "2026-12-10",
+   "id": "phail",
+   "image": "https://arxiv.org/html/2612.16633v1/figures/droid_cloth.jpg",
+   "project": "https://phail.ai",
+   "summary": "정책 능력·작업 난도·세션 변동을 분리해 <mark>보정된 완료율</mark>을 내는 실기 벤치마크. 3,800회 시행에서 자율 모델 최고 <span class='fig'>81.1%</span>, 다단계 작업은 전부 37% 이하",
+   "tags": [
+    "벤치마크",
+    "실기로봇",
+    "VLA",
+    "신뢰구간"
+   ],
+   "title": "PhAIL — 실기 로봇 정책 벤치마킹의 원리",
+   "citations": null,
+   "stars": null
+  },
+  {
    "arxiv": "2612.16041",
    "cluster": "전신제어",
    "code": null,
