@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2612.14844",
-   "citations": null,
+   "citations": 0,
    "cluster": "월드모델",
    "code": null,
    "date": "2026-12-09",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2612.14929",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": "https://github.com/LAMDA-effML/SpecRUA",
    "date": "2026-12-09",

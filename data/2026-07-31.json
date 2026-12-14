@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2607.29172",
-   "citations": null,
+   "citations": 3,
    "cluster": "전이",
    "code": null,
    "date": "2026-07-31",

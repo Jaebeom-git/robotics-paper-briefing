@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2606.05160",
-   "citations": null,
+   "citations": 17,
    "cluster": "월드모델",
    "code": "https://github.com/NVlabs/GRAIL",
    "date": "2026-06-03",

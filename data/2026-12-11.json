@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-11",
+ "note": "2026-12-15 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.18396",
+   "citations": null,
+   "cluster": "조작",
+   "code": null,
+   "date": "2026-12-11",
+   "id": "sigma-0",
+   "image": "https://arxiv.org/html/2612.18396v1/fig1_sigma0.png",
+   "project": null,
+   "stars": null,
+   "summary": "수집 방식이 달라도 머리·몸통·손목 자세와 손가락 끝 10개라는 <mark>달성된 기하</mark>로 바꿔 한 정책에 모은다. G1 미확인 물체 성공률 <span class='fig'>8.3%→61.7%</span>",
+   "tags": [
+    "덱스터러스핸드",
+    "전신제어",
+    "인간영상",
+    "시연재사용"
+   ],
+   "title": "Σ-0 — 어떤 시연에서도 배우는 덱스터러스 전신 조작"
+  },
+  {
+   "arxiv": "2612.18505",
+   "citations": null,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-11",
+   "id": "shadow",
+   "image": "https://arxiv.org/html/2612.18505v1/fig1_real_world.png",
+   "project": null,
+   "stars": null,
+   "summary": "평지 레퍼런스만으로 <mark>미분 가능 월드모델</mark>의 지형·접촉 그래디언트를 흘려 발 위치와 타이밍을 스스로 조정한다. 미확인 동작 추적 성공률 <span class='fig'>98.1%</span> (77,098회)",
+   "tags": [
+    "월드모델",
+    "전신제어",
+    "험지",
+    "G1"
+   ],
+   "title": "SHADOW — 평지 동작으로 계단·험지를 걷는 전신 제어"
+  },
+  {
+   "arxiv": "2612.18668",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-11",
+   "id": "thinker-rsi",
+   "image": "https://arxiv.org/html/2612.18668v1/fig01-thinker-rsi-architecture.png",
+   "project": null,
+   "stars": null,
+   "summary": "추론 에이전트·스킬 라이브러리·실시간 제어를 묶고, 실행 피드백으로 전략과 정책을 함께 고치는 <mark>이중 자기개선 루프</mark>를 둔다. 구조는 <span class='fig'>3개 시스템(S2·S1·S0)</span>",
+   "tags": [
+    "에이전트",
+    "자기개선",
+    "VLA",
+    "전신제어"
+   ],
+   "title": "Thinker-RSI — 스스로 고쳐 쓰는 에이전틱 휴머노이드 하네스"
+  },
+  {
+   "arxiv": "2612.18819",
+   "citations": null,
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-12-11",
+   "id": "dexanchor",
+   "image": "https://leggedrobotics.github.io/dexanchor/assets/social-preview.jpg",
+   "project": "https://leggedrobotics.github.io/dexanchor/",
+   "stars": null,
+   "summary": "관절 위치가 아니라 턱·가슴 같은 <mark>몸 기준 관계</mark>를 보존해 영상 속 동작을 휴머노이드로 옮긴다. 라벨된 몸 접촉 도달률 <span class='fig'>77%</span> (기존 50%), 수어 5,348개",
+   "tags": [
+    "정책전이",
+    "수어",
+    "리타게팅",
+    "덱스터러스핸드"
+   ],
+   "title": "DexAnchor — 몸 기준 관계를 지켜 옮기는 수어 리타게팅"
+  },
+  {
+   "arxiv": "2612.18778",
+   "citations": null,
+   "cluster": "조작",
+   "code": null,
+   "date": "2026-12-11",
+   "id": "humanoid-heavy-lifting",
+   "image": "https://arxiv.org/html/2612.18778v1/main.png",
+   "project": null,
+   "stars": null,
+   "summary": "짐을 부가 질량이 아닌 <mark>결합된 두 번째 몸체</mark>로 모델링한 전신 MPC로 동적 리프팅을 계획한다. Dash가 자기 질량의 <span class='fig'>29% 바벨</span>을 실시간 계산으로 들어 올림(시뮬레이션)",
+   "tags": [
+    "전신제어",
+    "중량물",
+    "MPC",
+    "휴머노이드"
+   ],
+   "title": "Dynamic Whole-Body Optimization — 몸무게 29% 바벨 드는 전신 MPC"
+  },
+  {
+   "arxiv": "2612.19034",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/sarapieri/plami",
+   "date": "2026-12-11",
+   "id": "plami",
+   "image": "https://arxiv.org/html/2612.19034v1/teaser_arxiv.png",
+   "project": "https://www.di.ens.fr/willow/research/plami/",
+   "stars": 1,
+   "summary": "얼린 VLA에 하위 과제를 맡기고 에이전트는 <mark>감시와 선택적 개입</mark>만 맡아 실패를 진단·복구한다. RoboCasa365 성공률 <span class='fig'>+16.7%p</span>, 추론 비용 3.6배 절감",
+   "tags": [
+    "에이전트",
+    "VLA",
+    "실행복구",
+    "긴호흡"
+   ],
+   "title": "PLAMI — 계획·감시·개입으로 버티는 긴 호흡 로봇 에이전트"
+  }
+ ]
+}

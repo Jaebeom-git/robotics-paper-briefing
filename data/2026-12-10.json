@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2612.16278",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-12-10",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2612.17317",
-   "citations": null,
+   "citations": 0,
    "cluster": "전이",
    "code": null,
    "date": "2026-12-10",
@@ -42,7 +42,7 @@
   },
   {
    "arxiv": "2612.16207",
-   "citations": null,
+   "citations": 0,
    "cluster": "전신제어",
    "code": "https://github.com/Nangongyeee/Emelia",
    "date": "2026-12-10",
@@ -61,7 +61,7 @@
   },
   {
    "arxiv": "2612.16075",
-   "citations": null,
+   "citations": 0,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-12-10",
@@ -80,7 +80,7 @@
   },
   {
    "arxiv": "2612.16126",
-   "citations": null,
+   "citations": 0,
    "cluster": "조작",
    "code": "https://github.com/Aneeshers/live-imitation",
    "date": "2026-12-10",
@@ -99,7 +99,7 @@
   },
   {
    "arxiv": "2612.17132",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": "https://github.com/ky-ji/WM4VLA",
    "date": "2026-12-10",
@@ -118,7 +118,7 @@
   },
   {
    "arxiv": "2612.16918",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": "https://github.com/Weiyu0726/MiDiVLA",
    "date": "2026-12-10",
@@ -137,7 +137,7 @@
   },
   {
    "arxiv": "2612.16256",
-   "citations": null,
+   "citations": 0,
    "cluster": "월드모델",
    "code": null,
    "date": "2026-12-10",
@@ -156,7 +156,7 @@
   },
   {
    "arxiv": "2612.16936",
-   "citations": null,
+   "citations": 0,
    "cluster": "벤치마크",
    "code": "https://github.com/Alonso94/MIRACLE",
    "date": "2026-12-10",
@@ -175,7 +175,7 @@
   },
   {
    "arxiv": "2612.16633",
-   "citations": null,
+   "citations": 0,
    "cluster": "벤치마크",
    "code": null,
    "date": "2026-12-10",
@@ -194,7 +194,7 @@
   },
   {
    "arxiv": "2612.16041",
-   "citations": null,
+   "citations": 0,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-12-10",

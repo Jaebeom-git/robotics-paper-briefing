@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2612.10741",
-   "citations": null,
+   "citations": 0,
    "cluster": "월드모델",
    "code": "https://github.com/YueWangWE/WE-Dream",
    "date": "2026-12-07",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2612.10702",
-   "citations": null,
+   "citations": 0,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-12-07",
@@ -41,7 +41,7 @@
   },
   {
    "arxiv": "2612.10181",
-   "citations": null,
+   "citations": 0,
    "cluster": "조작",
    "code": null,
    "date": "2026-12-07",
@@ -60,7 +60,7 @@
   },
   {
    "arxiv": "2612.11498",
-   "citations": null,
+   "citations": 0,
    "cluster": "벤치마크",
    "code": null,
    "date": "2026-12-07",

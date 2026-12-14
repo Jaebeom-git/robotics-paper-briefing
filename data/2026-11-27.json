@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2611.37799",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-11-27",

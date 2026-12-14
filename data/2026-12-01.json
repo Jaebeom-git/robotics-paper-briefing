@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2612.01123",
-   "citations": null,
+   "citations": 0,
    "cluster": "조작",
    "code": null,
    "date": "2026-12-01",

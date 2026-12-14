@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2610.32966",
-   "citations": null,
+   "citations": 2,
    "cluster": "월드모델",
    "code": "https://github.com/awfuact/vit-h",
    "date": "2026-10-23",

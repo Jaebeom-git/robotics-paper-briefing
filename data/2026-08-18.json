@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2608.18234",
-   "citations": null,
+   "citations": 2,
    "cluster": "월드모델",
    "code": "https://github.com/open-gigaai/giga-brain-wbc",
    "date": "2026-08-18",

@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2611.41337",
-   "citations": null,
+   "citations": 2,
    "cluster": "벤치마크",
    "code": "https://github.com/Symbiosis-Robotics/HUMANO",
    "date": "2026-11-30",
    "id": "humano",
    "image": "https://arxiv.org/html/2611.41337v1/teaser.png",
    "project": "https://symbiosis-robotics.github.io/HUMANO/",
-   "stars": 33,
+   "stars": 34,
    "summary": "100개 태스크·90개 장면의 <mark>범용 휴머노이드 벤치마크</mark>로 6개 정책을 같은 조건에서 비교한다. GR00T N1.7 <span class='fig'>28.5%</span>",
    "tags": [
     "벤치마크",
