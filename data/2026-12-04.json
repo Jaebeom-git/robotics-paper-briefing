@@ -4,12 +4,14 @@
  "papers": [
   {
    "arxiv": "2612.06923",
+   "citations": null,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-12-04",
    "id": "curry",
    "image": "https://terryzhang30.github.io/curry/static/images/real-basketball-highlights.webp",
    "project": "https://terryzhang30.github.io/curry/",
+   "stars": null,
    "summary": "안정적인 고유수용성 기본 정책 위에 시점 조건 <mark>잔차 보정</mark>을 얹어 <span class='fig'>50Hz</span>로 동작한다.",
    "tags": [
     "잔차보정",
@@ -17,9 +19,7 @@
     "G1",
     "50Hz"
    ],
-   "title": "CURRY — 안정적인 기본 정책 위의 시점 조건 잔차 보정",
-   "citations": null,
-   "stars": null
+   "title": "CURRY — 안정적인 기본 정책 위의 시점 조건 잔차 보정"
   }
  ]
 }

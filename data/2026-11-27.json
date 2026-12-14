@@ -4,12 +4,14 @@
  "papers": [
   {
    "arxiv": "2611.37799",
+   "citations": null,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-11-27",
    "id": "humiact",
    "image": "https://arxiv.org/html/2611.37799v1/HumiAct_Fig1.png",
    "project": null,
+   "stars": null,
    "summary": "LLM 플래너 + 공유 VLA + 전신 컨트롤러로 <mark>내비게이션과 조작</mark>을 통합한다.",
    "tags": [
     "전신제어",
@@ -17,9 +19,7 @@
     "VLA",
     "GR00T"
    ],
-   "title": "HumiAct — 내비게이션과 조작을 분리하지 않는 전신 제어",
-   "citations": null,
-   "stars": null
+   "title": "HumiAct — 내비게이션과 조작을 분리하지 않는 전신 제어"
   }
  ]
 }

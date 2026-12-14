@@ -4,12 +4,14 @@
  "papers": [
   {
    "arxiv": "2612.14021",
+   "citations": null,
    "cluster": "전이",
    "code": "https://github.com/allenai/RobotDLSS",
    "date": "2026-12-08",
    "id": "robotdlss",
    "image": "https://arxiv.org/html/2612.14021v1/method.png",
    "project": "https://allenai.github.io/RobotDLSS",
+   "stars": 43,
    "summary": "실제 사진 몇 장만으로 시뮬레이션 영상을 <mark>픽셀 정렬 실사 렌더링</mark>하는 1-step 확산 모델. H100에서 <span class='fig'>14.5 FPS</span>",
    "tags": [
     "sim-to-real",
@@ -17,18 +19,18 @@
     "확산모델",
     "데이터확장"
    ],
-   "title": "RobotDLSS — 사진 몇 장으로 시뮬 영상을 실사처럼",
-   "citations": null,
-   "stars": 43
+   "title": "RobotDLSS — 사진 몇 장으로 시뮬 영상을 실사처럼"
   },
   {
    "arxiv": "2612.12289",
+   "citations": null,
    "cluster": "전이",
    "code": "https://github.com/jasoon-chen/AgentMimic",
    "date": "2026-12-08",
    "id": "agentmimic",
    "image": "https://agentmimic.github.io/static/images/hero/hero_og.webp",
    "project": "https://agentmimic.github.io/",
+   "stars": 29,
    "summary": "그래디언트 학습 없이 에이전틱 가중치 편집으로 G1 전신 추적 정책을 더 큰 <mark>H2로 전이</mark>한다.",
    "tags": [
     "정책전이",
@@ -36,9 +38,7 @@
     "G1",
     "H2"
    ],
-   "title": "AgentMimic — G1 정책을 H2로 옮기는 에이전틱 가중치 편집",
-   "citations": null,
-   "stars": 29
+   "title": "AgentMimic — G1 정책을 H2로 옮기는 에이전틱 가중치 편집"
   }
  ]
 }

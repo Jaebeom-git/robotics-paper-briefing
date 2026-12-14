@@ -1,5 +1,5 @@
 {
- "briefings": 2,
+ "briefings": 3,
  "dates": [
   "2026-12-10",
   "2026-12-09",
@@ -28,9 +28,9 @@
   "2026-06-06",
   "2026-06-03"
  ],
- "flow": "월드모델·VLA 지연 해소가 대세 — 예측을 줄이거나(PAD-WAM) 앞당겨 보는(WM4VLA) 논문이 늘고, 실기 벤치마크(MIRACLE·PhAIL)가 시뮬 성적의 한계를 드러낸다.",
- "metrics_note": "인용: Semantic Scholar API 429로 저장값 없음(페이지 열 때 실시간 조회). 스타: GitHub API 측정값 (2026-12-12).",
- "metrics_updated": "2026-12-12",
- "total": 41,
- "updated": "2026-12-12"
+ "flow": "주말 새 배치 없이, VLA를 다시 학습시키지 않고 실행 중 이상을 진단·복구하는 SAVER가 눈에 띈다 — 성공 데모만으로 실패를 배우는 흐름.",
+ "metrics_note": "인용: Semantic Scholar API 실패로 저장값 유지(페이지 열 때 실시간 조회). 스타: GitHub API 측정값 (2026-12-14).",
+ "metrics_updated": "2026-12-14",
+ "total": 42,
+ "updated": "2026-12-14"
 }
