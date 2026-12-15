@@ -3,6 +3,44 @@
  "note": "2026-12-15 브리핑에서 소개",
  "papers": [
   {
+   "arxiv": "2612.19032",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-11",
+   "id": "visual-thought-action",
+   "image": "https://visual-thought-action-model.github.io/assets/method/architecture/pipeline.webp",
+   "project": "https://visual-thought-action-model.github.io/",
+   "stars": null,
+   "summary": "비디오 기반모델이 하위 과제를 <mark>시각적 사고</mark>로 상상하고 VLA가 고주파로 실행한다. 미확인 실기 과제 성공률 <span class='fig'>81%</span>, 실행 시간 약 36배 단축",
+   "tags": [
+    "에이전트",
+    "VLA",
+    "비디오모델",
+    "조작"
+   ],
+   "title": "Visual Thought Action — 비디오 모델이 상상하고 VLA가 실행한다"
+  },
+  {
+   "arxiv": "2612.19342",
+   "citations": null,
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-12-11",
+   "id": "sahlmap",
+   "image": "https://arxiv.org/html/2612.19342v1/fig1_teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "관절 자세를 복사하지 않고 시연의 의도를 <mark>3D 가치 지도</mark>로 옮겨 몸 크기가 달라도 재사용한다. <span class='fig'>시연 1개 → 지도 3종</span> (예비 시뮬레이션)",
+   "tags": [
+    "정책전이",
+    "인간시연",
+    "전신제어",
+    "장면인식"
+   ],
+   "title": "SahlMap — 사람 시연을 3D 가치 지도로 바꾸는 장면 인식 보행"
+  },
+  {
    "arxiv": "2612.18396",
    "citations": null,
    "cluster": "조작",

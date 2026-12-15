@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-14",
+ "note": "2026-12-16 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.22772",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": "https://github.com/neu-3dvi/DIRECT",
+   "date": "2026-12-14",
+   "id": "direct",
+   "image": "https://neu-3dvi.github.io/DIRECT/media/social-card.jpg",
+   "project": "https://neu-3dvi.github.io/DIRECT/",
+   "stars": 3,
+   "summary": "별도 트래킹 정책 없이 <mark>모션 공간 디퓨전</mark>으로 텍스트 명령을 전신 동작으로 바로 바꾼다. 학습 연산 <span class='fig'>1,000배 이상 절감</span>, 실기 G1 제로샷 배포",
+   "tags": [
+    "텍스트제어",
+    "모션디퓨전",
+    "전신제어",
+    "G1"
+   ],
+   "title": "DIRECT — 트래커 없이 텍스트로 바로 제어하는 모션 디퓨전"
+  },
+  {
+   "arxiv": "2612.22298",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-14",
+   "id": "dynaflow-plus",
+   "image": "https://kdyun0118.github.io/dynaflow-plus/static/images/og-image.png",
+   "project": "https://kdyun0118.github.io/dynaflow-plus/",
+   "stars": null,
+   "summary": "미분 가능 동역학을 플로우 매칭에 넣어 <mark>추적과 생성을 한 목표</mark>로 학습한다. 희소 키포인트 제어 성공률 <span class='fig'>99.7% 이상</span>, 실기 G1 VR 원격조작 전이",
+   "tags": [
+    "전신제어",
+    "플로우매칭",
+    "모션생성",
+    "G1"
+   ],
+   "title": "DynaFlow+ — 추적과 생성을 한 정책으로 묶는 KAIST 전신 제어"
+  }
+ ]
+}
