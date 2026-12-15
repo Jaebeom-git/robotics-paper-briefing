@@ -287,7 +287,7 @@ async function refreshMetrics(){
 }
 async function load(){
   try{
-    const idx=await (await fetch('data/index.json')).json();
+    const idx=await (await fetch('data/index.json',{cache:'no-store'})).json();
     document.getElementById('totalCount').textContent=idx.total;
     document.getElementById('briefCount').textContent=idx.briefings ?? idx.dates.length;
     document.getElementById('flowText').textContent=idx.flow;
@@ -295,7 +295,7 @@ async function load(){
     const daysEl=document.getElementById('days');
     daysEl.innerHTML='';
     for(const d of idx.dates){
-      const day=await (await fetch(`data/${d}.json`)).json();
+      const day=await (await fetch(`data/${d}.json`,{cache:'no-store'})).json();
       allDays.push(day);
       const sec=document.createElement('div');
       sec.className='day';
