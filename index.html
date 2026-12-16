@@ -49,7 +49,7 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 .day-head .n{color:var(--acc);font-weight:700;font-size:13px}
 .day-head .note{margin-left:auto;font-size:12px;color:var(--mut)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:0 0 14px;overflow:hidden;display:flex;flex-direction:column}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:0 0 14px;overflow:hidden;display:flex;flex-direction:column;content-visibility:auto;contain-intrinsic-size:auto 480px}
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--chip)}
 .card .body{padding:14px 16px 0;display:flex;flex-direction:column;gap:7px;flex:1}
 .meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--mut)}
@@ -150,7 +150,7 @@ function cardHtml(p,dayDate){
   const links=[p.project?`<a class="primary" href="${esc(p.project)}">프로젝트 페이지 ↗</a>`:`<span class="nolink">프로젝트 페이지 확인 안 됨</span>`,`<a href="https://arxiv.org/abs/${esc(p.arxiv)}">arXiv ↗</a>`,p.code?`<a href="${esc(p.code)}">코드 ↗</a>`:''].join('');
   const metaDate=p.date.slice(5).replace('-','.');
   return `<article class="card" data-cluster="${esc(cl)}" data-tags="${esc(p.tags.join(' '))}" data-search="${esc(search)}" data-date="${esc(p.date)}" data-day="${esc(dayDate)}" data-arxiv="${esc(p.arxiv)}" data-score="${scoreOf(p)}">
-<img src="${esc(p.image)}" alt="${esc(p.id)} 미리보기" loading="lazy">
+<img src="${esc(p.image)}" alt="${esc(p.id)} 미리보기" loading="lazy" decoding="async">
 <div class="body">
 <div class="meta">${metaDate} · arXiv:${esc(p.arxiv)}</div>
 <span class="cluster">${esc(cl)}</span>
@@ -293,16 +293,13 @@ async function load(){
     document.getElementById('flowText').textContent=idx.flow;
     document.getElementById('footText').textContent=(idx.pending&&idx.pending.length?`확인 중: ${idx.pending.join(', ')} — arXiv ID 확인 중. `:'')+'프리프린트는 peer review 전일 수 있다. 출처: Instagram @robotics.n.ai 중심, 비슷한 논문 소개 계정들.';
     const daysEl=document.getElementById('days');
-    daysEl.innerHTML='';
-    for(const d of idx.dates){
-      const day=await (await fetch(`data/${d}.json`,{cache:'no-store'})).json();
-      allDays.push(day);
-      const sec=document.createElement('div');
-      sec.className='day';
-      sec.dataset.date=d;
-      sec.innerHTML=`<div class="day-head"><h2>${esc(d.replace(/-/g,'.'))}</h2><span class="n">${day.papers.length}편</span><span class="note">${esc(day.note||'')}</span></div><div class="grid">${day.papers.map(p=>cardHtml(p,d)).join('')}</div>`;
-      daysEl.appendChild(sec);
-    }
+    // 날짜 파일이 수십 개라 순차로 받으면 느리다. 전부 병렬로 받고
+    // (Promise.all은 입력 순서를 보장한다) 한 번에 그린다.
+    allDays=await Promise.all(idx.dates.map(async d=>(await fetch(`data/${d}.json`,{cache:'no-store'})).json()));
+    daysEl.innerHTML=allDays.map((day,i)=>{
+      const d=idx.dates[i];
+      return `<div class="day" data-date="${esc(d)}"><div class="day-head"><h2>${esc(d.replace(/-/g,'.'))}</h2><span class="n">${day.papers.length}편</span><span class="note">${esc(day.note||'')}</span></div><div class="grid">${day.papers.map(p=>cardHtml(p,d)).join('')}</div></div>`;
+    }).join('');
     cards=[...document.querySelectorAll('.card')];
     const byArxiv={}; allDays.forEach(dy=>dy.papers.forEach(p=>byArxiv[p.arxiv]=p));
     cards.forEach(c=>{ const p=byArxiv[c.dataset.arxiv]||{}; c._cit=(p.citations==null)?null:p.citations; c._stars=(p.stars==null)?null:p.stars; });
