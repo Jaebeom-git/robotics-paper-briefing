@@ -1,0 +1,25 @@
+{
+ "date": "2025-11-18",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2511.14759",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2025-11-18",
+   "id": "pi-star-0-6",
+   "image": "https://arxiv.org/html/2511.14759v1/figures/filmstrip.png",
+   "project": null,
+   "stars": null,
+   "summary": "시연·온폴리시 수집·전문가 개입을 이점 조건화로 묶은 <mark>실세계 RL 자기개선</mark>. 어려운 과제 처리량 <span class='fig'>2배 이상</span>, 실패율 약 절반",
+   "tags": [
+    "VLA",
+    "자기개선",
+    "조작",
+    "인간개입"
+   ],
+   "title": "π*0.6 — 경험에서 배우는 VLA, RECAP"
+  }
+ ]
+}

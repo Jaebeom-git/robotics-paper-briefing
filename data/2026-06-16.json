@@ -1,0 +1,25 @@
+{
+ "date": "2026-06-16",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2606.17833",
+   "citations": null,
+   "cluster": "벤치마크",
+   "code": null,
+   "date": "2026-06-16",
+   "id": "humanoidarena",
+   "image": "https://arxiv.org/html/2606.17833v1/mainfig_v3.png",
+   "project": "https://humanoidarena.github.io/",
+   "stars": null,
+   "summary": "자기중심 시점 고수준 정책이 낸 중간 전신 행동을 저수준 모션 트래커가 실행할 수 있는지 평가한다. 성능은 <mark>트래커에 강하게 조건부</mark>이며 교차 트래커 전이는 취약, <span class='fig'>다리 핵심 과제 7개</span>",
+   "tags": [
+    "벤치마크",
+    "계층제어",
+    "전신제어",
+    "자기중심시점"
+   ],
+   "title": "HumanoidArena — 정책-트래커 인터페이스를 재는 벤치마크"
+  }
+ ]
+}

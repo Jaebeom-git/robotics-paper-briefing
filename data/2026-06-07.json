@@ -1,0 +1,25 @@
+{
+ "date": "2026-06-07",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2606.08828",
+   "citations": null,
+   "cluster": "전이",
+   "code": "https://github.com/video2sim2real/video2sim2real",
+   "date": "2026-06-07",
+   "id": "video2sim2real",
+   "image": "https://arxiv.org/html/2606.08828v1/images/teaser_fig_redo.png",
+   "project": "https://video2sim2real.github.io/",
+   "stars": null,
+   "summary": "영상에서 디지털 트윈과 물체 중심 키프레임을 뽑아 시뮬에서 정책을 다듬고, 지각 노이즈·접촉 동역학 간극을 분리해 메운다. <mark>단일 인간 영상</mark>에서 출발, <span class='fig'>영상 1개</span>",
+   "tags": [
+    "전이",
+    "sim-to-real",
+    "손재주조작",
+    "디지털트윈"
+   ],
+   "title": "Video2Sim2Real — 인간 영상 하나로 손재주 기술 습득"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "date": "2026-02-11",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2602.11236",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/amap-cvlab/ABot-Manipulation",
+   "date": "2026-02-11",
+   "id": "abot-m0",
+   "image": "https://arxiv.org/html/2602.11236v1/figure/bot5.png",
+   "project": "https://amap-cvlab.github.io/ABot-Manipulation/",
+   "stars": null,
+   "summary": "행동이 저차원 매니폴드 위에 있다는 가설로 디노이징을 투영으로 바꾼 <mark>행동 매니폴드 학습</mark>. <span class='fig'>9500시간</span>·600만 궤적 UniACT 데이터셋 구축",
+   "tags": [
+    "VLA",
+    "조작",
+    "데이터큐레이션",
+    "일반화"
+   ],
+   "title": "ABot-M0 — 행동 매니폴드 학습으로 여는 VLA 파운데이션"
+  },
+  {
+   "arxiv": "2602.11075",
+   "citations": null,
+   "cluster": "월드모델",
+   "code": "https://github.com/OpenDriveLab/RISE",
+   "date": "2026-02-11",
+   "id": "rise",
+   "image": "https://arxiv.org/html/2602.11075v2/teaser_compressed.png",
+   "project": "https://opendrivelab.com/RISE/",
+   "stars": null,
+   "summary": "다중시점 미래 예측과 진행 가치 평가를 결합한 <mark>구성적 월드모델</mark> 안에서 상상 롤아웃으로 정책을 갱신해 실기 상호작용 없이 개선한다. 동적 벽돌 분류 <span class='fig'>+35%p 이상</span>, 배낭 패킹 +45%p.",
+   "tags": [
+    "월드모델",
+    "상상RL",
+    "자기개선",
+    "접촉조작"
+   ],
+   "title": "RISE — 상상 속 롤아웃으로 스스로 개선하는 로봇 정책"
+  }
+ ]
+}

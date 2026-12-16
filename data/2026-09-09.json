@@ -1,0 +1,25 @@
+{
+ "date": "2026-09-09",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2609.10522",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/showlab/Show-Harness",
+   "date": "2026-09-09",
+   "id": "show-harness",
+   "image": "https://showlab.github.io/Show-Harness/assets/og.jpg",
+   "project": "https://showlab.github.io/Show-Harness",
+   "stars": null,
+   "summary": "이산 의미 행동 단위와 embodiment별 해석기를 잇는 간결한 인터페이스로 <mark>VLM 직접 제어</mark>를 가능하게 한다. 소형 오픈 VLM은 <span class='fig'>수 GPU-시간</span> 미세조정만으로 저비용 배포가 가능함을 보인다.",
+   "tags": [
+    "VLM에이전트",
+    "의미인터페이스",
+    "제로샷",
+    "교차로봇"
+   ],
+   "title": "Show-Harness — 의미 인터페이스만으로 VLM이 로봇을 플레이"
+  }
+ ]
+}

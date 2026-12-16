@@ -1,0 +1,25 @@
+{
+ "date": "2025-10-02",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2510.03342",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2025-10-02",
+   "id": "gemini-robotics-1-5",
+   "image": "https://arxiv.org/html/2510.03342v1/gr_1.5_overview_v6.png",
+   "project": null,
+   "stars": null,
+   "summary": "행동 사이에 자연어 추론을 끼워 넣고 Motion Transfer로 이종 로봇 데이터를 잇는 <mark>추론형 VLA</mark>. VLA와 추론 모델 <span class='fig'>2종</span> 동시 공개",
+   "tags": [
+    "VLA",
+    "에이전트",
+    "정책전이",
+    "조작"
+   ],
+   "title": "Gemini Robotics 1.5 — 생각하며 움직이는 멀티 구현 VLA"
+  }
+ ]
+}

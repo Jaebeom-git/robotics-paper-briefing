@@ -1,0 +1,25 @@
+{
+ "date": "2025-09-30",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2509.26633",
+   "citations": null,
+   "cluster": "전이",
+   "code": "https://github.com/amazon-far/holosoma",
+   "date": "2025-09-30",
+   "id": "omniretarget",
+   "image": "https://arxiv.org/html/2509.26633v3/pipeline_v2.png",
+   "project": "https://omniretarget.github.io",
+   "stars": null,
+   "summary": "상호작용 메시로 접촉·공간 관계를 보존하며 리타게팅해 발 미끄러짐·관통 없는 전신 궤적을 생성하고 신체·지형·물체로 증강한다. <mark>보상 항 5개</mark>만으로 <span class='fig'>최대 30초</span> 파쿠르·로코매니퓰레이션",
+   "tags": [
+    "전이",
+    "리타게팅",
+    "휴머노이드",
+    "데이터생성"
+   ],
+   "title": "OmniRetarget — 상호작용을 보존하는 인간→휴머노이드 리타게팅"
+  }
+ ]
+}

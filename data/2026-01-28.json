@@ -1,0 +1,25 @@
+{
+ "date": "2026-01-28",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2601.20334",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/robiemusketeer/faea-sim",
+   "date": "2026-01-28",
+   "id": "faea",
+   "image": "https://opengraph.githubassets.com/1/robiemusketeer/faea-sim",
+   "project": null,
+   "stars": null,
+   "summary": "소프트웨어용 LLM 에이전트 프레임워크를 수정 없이 조작에 적용하는 <mark>시연·미세조정 없는 제어</mark>를 보인다. 특권 상태 접근 조건에서 LIBERO 성공률 <span class='fig'>84.9%</span>, ManiSkill3 85.7%·MetaWorld 96%.",
+   "tags": [
+    "LLM에이전트",
+    "시연없음",
+    "LIBERO",
+    "제로샷"
+   ],
+   "title": "FAEA — 시연 없이 LLM 에이전트 그대로 로봇을 제어"
+  }
+ ]
+}

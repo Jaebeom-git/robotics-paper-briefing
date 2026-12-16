@@ -1,0 +1,44 @@
+{
+ "date": "2026-02-18",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2602.16863",
+   "citations": null,
+   "cluster": "조작",
+   "code": "https://github.com/tylerlum/simtoolreal",
+   "date": "2026-02-18",
+   "id": "simtoolreal",
+   "image": "https://arxiv.org/html/2602.16863v3/Fig1_KEYNOTE_GOOD.png",
+   "project": "https://simtoolreal.github.io/",
+   "stars": null,
+   "summary": "절차 생성한 도구형 프리미티브들로 단일 RL 정책을 학습해 객체·과제별 학습 없이 <mark>도구 일반화</mark>를 달성한다. 기존 방식 대비 <span class='fig'>+37%</span>, 실기 120회 롤아웃·24개 과제에서 검증.",
+   "tags": [
+    "도구조작",
+    "다지",
+    "제로샷",
+    "sim2real"
+   ],
+   "title": "SimToolReal — 도구마다 다시 배우지 않는 제로샷 도구 조작"
+  },
+  {
+   "arxiv": "2602.16710",
+   "citations": null,
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-02-18",
+   "id": "egoscale",
+   "image": "https://arxiv.org/html/2602.16710v1/pull_figure.png",
+   "project": "https://research.nvidia.com/labs/gear/egoscale/",
+   "stars": null,
+   "summary": "행동 라벨링된 인간 영상으로 VLA를 사전학습하면 데이터 규모와 검증 손실 사이 <mark>로그-선형 스케일링 법칙</mark>이 나타난다. <span class='fig'>20,854시간</span> 학습으로 평균 성공률 +54%",
+   "tags": [
+    "전이",
+    "자기중심영상",
+    "VLA",
+    "손재주조작"
+   ],
+   "title": "EgoScale — 자기중심 인간 데이터로 키우는 손재주 조작"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2026-01-12",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2601.07701",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": "https://github.com/project-instinct/InstinctLab/blob/main/source/instinctlab/instinctlab/tasks/shadowing/README.md",
+   "date": "2026-01-12",
+   "id": "deep-whole-body-parkour",
+   "image": "https://arxiv.org/html/2601.07701v1/figures/pipeline.png",
+   "project": "https://project-instinct.github.io/deep-whole-body-parkour",
+   "stars": null,
+   "summary": "외부 지각을 전신 트래킹에 통합해 <mark>지각 기반 범용 모션 제어</mark>를 실현한다. 볼팅·다이브롤을 <span class='fig'>단일 정책</span>으로 비정형 지형에서 수행",
+   "tags": [
+    "전신제어",
+    "지형인식",
+    "모션트래킹",
+    "험지"
+   ],
+   "title": "Deep Whole-body Parkour — 지각을 넣은 전신 모션 트래킹으로 파쿠르"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2026-06-02",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2606.04233",
+   "citations": null,
+   "cluster": "벤치마크",
+   "code": "https://github.com/ripl/ManipulationBenchmarkAudit",
+   "date": "2026-06-02",
+   "id": "manipulation-benchmark-audit",
+   "image": "https://ripl.github.io/manipulation_benchmark_audit/figures/benchmark-reported-results-stacked-area.png",
+   "project": "https://ripl.github.io/manipulation_benchmark_audit/",
+   "stars": null,
+   "summary": "LIBERO·CALVIN 등 5개 벤치마크를 지름길 풀이·통계 유의성·과적합·데이터 의존성 <mark>4가지 실패 모드</mark>로 진단한다. 언어 인코더 없는 <span class='fig'>0.09B 프로브</span>가 LIBERO SOTA급 점수를 낸다",
+   "tags": [
+    "벤치마크",
+    "평가",
+    "LIBERO",
+    "통계검증"
+   ],
+   "title": "벤치마크 감사 — 조작 벤치마크 점수는 무엇을 재는가"
+  }
+ ]
+}

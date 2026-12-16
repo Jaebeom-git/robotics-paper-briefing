@@ -1,0 +1,25 @@
+{
+ "date": "2026-02-25",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2602.22088",
+   "citations": null,
+   "cluster": "조작",
+   "code": "https://github.com/force-policy/ForcePolicy",
+   "date": "2026-02-25",
+   "id": "force-policy",
+   "image": "https://arxiv.org/html/2602.22088v2/teaser.png",
+   "project": "https://force-policy.github.io/",
+   "stars": null,
+   "summary": "시연에서 복원한 <mark>상호작용 프레임</mark>으로 힘 조절과 운동 실행을 분리하고, 전역 비전 정책과 고주파 힘 피드백 지역 정책을 결합한다. 전역-지역 <span class='fig'>2계층</span> 하이브리드 힘-위치 제어로 접촉 안정성과 힘 조절 정확도를 개선.",
+   "tags": [
+    "힘제어",
+    "접촉조작",
+    "하이브리드제어",
+    "힘피드백"
+   ],
+   "title": "Force Policy — 힘과 위치를 상호작용 프레임에서 나눠 제어"
+  }
+ ]
+}

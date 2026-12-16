@@ -1,0 +1,25 @@
+{
+ "date": "2026-03-03",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2603.02856",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-03-03",
+   "id": "rhythm-dual-humanoid",
+   "image": "https://arxiv.org/html/2603.02856v1/figure/pipeline_new.png",
+   "project": null,
+   "stars": null,
+   "summary": "상호작용 인식 리타게팅과 그래프 보상 RL로 <mark>듀얼 휴머노이드 물리 상호작용</mark>을 실기 구현한다. G1 <span class='fig'>2대</span>로 포옹·춤 sim-to-real 전이",
+   "tags": [
+    "전신제어",
+    "사회적상호작용",
+    "G1",
+    "Sim-to-real"
+   ],
+   "title": "Rhythm — 두 대의 휴머노이드가 맞닿아 움직이는 상호작용 제어"
+  }
+ ]
+}

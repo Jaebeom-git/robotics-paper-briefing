@@ -1,0 +1,63 @@
+{
+ "date": "2026-02-10",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2602.10098",
+   "citations": null,
+   "cluster": "월드모델",
+   "code": "https://github.com/ginwind/VLA-JEPA/",
+   "date": "2026-02-10",
+   "id": "vla-jepa",
+   "image": "https://arxiv.org/html/2602.10098v2/experiments.png",
+   "project": "https://ginwind.github.io/VLA-JEPA/",
+   "stars": null,
+   "summary": "미래 프레임은 감독 신호로만 쓰고 입력으로는 쓰지 않는 <mark>누출 없는 상태 예측</mark>으로 외형 편향을 피한다. JEPA 사전학습 후 액션 헤드 미세조정으로 이어지는 <span class='fig'>2단계</span> 레시피.",
+   "tags": [
+    "JEPA",
+    "잠재월드모델",
+    "VLA",
+    "사전학습"
+   ],
+   "title": "VLA-JEPA — 픽셀이 아닌 잠재 상태로 미래를 예측하는 VLA 사전학습"
+  },
+  {
+   "arxiv": "2602.10106",
+   "citations": null,
+   "cluster": "전이",
+   "code": "https://github.com/OpenDriveLab/EgoHumanoid",
+   "date": "2026-02-10",
+   "id": "egohumanoid",
+   "image": "https://arxiv.org/html/2602.10106v2/hardware.png",
+   "project": "https://opendrivelab.com/EgoHumanoid",
+   "stars": null,
+   "summary": "시점·행동 정렬 파이프라인으로 자기중심 인간 시연과 소량 로봇 데이터를 공동학습해 휴머노이드 로코매니퓰레이션을 익힌다. <mark>미지 환경</mark>에서 로봇 전용 대비 <span class='fig'>+51%</span>",
+   "tags": [
+    "전이",
+    "휴머노이드",
+    "자기중심영상",
+    "VLA"
+   ],
+   "title": "EgoHumanoid — 로봇 없는 인간 시연으로 배우는 로코매니퓰레이션"
+  },
+  {
+   "arxiv": "2602.10105",
+   "citations": null,
+   "cluster": "전이",
+   "code": "https://github.com/mujc2021/DexImit-Open",
+   "date": "2026-02-10",
+   "id": "deximit",
+   "image": "https://arxiv.org/html/2602.10105v1/src/pipeline_new.png",
+   "project": "https://mujc2021.github.io/deximit/",
+   "stars": null,
+   "summary": "손-물체 상호작용 복원부터 궤적 합성·증강까지 자동화해 인터넷·생성 영상만으로 물리적으로 타당한 로봇 데이터를 만든다. <mark>추가 정보 없이</mark> 동작하는 <span class='fig'>4단계 파이프라인</span>",
+   "tags": [
+    "전이",
+    "양손조작",
+    "영상변환",
+    "데이터생성"
+   ],
+   "title": "DexImit — 단안 인간 영상을 양손 로봇 데이터로 변환"
+  }
+ ]
+}

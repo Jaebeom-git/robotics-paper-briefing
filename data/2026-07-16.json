@@ -3,6 +3,25 @@
  "note": "추기",
  "papers": [
   {
+   "arxiv": "2607.15163",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-07-16",
+   "id": "scaling-bfm",
+   "image": "https://arxiv.org/html/2607.15163v1/scalebfm_teaser_new.png",
+   "project": null,
+   "stars": null,
+   "summary": "트래킹 패러다임·롤아웃·모션 다양성·Humanoid Transformer를 조율한 <mark>BFM 스케일링</mark>. 전역 모드 MPKPE <span class='fig'>82% 감소</span>",
+   "tags": [
+    "전신제어",
+    "행동기반모델",
+    "모션트래킹",
+    "일반화"
+   ],
+   "title": "Scaling BFM — 행동 파운데이션 모델 스케일링 레시피"
+  },
+  {
    "arxiv": "2607.15275",
    "citations": 56,
    "cluster": "조작",

@@ -1,0 +1,25 @@
+{
+ "date": "2026-07-09",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2607.08448",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/RLinf/RPent",
+   "date": "2026-07-09",
+   "id": "harness-vla",
+   "image": "https://arxiv.org/html/2607.08448v5/figures/scheme.png",
+   "project": "https://harnessvla.github.io/",
+   "stars": null,
+   "summary": "동결된 VLA를 재시도 가능한 접촉 원시행동으로 노출하고 분석 원시행동·실행 메모리와 조합해 <mark>미세조정 없는 재배선</mark>으로 분포 밖 상황에 대응한다. LIBERO-Pro에서 최강 베이스라인 대비 <span class='fig'>+38.6%p</span>, RoboCasa365 +25.4%p.",
+   "tags": [
+    "에이전트하니스",
+    "VLA",
+    "메모리",
+    "장기조작"
+   ],
+   "title": "Harness VLA — 얼린 VLA를 메모리로 길들이는 에이전트 하니스"
+  }
+ ]
+}

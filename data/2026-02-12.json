@@ -1,0 +1,25 @@
+{
+ "date": "2026-02-12",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2602.11929",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-02-12",
+   "id": "fast-wbc",
+   "image": "https://arxiv.org/html/2602.11929v1/FAST_Framework.png",
+   "project": null,
+   "stars": null,
+   "summary": "직교·KL 제약의 경량 잔차 정책과 CoM 인식 제어로 <mark>빠른 적응과 안정적 트래킹</mark>을 양립한다. 분포 밖 모션에서도 <span class='fig'>망각 없이 적응</span>",
+   "tags": [
+    "전신제어",
+    "모션트래킹",
+    "잔차보정",
+    "일반화"
+   ],
+   "title": "FAST — 사전학습 후 빠르게 적응하는 범용 전신 제어"
+  }
+ ]
+}

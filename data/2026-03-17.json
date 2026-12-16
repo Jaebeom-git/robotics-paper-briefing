@@ -1,0 +1,25 @@
+{
+ "date": "2026-03-17",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2603.16666",
+   "citations": null,
+   "cluster": "월드모델",
+   "code": "https://github.com/yuantianyuan01/FastWAM",
+   "date": "2026-03-17",
+   "id": "fast-wam",
+   "image": "https://arxiv.org/html/2603.16666v2/teaser_main_new.png",
+   "project": "https://yuantianyuan01.github.io/FastWAM/",
+   "stars": null,
+   "summary": "학습 때 비디오 공동학습은 유지하고 테스트 때 미래 생성을 건너뛰는 <mark>상상 없는 실행</mark>으로도 성능이 유지됨을 보인다. 지연 <span class='fig'>190ms</span>로 기존 상상-실행 방식보다 4배 이상 빠르다.",
+   "tags": [
+    "월드액션모델",
+    "실시간제어",
+    "비디오공동학습",
+    "추론가속"
+   ],
+   "title": "Fast-WAM — 추론 때 미래 상상을 생략해도 되는 월드 액션 모델"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2025-12-15",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2512.13030",
+   "citations": null,
+   "cluster": "월드모델",
+   "code": "https://github.com/thu-ml/Motus",
+   "date": "2025-12-15",
+   "id": "motus",
+   "image": "https://arxiv.org/html/2512.13030v2/block.png",
+   "project": "https://motus-robotics.github.io/motus",
+   "stars": null,
+   "summary": "이해·비디오 생성·행동 3개 전문가를 MoT로 묶고 스케줄러로 월드모델·VLA·역동역학 모드를 전환하며, 광학흐름으로 <mark>잠재 행동</mark>을 학습한다. 시뮬레이션에서 Pi0.5 대비 <span class='fig'>+45%</span>, X-VLA 대비 +15%.",
+   "tags": [
+    "월드모델",
+    "잠재행동",
+    "MoT",
+    "통합모델"
+   ],
+   "title": "Motus — 이해·생성·행동을 하나로 묶은 잠재 행동 월드모델"
+  }
+ ]
+}

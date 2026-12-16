@@ -1,0 +1,25 @@
+{
+ "date": "2025-11-11",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2511.07820",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2025-11-11",
+   "id": "sonic",
+   "image": "https://arxiv.org/html/2511.07820v1/main_results.png",
+   "project": "https://nvlabs.github.io/SONIC/",
+   "stars": null,
+   "summary": "네트워크·데이터·연산을 함께 키워 <mark>모션 트래킹 파운데이션 모델</mark>을 만든다. <span class='fig'>42M 파라미터</span>, 모캡 700시간·21k GPU시간 학습",
+   "tags": [
+    "전신제어",
+    "모션트래킹",
+    "모션파운데이션",
+    "VLA"
+   ],
+   "title": "SONIC — 모션 트래킹을 스케일업한 NVIDIA 전신 파운데이션"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "date": "2026-03-12",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2603.11558",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/RoboClaw-Robotics/RoboClaw",
+   "date": "2026-03-12",
+   "id": "roboclaw",
+   "image": "https://roboclaw-agibot.github.io/static/images/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE_2026-03-09_154609-removebg-preview.png",
+   "project": "https://roboclaw-agibot.github.io/",
+   "stars": null,
+   "summary": "전진 동작과 역복구 동작을 묶은 <mark>Entangled Action Pairs</mark>로 자가 리셋 데이터 수집을 만들고, 같은 VLM 에이전트가 장기 과제 실행까지 오케스트레이션한다. 장기 과제 성공률 <span class='fig'>+25%</span>, 인간 시간 53.7% 절감.",
+   "tags": [
+    "에이전트",
+    "장기과제",
+    "자가리셋",
+    "VLM"
+   ],
+   "title": "RoboClaw — 수집·학습·실행을 한 VLM 에이전트가 지휘"
+  },
+  {
+   "arxiv": "2603.12120",
+   "citations": null,
+   "cluster": "조작",
+   "code": "https://github.com/craft-hand",
+   "date": "2026-03-12",
+   "id": "craft-hand",
+   "image": "https://arxiv.org/html/2603.12120v2/teaser1.png",
+   "project": "https://craft-hand.github.io/",
+   "stars": null,
+   "summary": "충격이 집중되는 관절에는 연질 소재를, 하중을 받는 링크는 강성을 유지하고 구름접촉 관절로 반복 가능한 궤적을 만드는 <mark>하드-소프트 손</mark>이다. Feix 파지 분류 <span class='fig'>33/33</span> 커버, 제작비 $600 미만·오픈소스 공개 예정.",
+   "tags": [
+    "로봇손",
+    "컴플라이언스",
+    "텐던구동",
+    "오픈소스"
+   ],
+   "title": "CRAFT — 관절은 부드럽게 링크는 단단한 하이브리드 컴플라이언스 손"
+  },
+  {
+   "arxiv": "2603.12243",
+   "citations": null,
+   "cluster": "조작",
+   "code": "https://github.com/amberxie88/handelbot",
+   "date": "2026-03-12",
+   "id": "handelbot",
+   "image": "https://arxiv.org/html/2603.12243v4/Fig2PDF_friendly.png",
+   "project": "https://amberxie88.github.io/handelbot",
+   "stars": null,
+   "summary": "시뮬레이션 정책에 공간 정렬 보정과 잔차 RL을 더한 <mark>빠른 실기 적응</mark>으로 밀리미터 정밀도가 필요한 양손 피아노 연주를 구현한다. 직접 배포 대비 <span class='fig'>1.8배</span> 성능, 실기 상호작용 데이터 30분·5곡 검증.",
+   "tags": [
+    "다지조작",
+    "피아노",
+    "잔차RL",
+    "sim2real"
+   ],
+   "title": "HandelBot — 30분 실기 적응으로 양손 피아노를 치는 로봇"
+  }
+ ]
+}

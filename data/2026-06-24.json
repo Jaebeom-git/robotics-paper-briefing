@@ -1,0 +1,25 @@
+{
+ "date": "2026-06-24",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2606.26428",
+   "citations": null,
+   "cluster": "조작",
+   "code": "https://github.com/kushal2000/play2perfect",
+   "date": "2026-06-24",
+   "id": "play2perfect",
+   "image": "https://arxiv.org/html/2606.26428v4/Play2Perfect_Fig1_v23.png",
+   "project": "https://play2perfect.github.io",
+   "stars": null,
+   "summary": "과제 무관 놀이 사전학습으로 파지·재방향 조작 사전지식을 얻고 정밀 조립에 미세조정하는 <mark>놀이→완성</mark> 프레임워크다. 처음부터 학습 대비 표본효율 <span class='fig'>33배</span>, 0.5mm 간극 삽입 성공률 60%.",
+   "tags": [
+    "다지조작",
+    "놀이사전학습",
+    "정밀조립",
+    "sim2real"
+   ],
+   "title": "Play2Perfect — 정밀 조립 전에 먼저 놀며 배우는 다지 손"
+  }
+ ]
+}

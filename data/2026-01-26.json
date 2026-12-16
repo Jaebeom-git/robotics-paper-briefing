@@ -1,0 +1,25 @@
+{
+ "date": "2026-01-26",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2601.18692",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/Robbyant/lingbot-vla",
+   "date": "2026-01-26",
+   "id": "lingbot-vla",
+   "image": "https://mdn.alipayobjects.com/huamei_u94ywh/afts/img/fkaZRp3UjWwAAAAAgBAAAAgADkxfAQFr/original.png",
+   "project": "https://technology.robbyant.com/lingbot-vla/",
+   "stars": null,
+   "summary": "양팔 구성 9종의 실세계 데이터로 학습한 <mark>비용 효율 VLA 파운데이션</mark>. <span class='fig'>20,000시간</span> 데이터, 8-GPU 학습 처리량 초당 261샘플",
+   "tags": [
+    "VLA",
+    "양팔조작",
+    "오픈소스",
+    "일반화"
+   ],
+   "title": "LingBot-VLA — 실세계 2만 시간으로 학습한 실용 VLA"
+  }
+ ]
+}

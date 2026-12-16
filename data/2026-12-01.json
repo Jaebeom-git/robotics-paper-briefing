@@ -3,6 +3,25 @@
  "note": "2026-12-11 브리핑에서 소개",
  "papers": [
   {
+   "arxiv": "2612.01678",
+   "citations": null,
+   "cluster": "벤치마크",
+   "code": "https://github.com/LocoManBench/LocoMan",
+   "date": "2026-12-01",
+   "id": "locoman",
+   "image": "https://arxiv.org/html/2612.01678v2/benchmark_v13.png",
+   "project": "https://zhutengjie.github.io/LocoMan_page/",
+   "stars": null,
+   "summary": "하체 개입·자세 적응·장기 실행을 강조한 전신 시연 데이터와 4종 평가(정책 역량·통합·sim-to-real·미지 과제)를 제공한다. <mark>제로샷 sim-to-real</mark> 확인, <span class='fig'>121개 과제·14,510 궤적</span>",
+   "tags": [
+    "벤치마크",
+    "데이터셋",
+    "휴머노이드",
+    "로코매니퓰레이션"
+   ],
+   "title": "LocoMan — 전신 로코매니퓰레이션 대규모 데이터·벤치마크"
+  },
+  {
    "arxiv": "2612.01123",
    "citations": 0,
    "cluster": "조작",

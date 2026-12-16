@@ -1,0 +1,25 @@
+{
+ "date": "2026-05-14",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2605.15336",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-05-14",
+   "id": "holomotion-1",
+   "image": "https://arxiv.org/html/2605.15336v1/fig1.png",
+   "project": null,
+   "stars": null,
+   "summary": "웹 영상 복원 모션을 주력으로 한 하이브리드 코퍼스와 MoE 트랜스포머로 <mark>제로샷 전신 트래킹</mark>을 확장한다. 과제별 미세조정 없이 <span class='fig'>실기 직접 전이</span>",
+   "tags": [
+    "전신제어",
+    "모션파운데이션",
+    "인간영상",
+    "제로샷"
+   ],
+   "title": "HoloMotion-1 — 웹 영상 모션을 대량으로 쓴 모션 파운데이션"
+  }
+ ]
+}

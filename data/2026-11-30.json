@@ -3,6 +3,44 @@
  "note": "추기",
  "papers": [
   {
+   "arxiv": "2611.40248",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-11-30",
+   "id": "holosoma-tracker",
+   "image": "https://arxiv.org/html/2611.40248v1/teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "공개 모션 데이터만으로 학습하고 코드·체크포인트·평가 프로토콜을 공개한 <mark>오픈 전신 트래커</mark>. 약 <span class='fig'>850시간</span> 데이터, 베이스라인 9종 동일 조건 비교",
+   "tags": [
+    "전신제어",
+    "모션트래킹",
+    "오픈소스",
+    "G1"
+   ],
+   "title": "Holosoma-Tracker — 공개 데이터만으로 재현 가능한 오픈 트래커"
+  },
+  {
+   "arxiv": "2611.41643",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-11-30",
+   "id": "holomotion-2",
+   "image": "https://arxiv.org/html/2611.41643v1/HoloMotion_v2_Framework_v1.1.png",
+   "project": null,
+   "stars": null,
+   "summary": "희소 포즈·과제 목표·언어까지 받는 생성형 컨트롤러를 미분 가능 월드모델 RL로 후학습한 <mark>범용 전신 제어</mark>. 트래킹 성공률 <span class='fig'>50% 이상 향상</span>, 실기 G1 배포",
+   "tags": [
+    "전신제어",
+    "모션파운데이션",
+    "월드모델",
+    "G1"
+   ],
+   "title": "HoloMotion-2 — 희소 명령까지 받는 생성형 행동 파운데이션"
+  },
+  {
    "arxiv": "2611.41337",
    "citations": 2,
    "cluster": "벤치마크",

@@ -1,0 +1,25 @@
+{
+ "date": "2026-04-16",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2604.15483",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-04-16",
+   "id": "pi-0-7",
+   "image": "https://arxiv.org/html/2604.15483v1/prompts_v4.png",
+   "project": null,
+   "stars": null,
+   "summary": "수행 방식·하위목표 이미지까지 프롬프트에 담는 <mark>다양한 맥락 조건화</mark>로 조종성을 높인다. 처음 보는 세탁 개기를 <span class='fig'>제로샷 교차 전이</span>로 수행",
+   "tags": [
+    "VLA",
+    "에이전트",
+    "일반화",
+    "조작"
+   ],
+   "title": "π0.7 — 맥락 프롬프트로 조종하는 범용 로봇 파운데이션"
+  }
+ ]
+}

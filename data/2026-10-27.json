@@ -1,0 +1,25 @@
+{
+ "date": "2026-10-27",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2610.36452",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-10-27",
+   "id": "stochastic-motion-tokenization",
+   "image": "https://arxiv.org/html/2610.36452v1/robot_behaviors.png",
+   "project": null,
+   "stars": null,
+   "summary": "확률적 모션 토크나이저의 이산 인터페이스로 <mark>생성 모션을 트래커에 직접 조건화</mark>한다. 실기 G1에서 춤·격투 각 <span class='fig'>16.8초</span>, 전환 시퀀스 35초 실행",
+   "tags": [
+    "전신제어",
+    "모션생성",
+    "텍스트제어",
+    "G1"
+   ],
+   "title": "Stochastic Motion Tokenization — 확률 토큰으로 여는 전신 제어 인터페이스"
+  }
+ ]
+}

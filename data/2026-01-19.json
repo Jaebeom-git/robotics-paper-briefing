@@ -1,0 +1,25 @@
+{
+ "date": "2026-01-19",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2601.12993",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-01-19",
+   "id": "being-h0-5",
+   "image": "https://arxiv.org/html/2601.12993v1/dataset_unihand_2.png",
+   "project": null,
+   "stars": null,
+   "summary": "인간 상호작용 흔적을 공통 언어로 삼아 형태가 다른 로봇 간 전이를 노리는 <mark>인간 중심 VLA</mark>. <span class='fig'>35,000시간</span>·30종 구현 사전학습, LIBERO 98.9%",
+   "tags": [
+    "VLA",
+    "인간시연",
+    "정책전이",
+    "일반화"
+   ],
+   "title": "Being-H0.5 — 인간 데이터를 모국어로 삼는 교차 구현 VLA"
+  }
+ ]
+}

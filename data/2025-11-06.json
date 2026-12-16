@@ -1,0 +1,25 @@
+{
+ "date": "2025-11-06",
+ "note": "2026-12-16 백필에서 소개 (지난 1년 핫한 논문)",
+ "papers": [
+  {
+   "arxiv": "2511.04131",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2025-11-06",
+   "id": "bfm-zero",
+   "image": "https://arxiv.org/html/2511.04131v1/teaser_final.png",
+   "project": null,
+   "stars": null,
+   "summary": "모션·목표·보상을 공유 잠재 공간에 임베딩해 재학습 없이 프롬프트로 부르는 <mark>범용 정책</mark>. 실기 G1에서 제로샷 트래킹·목표 도달을 <span class='fig'>단일 정책</span>으로 수행",
+   "tags": [
+    "전신제어",
+    "행동기반모델",
+    "G1",
+    "제로샷"
+   ],
+   "title": "BFM-Zero — 프롬프트로 부르는 행동 파운데이션 모델"
+  }
+ ]
+}
