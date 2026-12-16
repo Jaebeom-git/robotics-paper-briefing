@@ -11,7 +11,7 @@
    "id": "movens-zero",
    "image": "https://movens-zero.github.io/media/figures/intro_v2.webp?v=paper7b9489e",
    "project": "https://movens-zero.github.io",
-   "stars": 42,
+   "stars": 43,
    "summary": "1,500만 휴먼 동작·1만 시간+ 데이터로 만든 <mark>모션 파운데이션 모델</mark>, 텍스트 검색 R@3 <span class='fig'>12.72%→62.57%</span>",
    "tags": [
     "모션파운데이션",

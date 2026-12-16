@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2601.16163",
-   "citations": null,
+   "citations": 662,
    "cluster": "월드모델",
    "code": "https://github.com/NVlabs/cosmos-policy",
    "date": "2026-01-22",
    "id": "cosmos-policy",
    "image": "https://arxiv.org/html/2601.16163v1/fig/cosmos_policy_figure1.jpeg",
    "project": "https://research.nvidia.com/labs/dir/cosmos-policy/",
-   "stars": null,
+   "stars": 903,
    "summary": "Cosmos-Predict2를 단일 단계 후학습해 행동·미래 상태·가치를 모두 잠재 프레임으로 생성하는 <mark>계획 가능한 정책</mark>으로 바꾼다. LIBERO 성공률 <span class='fig'>98.5%</span>, RoboCasa 67.1%.",
    "tags": [
     "월드모델",

@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2603.02856",
-   "citations": null,
+   "citations": 8,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-03-03",

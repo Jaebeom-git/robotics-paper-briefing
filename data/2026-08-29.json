@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2608.29242",
-   "citations": null,
+   "citations": 7,
    "cluster": "전이",
    "code": "https://github.com/xpeng-robotics/AnyWorld",
    "date": "2026-08-29",
    "id": "anyworld",
    "image": "https://arxiv.org/html/2608.29242v2/method_figure_v2.png",
    "project": "https://xpeng-robotics.github.io/anyworld/",
-   "stars": null,
+   "stars": 33,
    "summary": "상호작용을 행동·카메라·신체 요인으로 분해해 쌍 데이터 없이 인간 경험을 다양한 로봇 롤아웃으로 재조합한다. <mark>시각 재조합+행동 보정</mark>이 모두 필요, <span class='fig'>상호작용 1개→다수 롤아웃</span>",
    "tags": [
     "전이",

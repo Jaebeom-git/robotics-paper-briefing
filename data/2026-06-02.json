@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2606.04233",
-   "citations": null,
+   "citations": 31,
    "cluster": "벤치마크",
    "code": "https://github.com/ripl/ManipulationBenchmarkAudit",
    "date": "2026-06-02",
    "id": "manipulation-benchmark-audit",
    "image": "https://ripl.github.io/manipulation_benchmark_audit/figures/benchmark-reported-results-stacked-area.png",
    "project": "https://ripl.github.io/manipulation_benchmark_audit/",
-   "stars": null,
+   "stars": 26,
    "summary": "LIBERO·CALVIN 등 5개 벤치마크를 지름길 풀이·통계 유의성·과적합·데이터 의존성 <mark>4가지 실패 모드</mark>로 진단한다. 언어 인코더 없는 <span class='fig'>0.09B 프로브</span>가 LIBERO SOTA급 점수를 낸다",
    "tags": [
     "벤치마크",

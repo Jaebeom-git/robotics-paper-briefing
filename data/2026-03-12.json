@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2603.11558",
-   "citations": null,
+   "citations": 71,
    "cluster": "에이전트",
    "code": "https://github.com/RoboClaw-Robotics/RoboClaw",
    "date": "2026-03-12",
    "id": "roboclaw",
    "image": "https://roboclaw-agibot.github.io/static/images/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE_2026-03-09_154609-removebg-preview.png",
    "project": "https://roboclaw-agibot.github.io/",
-   "stars": null,
+   "stars": 175,
    "summary": "전진 동작과 역복구 동작을 묶은 <mark>Entangled Action Pairs</mark>로 자가 리셋 데이터 수집을 만들고, 같은 VLM 에이전트가 장기 과제 실행까지 오케스트레이션한다. 장기 과제 성공률 <span class='fig'>+25%</span>, 인간 시간 53.7% 절감.",
    "tags": [
     "에이전트",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2603.12120",
-   "citations": null,
+   "citations": 8,
    "cluster": "조작",
    "code": "https://github.com/craft-hand",
    "date": "2026-03-12",
@@ -42,14 +42,14 @@
   },
   {
    "arxiv": "2603.12243",
-   "citations": null,
+   "citations": 10,
    "cluster": "조작",
    "code": "https://github.com/amberxie88/handelbot",
    "date": "2026-03-12",
    "id": "handelbot",
    "image": "https://arxiv.org/html/2603.12243v4/Fig2PDF_friendly.png",
    "project": "https://amberxie88.github.io/handelbot",
-   "stars": null,
+   "stars": 35,
    "summary": "시뮬레이션 정책에 공간 정렬 보정과 잔차 RL을 더한 <mark>빠른 실기 적응</mark>으로 밀리미터 정밀도가 필요한 양손 피아노 연주를 구현한다. 직접 배포 대비 <span class='fig'>1.8배</span> 성능, 실기 상호작용 데이터 30분·5곡 검증.",
    "tags": [
     "다지조작",

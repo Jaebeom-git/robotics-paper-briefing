@@ -22,7 +22,7 @@ README.md             # 첫 화면. 최근 브리핑 목록과 마지막 업데�
 
 ## 새 소식이 없을 때
 
-아무 파일도 건드리지 않는다. 채팅에는 `오늘 새 논문 소식 없음` 한 줄만 보낸다.
+새 논문은 추가하지 않는다. 단, 아래 지표 캐시 갱신은 새 소식이 없는 날에도 실행하고, 값이 바뀌면 그 변경만 푸시한다. 채팅에는 `오늘 새 논문 소식 없음` 한 줄만 보낸다.
 
 ## 논문 한 편 스키마
 
@@ -68,7 +68,8 @@ README.md             # 첫 화면. 최근 브리핑 목록과 마지막 업데�
 - 인기 점수 = **인용 수 + 코드 스타 수**. 두 지표는 카드에 그대로 보여서(`인용 N · 코드 ★ M`) 기준이 투명하다. 인용이 없는 논문은 0으로 친다.
 - 데이터에는 논문마다 `citations`(인용 수, 모르면 `null`)와 `stars`(코드 스타 수, 코드가 없으면 `null`)를 저장한다. `data/index.json`에는 `metrics_updated`(마지막 측정일)를 둔다.
 - **페이지를 열 때마다 실시간 갱신된다.** `index.html`은 열릴 때 Semantic Scholar 배치 API로 인용 수를, GitHub API로 코드 스타 수를 가져와 숫자를 갈아끼운다(1시간 캐시). API가 막히면(429 등) 저장된 값 그대로 보여준다. 브라우저에서 직접 API를 부르므로 서버가 따로 필요 없다. 두 API 모두 CORS를 허용한다(`Access-Control-Allow-Origin: *`).
-- **매일 아침에는 저장값도 갱신한다.** Semantic Scholar 배치 1회(`POST https://api.semanticscholar.org/graph/v1/paper/batch?fields=citationCount`, ids는 `arXiv:<id>` 형식) + 코드가 있는 레포마다 GitHub API 1회(`GET https://api.github.com/repos/<owner>/<repo>` → `stargazers_count`)로 새 값을 받아 데이터 파일에 쓴다. Semantic Scholar는 키 없이 IP당 100회/5분 제한이라 429가 자주 뜬다. 429가 뜨면 그날은 저장값을 두고 넘어간다. 자주 막히면 무료 API 키를 받아 `S2_API_KEY`로 쓰는 것을 검토한다.
+- **매일 브리핑 실행 시 전체 지표 캐시를 반드시 갱신한다.** 새 논문이 없어도 지표 갱신은 한다. 절차: ① 전체 `data/*.json`에서 모든 논문의 `arxiv`와 `code`를 모은다. ② 인용수는 Semantic Scholar 배치 API(`POST https://api.semanticscholar.org/graph/v1/paper/batch?fields=citationCount`, ids는 `arXiv:<id>` 형식, 50편씩 나눠 호출)로 전체를 측정한다. ③ 스타는 코드가 있는 레포마다 GitHub API(`GET https://api.github.com/repos/<owner>/<repo>` → `stargazers_count`)로 측정한다. ④ 성공한 값은 데이터 파일의 `citations`/`stars` 저장값을 덮어쓰고, 실패한 항목은 기존 저장값을 유지한다(절대 null로 지우지 않는다). ⑤ `data/index.json`의 `metrics_updated`를 오늘 날짜로 갱신하고, 지표만 바뀌어도 푸시해서 홈페이지 캐시가 항상 최신 저장값을 쓰게 한다.
+- rate limit 대응: Semantic Scholar 429나 GitHub 403이 뜨면 간격을 두고 나눠서 재시도한다(예: 20초→40초→60초 백오프, 청크 축소). 그래도 실패하면 그 항목만 기존 저장값으로 두고, 브리핑 보고에 몇 편이 갱신됐고 몇 편이 실패했는지 밝힌다. 자주 막히면 무료 API 키를 받아 `S2_API_KEY`로 쓰는 것을 검토한다.
 - 주의: 논문이 나온 지 며칠 안 됐을 때는 인용이 거의 0이라 인기순이 큰 의미가 없다. 시간이 지나면서 쌓여야 의미가 생긴다. 스타도 코드가 공개된 논문(2026-12-11 기준 3편)에만 있다.
 
 ## 클러스터링과 키워드 정규화

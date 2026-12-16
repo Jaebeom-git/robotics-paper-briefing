@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2612.22772",
-   "citations": null,
+   "citations": 0,
    "cluster": "전신제어",
    "code": "https://github.com/neu-3dvi/DIRECT",
    "date": "2026-12-14",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2612.22298",
-   "citations": null,
+   "citations": 0,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-12-14",

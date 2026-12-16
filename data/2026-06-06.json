@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2606.08278",
-   "citations": null,
+   "citations": 38,
    "cluster": "벤치마크",
    "code": "https://github.com/physical-superintelligence-lab/SIMPLE",
    "date": "2026-06-06",
    "id": "simple",
    "image": "https://arxiv.org/html/2606.08278v2/teaser6_optimized.png",
    "project": "https://psi-lab.ai/SIMPLE",
-   "stars": null,
+   "stars": 392,
    "summary": "MuJoCo 접촉 동역학과 IsaacSim 렌더링을 결합해 전신 정책을 재현 가능하게 평가하고, 시뮬-실세계 성능 상관을 보인다. <mark>제로샷 실로봇 전이</mark>까지 확인, <span class='fig'>16개 과제·50개 장면</span>",
    "tags": [
     "벤치마크",
@@ -23,14 +23,14 @@
   },
   {
    "arxiv": "2606.08059",
-   "citations": 15,
+   "citations": 16,
    "cluster": "전신제어",
    "code": "https://github.com/Mondo-Robotics/PMT",
    "date": "2026-06-06",
    "id": "perceptive-bfm",
    "image": "https://acodedog.github.io/perceptive-bfm/assets/images/hero.jpg",
    "project": "https://acodedog.github.io/perceptive-bfm/",
-   "stars": 323,
+   "stars": 313,
    "summary": "지형을 보는 <mark>전신 추적</mark>으로 인간 동작을 계단·경사에서도 그대로 재현한다. 지형 시험 <span class='fig'>94.0%</span>",
    "tags": [
     "전신제어",

@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2603.09882",
-   "citations": null,
+   "citations": 5,
    "cluster": "조작",
    "code": "https://github.com/SteveOUO/IsaacLab-nonPrehensile",
    "date": "2026-03-10",
    "id": "dapl",
    "image": "https://arxiv.org/html/2603.09882v2/dap_pipeline.png",
    "project": "https://pku-epic.github.io/DAPL/",
-   "stars": null,
+   "stars": 17,
    "summary": "접촉으로 생기는 객체 동역학 표현을 명시적 월드모델링으로 학습해 RL을 조건화하는 <mark>동역학 인식 정책학습</mark>으로, 수작업 접촉 휴리스틱 없이 외재적 손재주가 발현된다. 미지 클러터 장면 성공률 <span class='fig'>+25% 이상</span>, 실기 약 50%.",
    "tags": [
     "외재적손재주",

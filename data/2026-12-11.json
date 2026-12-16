@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2612.19032",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-12-11",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2612.19342",
-   "citations": null,
+   "citations": 0,
    "cluster": "전이",
    "code": null,
    "date": "2026-12-11",
@@ -42,7 +42,7 @@
   },
   {
    "arxiv": "2612.18396",
-   "citations": null,
+   "citations": 0,
    "cluster": "조작",
    "code": null,
    "date": "2026-12-11",
@@ -61,7 +61,7 @@
   },
   {
    "arxiv": "2612.18505",
-   "citations": null,
+   "citations": 0,
    "cluster": "월드모델",
    "code": null,
    "date": "2026-12-11",
@@ -80,7 +80,7 @@
   },
   {
    "arxiv": "2612.18668",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-12-11",
@@ -99,7 +99,7 @@
   },
   {
    "arxiv": "2612.18819",
-   "citations": null,
+   "citations": 0,
    "cluster": "전이",
    "code": null,
    "date": "2026-12-11",
@@ -118,7 +118,7 @@
   },
   {
    "arxiv": "2612.18778",
-   "citations": null,
+   "citations": 0,
    "cluster": "조작",
    "code": null,
    "date": "2026-12-11",
@@ -137,14 +137,14 @@
   },
   {
    "arxiv": "2612.19034",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": "https://github.com/sarapieri/plami",
    "date": "2026-12-11",
    "id": "plami",
    "image": "https://arxiv.org/html/2612.19034v1/teaser_arxiv.png",
    "project": "https://www.di.ens.fr/willow/research/plami/",
-   "stars": 1,
+   "stars": 3,
    "summary": "얼린 VLA에 하위 과제를 맡기고 에이전트는 <mark>감시와 선택적 개입</mark>만 맡아 실패를 진단·복구한다. RoboCasa365 성공률 <span class='fig'>+16.7%p</span>, 추론 비용 3.6배 절감",
    "tags": [
     "에이전트",

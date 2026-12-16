@@ -49,7 +49,7 @@
    "id": "emelia",
    "image": "https://arxiv.org/html/2612.16207v1/figures/fig1_teaser.png",
    "project": "https://nangongyeee.github.io/Emelia/",
-   "stars": 6,
+   "stars": 10,
    "summary": "목적지만 주어지면 탐색·숙달·증류 루프로 실행 가능한 <mark>레퍼런스 라이브러리</mark>를 함께 키운다. Unitree G1 실기 <span class='fig'>122/128회 성공, 낙상 0회</span>",
    "tags": [
     "전신제어",
@@ -87,7 +87,7 @@
    "id": "live-imitation",
    "image": "https://arxiv.org/html/2612.16126v1/fig1_teaser_grid.png",
    "project": null,
-   "stars": 103,
+   "stars": 132,
    "summary": "오프라인 데모 없이 무작위 초기화에서 인간 개입과 동시에 <mark>라이브 업데이트</mark>한다. 양팔 9개 과제 중 7개를 <span class='fig'>17~40분 만에 88~100%</span> 성공",
    "tags": [
     "모방학습",
@@ -106,7 +106,7 @@
    "id": "wm4vla",
    "image": "https://wm4vla.github.io/assets/img/hero-cover.webp",
    "project": "https://wm4vla.github.io",
-   "stars": 17,
+   "stars": 25,
    "summary": "월드모델이 실행 시점 관측을 미리 예측해 VLA의 <mark>관측-실행 어긋남</mark>을 해소한다. 지연 <span class='fig'>4.18초 → 31.3ms</span> (RTX 4090 1장)",
    "tags": [
     "VLA",
@@ -125,7 +125,7 @@
    "id": "midivla",
    "image": "https://weiyu0726.github.io/page/midivla/assets/robot-task-01-poster.jpg",
    "project": "https://weiyu0726.github.io/midivla/",
-   "stars": 25,
+   "stars": 29,
    "summary": "라벨 없는 인터넷 영상에서 <mark>다중 스케일 잠재 행동</mark>을 뽑아 VLA 사전학습 의사 라벨로 쓴다. SimplerEnv <span class='fig'>52.1% → 64.6%</span>",
    "tags": [
     "VLA",
@@ -137,7 +137,7 @@
   },
   {
    "arxiv": "2612.16256",
-   "citations": 0,
+   "citations": 1,
    "cluster": "월드모델",
    "code": null,
    "date": "2026-12-10",

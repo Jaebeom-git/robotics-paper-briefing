@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2602.11236",
-   "citations": null,
+   "citations": 190,
    "cluster": "에이전트",
    "code": "https://github.com/amap-cvlab/ABot-Manipulation",
    "date": "2026-02-11",
    "id": "abot-m0",
    "image": "https://arxiv.org/html/2602.11236v1/figure/bot5.png",
    "project": "https://amap-cvlab.github.io/ABot-Manipulation/",
-   "stars": null,
+   "stars": 709,
    "summary": "행동이 저차원 매니폴드 위에 있다는 가설로 디노이징을 투영으로 바꾼 <mark>행동 매니폴드 학습</mark>. <span class='fig'>9500시간</span>·600만 궤적 UniACT 데이터셋 구축",
    "tags": [
     "VLA",
@@ -23,14 +23,14 @@
   },
   {
    "arxiv": "2602.11075",
-   "citations": null,
+   "citations": 75,
    "cluster": "월드모델",
    "code": "https://github.com/OpenDriveLab/RISE",
    "date": "2026-02-11",
    "id": "rise",
    "image": "https://arxiv.org/html/2602.11075v2/teaser_compressed.png",
    "project": "https://opendrivelab.com/RISE/",
-   "stars": null,
+   "stars": 398,
    "summary": "다중시점 미래 예측과 진행 가치 평가를 결합한 <mark>구성적 월드모델</mark> 안에서 상상 롤아웃으로 정책을 갱신해 실기 상호작용 없이 개선한다. 동적 벽돌 분류 <span class='fig'>+35%p 이상</span>, 배낭 패킹 +45%p.",
    "tags": [
     "월드모델",

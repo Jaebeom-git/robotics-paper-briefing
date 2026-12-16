@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2601.20334",
-   "citations": null,
+   "citations": 24,
    "cluster": "에이전트",
    "code": "https://github.com/robiemusketeer/faea-sim",
    "date": "2026-01-28",
    "id": "faea",
    "image": "https://opengraph.githubassets.com/1/robiemusketeer/faea-sim",
    "project": null,
-   "stars": null,
+   "stars": 20,
    "summary": "소프트웨어용 LLM 에이전트 프레임워크를 수정 없이 조작에 적용하는 <mark>시연·미세조정 없는 제어</mark>를 보인다. 특권 상태 접근 조건에서 LIBERO 성공률 <span class='fig'>84.9%</span>, ManiSkill3 85.7%·MetaWorld 96%.",
    "tags": [
     "LLM에이전트",
