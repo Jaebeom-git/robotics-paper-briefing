@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2603.16666",
-   "citations": 749,
+   "citations": 758,
    "cluster": "월드모델",
    "code": "https://github.com/yuantianyuan01/FastWAM",
    "date": "2026-03-17",

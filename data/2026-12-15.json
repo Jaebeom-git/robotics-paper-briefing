@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-15",
+ "note": "2026-12-17 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.24864",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-15",
+   "id": "extra",
+   "image": "https://arxiv.org/html/2612.24864v1/teaser_v2.png",
+   "project": null,
+   "stars": null,
+   "summary": "명령 위치와 도달 위치의 <mark>접촉 오프셋</mark>을 시연에서 읽어 힘 센서 없이 누르는 힘을 분리한다. 실로봇 접촉 과제 π0.5 <span class='fig'>40%→85%</span>",
+   "tags": [
+    "VLA",
+    "접촉조작",
+    "힘추정",
+    "실로봇"
+   ],
+   "title": "ExTra — 힘 센서 없이 접촉을 배우는 VLA"
+  },
+  {
+   "arxiv": "2612.24612",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-15",
+   "id": "chimera",
+   "image": "https://arxiv.org/html/2612.24612v1/Robotic_Assembly_Workflow_Infographic.png",
+   "project": null,
+   "stars": null,
+   "summary": "학습 정책과 모델 기반 제어를 <mark>고수준 추론</mark>으로 엮고 사람 개입 잔차학습으로 정밀도를 높인다. 가구 조립 전체 성공 <span class='fig'>80%</span> (π0.5 0%)",
+   "tags": [
+    "에이전트",
+    "조작",
+    "장기작업",
+    "휴머노이드"
+   ],
+   "title": "CHIMERA — 휴머노이드 가구 조립을 끝내는 하이브리드 지능"
+  },
+  {
+   "arxiv": "2612.23821",
+   "citations": 0,
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-12-15",
+   "id": "xretarget",
+   "image": "https://arxiv.org/html/2612.23821v1/teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "키포인트 위치 대신 <mark>링크 방향과 발 접촉 타이밍</mark>을 옮겨 체형이 다른 로봇에도 기하 제약을 지킨다. 휴머노이드 6종 <span class='fig'>1,020회</span> 전이 평가",
+   "tags": [
+    "정책전이",
+    "리타게팅",
+    "전신제어",
+    "G1"
+   ],
+   "title": "XRetarget — 링크 방향으로 옮기는 로봇 간 모션 리타게팅"
+  },
+  {
+   "arxiv": "2612.23701",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-15",
+   "id": "sigma0-loco-manipulation",
+   "image": "https://arxiv.org/html/2612.23701v1/figure1_overview.png",
+   "project": null,
+   "stars": null,
+   "summary": "손-물체 상호작용 사전과 전신 협응 사전을 따로 배워 <mark>리타게팅 없이</mark> 로봇 동작으로 결합한다. SIMPLE 6개 과제 <span class='fig'>92.8%</span> 성공",
+   "tags": [
+    "VLA",
+    "전신제어",
+    "인간영상",
+    "데이터효율"
+   ],
+   "title": "Σ0 — 인간 상호작용·동작 사전으로 배우는 로코매니퓰레이션"
+  },
+  {
+   "arxiv": "2612.23596",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": "https://github.com/SuperVisualMimic/SuperVisualMimic",
+   "date": "2026-12-15",
+   "id": "super-visual-mimic",
+   "image": "https://supervisualmimic.github.io/media/parkour-wide-poster.webp",
+   "project": "https://supervisualmimic.github.io/",
+   "stars": null,
+   "summary": "지형 인식 <mark>미분 가능 월드모델</mark>로 시각 정책과 모션 트래커를 한 단계에서 함께 최적화한다. 파쿠르에서 <span class='fig'>2 GPU-시간 미만</span>으로 41시간 베이스라인 추월",
+   "tags": [
+    "월드모델",
+    "전신제어",
+    "파쿠르",
+    "지각제어"
+   ],
+   "title": "Super Visual Mimic — 몇 시간 만에 배우는 지각형 휴머노이드 제어"
+  }
+ ]
+}

@@ -3,6 +3,63 @@
  "note": "2026-12-16 브리핑에서 소개",
  "papers": [
   {
+   "arxiv": "2612.22832",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-14",
+   "id": "matcha",
+   "image": "https://matcha-humanoid.github.io/media/demo/poster.jpg?v=dfe4b081",
+   "project": "https://matcha-humanoid.github.io/",
+   "stars": null,
+   "summary": "목표 가중치만 주면 <mark>동결된 트래커 4개</mark> 중 골라 참조 동작을 되감아 이어 붙인다. 실기 G1 <span class='fig'>30회 중 28회</span> 완주 (수작업 전환 14회)",
+   "tags": [
+    "모션트래킹",
+    "스케줄러",
+    "전신제어",
+    "G1"
+   ],
+   "title": "MATCHA — 잘하는 트래커를 골라 쓰는 휴머노이드 스케줄러"
+  },
+  {
+   "arxiv": "2612.23185",
+   "citations": 0,
+   "cluster": "조작",
+   "code": null,
+   "date": "2026-12-14",
+   "id": "human-meta-human-humanoid",
+   "image": "https://swjthedad.github.io/hmh/assets/social.jpg",
+   "project": "https://swjthedad.github.io/hmh/",
+   "stars": null,
+   "summary": "단일 3인칭 영상을 접촉 구간·전신 리타게팅·월드모델 제어로 <mark>실행 가능한 시연</mark>으로 바꾼다. MuJoCo 무작위 시행 <span class='fig'>76.7%</span> 추적 성공",
+   "tags": [
+    "인간영상",
+    "덱스터러스핸드",
+    "전신제어",
+    "데이터"
+   ],
+   "title": "Human, Meta-Human, Humanoid — 3인칭 영상으로 만드는 전신 덱스터러스 데이터"
+  },
+  {
+   "arxiv": "2612.22962",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-14",
+   "id": "supersafe",
+   "image": "https://supersafe-humanoid.github.io/static/images/og.jpg",
+   "project": "https://supersafe-humanoid.github.io/",
+   "stars": null,
+   "summary": "추적 정책과 <mark>전방 불변 집합</mark>을 함께 합성해 안전 예산 안에서 민첩한 동작을 따라간다. 인증 집합 안 공 공격 충돌률 <span class='fig'>8.53%</span> (밖 59.44%)",
+   "tags": [
+    "전신제어",
+    "안전",
+    "제약강화학습",
+    "월드모델"
+   ],
+   "title": "SuperSafe — 안전 인증서까지 함께 배우는 전신 제어"
+  },
+  {
    "arxiv": "2612.22772",
    "citations": 0,
    "cluster": "전신제어",

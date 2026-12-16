@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2607.08448",
-   "citations": 205,
+   "citations": 209,
    "cluster": "에이전트",
    "code": "https://github.com/RLinf/RPent",
    "date": "2026-07-09",

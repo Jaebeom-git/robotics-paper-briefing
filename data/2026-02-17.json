@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2602.15827",
-   "citations": 88,
+   "citations": 89,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-02-17",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2602.15922",
-   "citations": 905,
+   "citations": 914,
    "cluster": "월드모델",
    "code": "https://github.com/dreamzero0/dreamzero",
    "date": "2026-02-17",

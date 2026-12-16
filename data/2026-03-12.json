@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2603.11558",
-   "citations": 71,
+   "citations": 72,
    "cluster": "에이전트",
    "code": "https://github.com/RoboClaw-Robotics/RoboClaw",
    "date": "2026-03-12",
