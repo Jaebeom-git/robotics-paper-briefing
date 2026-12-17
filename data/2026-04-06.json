@@ -30,7 +30,7 @@
    "id": "starvla",
    "image": "https://arxiv.org/html/2604.05014v1/vla-form.png",
    "project": null,
-   "stars": 4046,
+   "stars": 4045,
    "summary": "백본과 액션 헤드를 독립 교체할 수 있는 <mark>모듈형 VLA 프레임워크</mark>. LIBERO 등 <span class='fig'>5개 벤치마크</span> 통합 평가, 재현 레시피 공개",
    "tags": [
     "VLA",
