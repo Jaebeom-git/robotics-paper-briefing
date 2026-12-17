@@ -3,6 +3,25 @@
  "note": "2026-12-17 브리핑에서 소개",
  "papers": [
   {
+   "arxiv": "2612.25410",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-15",
+   "id": "egotrack",
+   "image": "https://arxiv.org/html/2612.25410v1/teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "공개 1인칭 영상에 로봇 팔을 합성해 <mark>월드-액션 모델</mark>을 사전학습하고 소량 텔레옵으로 적응한다. 같은 텔레옵 예산에서 과정 성공률 <span class='fig'>63.2%</span> (텔레옵만 32.9%)",
+   "tags": [
+    "월드모델",
+    "인간영상",
+    "전신제어",
+    "G1"
+   ],
+   "title": "EgoTrack — 1인칭 인간 시연으로 배우는 휴머노이드 로코매니퓰레이션"
+  },
+  {
    "arxiv": "2612.24864",
    "citations": 0,
    "cluster": "에이전트",
@@ -87,7 +106,7 @@
    "id": "super-visual-mimic",
    "image": "https://supervisualmimic.github.io/media/parkour-wide-poster.webp",
    "project": "https://supervisualmimic.github.io/",
-   "stars": 193,
+   "stars": 244,
    "summary": "지형 인식 <mark>미분 가능 월드모델</mark>로 시각 정책과 모션 트래커를 한 단계에서 함께 최적화한다. 파쿠르에서 <span class='fig'>2 GPU-시간 미만</span>으로 41시간 베이스라인 추월",
    "tags": [
     "월드모델",

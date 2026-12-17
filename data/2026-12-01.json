@@ -11,7 +11,7 @@
    "id": "locoman",
    "image": "https://arxiv.org/html/2612.01678v2/benchmark_v13.png",
    "project": "https://zhutengjie.github.io/LocoMan_page/",
-   "stars": 30,
+   "stars": 31,
    "summary": "하체 개입·자세 적응·장기 실행을 강조한 전신 시연 데이터와 4종 평가(정책 역량·통합·sim-to-real·미지 과제)를 제공한다. <mark>제로샷 sim-to-real</mark> 확인, <span class='fig'>121개 과제·14,510 궤적</span>",
    "tags": [
     "벤치마크",

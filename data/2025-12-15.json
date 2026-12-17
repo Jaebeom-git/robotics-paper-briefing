@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2512.13030",
-   "citations": 526,
+   "citations": 531,
    "cluster": "월드모델",
    "code": "https://github.com/thu-ml/Motus",
    "date": "2025-12-15",
    "id": "motus",
    "image": "https://arxiv.org/html/2512.13030v2/block.png",
    "project": "https://motus-robotics.github.io/motus",
-   "stars": 1324,
+   "stars": 1323,
    "summary": "이해·비디오 생성·행동 3개 전문가를 MoT로 묶고 스케줄러로 월드모델·VLA·역동역학 모드를 전환하며, 광학흐름으로 <mark>잠재 행동</mark>을 학습한다. 시뮬레이션에서 Pi0.5 대비 <span class='fig'>+45%</span>, X-VLA 대비 +15%.",
    "tags": [
     "월드모델",

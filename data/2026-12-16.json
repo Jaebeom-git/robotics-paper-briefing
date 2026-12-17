@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-16",
+ "note": "2026-12-18 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.26856",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-16",
+   "id": "gigabrain-r0",
+   "image": "https://arxiv.org/html/2612.26856v1/02_framework.png",
+   "project": "https://gigaai.cc/blog/gigabrain-r0",
+   "stars": null,
+   "summary": "감독 에이전트가 채점·리셋·예외처리를 맡아 <mark>재귀적 자기개선</mark>으로 정밀 조작을 계속 연습한다. 5개 과제 연속 시행 성공률 <span class='fig'>약 100%</span>",
+   "tags": [
+    "에이전트",
+    "VLA",
+    "온라인RL",
+    "조작"
+   ],
+   "title": "GigaBrain-R0 — 스스로 연습하며 고쳐지는 정밀 조작 온라인 RL"
+  },
+  {
+   "arxiv": "2612.26546",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": "https://github.com/ailab-pku/BadmintonLab-Motion/tree/main",
+   "date": "2026-12-16",
+   "id": "freestrike",
+   "image": "https://arxiv.org/html/2612.26546v1/overview.png",
+   "project": null,
+   "stars": 4,
+   "summary": "균형·접근·송구 목표를 서로 양립하게 설계해 <mark>라켓-셔틀 접촉</mark>까지 전신으로 학습한다. 실기 84회 피드 중 <span class='fig'>64.3%</span>가 속도·방향 기준 충족",
+   "tags": [
+    "전신제어",
+    "강화학습",
+    "접촉",
+    "실로봇"
+   ],
+   "title": "FreeStrike — 휴머노이드 배드민턴을 배우는 전신 RL"
+  },
+  {
+   "arxiv": "2612.26521",
+   "citations": 0,
+   "cluster": "전이",
+   "code": "https://github.com/bear-ty/MooM",
+   "date": "2026-12-16",
+   "id": "moom",
+   "image": "https://arxiv.org/html/2612.26521v1/Fig1_P18.png",
+   "project": "https://bear-ty.github.io/MooM_web",
+   "stars": 14,
+   "summary": "단안 영상·모캡·텍스트·키프레임을 공유 공간에 모아 리타게팅 없이 <mark>로봇 관절 궤적</mark>을 직접 예측한다. 새 휴머노이드 확장은 디코더 <span class='fig'>1개</span> 학습으로 끝난다",
+   "tags": [
+    "정책전이",
+    "멀티모달",
+    "모션생성",
+    "전신제어"
+   ],
+   "title": "MooM — 영상·텍스트·키프레임을 모든 휴머노이드 관절 궤적으로"
+  },
+  {
+   "arxiv": "2612.26246",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-16",
+   "id": "hoi2roi",
+   "image": "https://arxiv.org/html/2612.26246v1/teaser_real.png",
+   "project": null,
+   "stars": null,
+   "summary": "생성 모델은 얼린 채 온라인 잠재 스티어링과 결함 인식 미세조정으로 <mark>생성 모션의 오류</mark>를 실행 중 흡수한다. 실기 G1 집기 성공률 <span class='fig'>88.3%</span> (기존 0%)",
+   "tags": [
+    "전신제어",
+    "생성모델",
+    "실로봇",
+    "G1"
+   ],
+   "title": "HOI2ROI — 생성된 인간-물체 상호작용을 실기 휴머노이드가 그대로 실행"
+  },
+  {
+   "arxiv": "2612.26114",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": "https://github.com/robota-ai/robota",
+   "date": "2026-12-16",
+   "id": "narcissus",
+   "image": "https://jin-cao-tma.github.io/narcissus/media/posters/bear/narcissus_v73_hero_poster.jpg",
+   "project": "https://jin-cao-tma.github.io/narcissus/",
+   "stars": 87,
+   "summary": "일반 로봇 영상에서 물리·광학을 분리한 <mark>real-to-sim 디지털 트윈</mark>을 만들어 에이전트가 연습하고 실기로 전이한다. 한 번 보정으로 처음 보는 배치 <span class='fig'>5개</span>에 무중단 전이",
+   "tags": [
+    "에이전트",
+    "sim-to-real",
+    "디지털트윈",
+    "벤치마크"
+   ],
+   "title": "Narcissus — 어떤 영상이든 어떤 로봇이든 real-to-sim 쌍둥이로"
+  },
+  {
+   "arxiv": "2612.26057",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-16",
+   "id": "extendbfm",
+   "image": "https://extendbfm.github.io/assets/img/teaser.jpg",
+   "project": "https://extendbfm.github.io",
+   "stars": null,
+   "summary": "전신 운동과 환경 변화를 함께 예측하고 <mark>접촉 레이블</mark>을 인터페이스에 넣어 BFM을 상호작용까지 넓힌다. 이동·지형·물체 <span class='fig'>3개 스위트</span>를 미세조정 없이 평가",
+   "tags": [
+    "전신제어",
+    "행동기반모델",
+    "접촉",
+    "sim-to-real"
+   ],
+   "title": "ExtendBFM — 접촉까지 아는 행동 기반모델로 확장"
+  },
+  {
+   "arxiv": "2612.25745",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-16",
+   "id": "web-vla",
+   "image": "https://fffstrong.github.io/Web-VLA/assets/figures/teaser_overview.jpg",
+   "project": "https://fffstrong.github.io/Web-VLA/",
+   "stars": null,
+   "summary": "3인칭 인터넷 영상에서 행동 감독을 뽑아 <mark>85K시간</mark> 규모로 VLA를 사전학습한다. RoboTwin 2.0 평균 성공률 <span class='fig'>76.22%</span>로 평가 방법 중 1위",
+   "tags": [
+    "VLA",
+    "인터넷영상",
+    "사전학습",
+    "조작"
+   ],
+   "title": "Web-VLA — 인터넷 영상으로 사전학습하는 범용 VLA"
+  },
+  {
+   "arxiv": "2612.25700",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-16",
+   "id": "wmsysid",
+   "image": "https://arxiv.org/html/2612.25700v1/fig_overview_top.png",
+   "project": "https://wenxichen2746.github.io/WMsysID/",
+   "stars": null,
+   "summary": "미분 가능한 월드모델의 다단계 예측 오차로 <mark>동역학 파라미터</mark>를 시뮬레이터 없이 직접 맞춘다. 휴머노이드 실기 불필요한 스텝 <span class='fig'>24.9%→5.9%</span>",
+   "tags": [
+    "월드모델",
+    "시스템식별",
+    "sim-to-real",
+    "전신제어"
+   ],
+   "title": "WMsysID — 월드모델로 몇 초 만에 맞추는 로봇 동역학"
+  }
+ ]
+}

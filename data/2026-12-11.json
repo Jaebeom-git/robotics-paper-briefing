@@ -144,7 +144,7 @@
    "id": "plami",
    "image": "https://arxiv.org/html/2612.19034v1/teaser_arxiv.png",
    "project": "https://www.di.ens.fr/willow/research/plami/",
-   "stars": 3,
+   "stars": 9,
    "summary": "얼린 VLA에 하위 과제를 맡기고 에이전트는 <mark>감시와 선택적 개입</mark>만 맡아 실패를 진단·복구한다. RoboCasa365 성공률 <span class='fig'>+16.7%p</span>, 추론 비용 3.6배 절감",
    "tags": [
     "에이전트",

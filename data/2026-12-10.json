@@ -49,7 +49,7 @@
    "id": "emelia",
    "image": "https://arxiv.org/html/2612.16207v1/figures/fig1_teaser.png",
    "project": "https://nangongyeee.github.io/Emelia/",
-   "stars": 10,
+   "stars": 11,
    "summary": "목적지만 주어지면 탐색·숙달·증류 루프로 실행 가능한 <mark>레퍼런스 라이브러리</mark>를 함께 키운다. Unitree G1 실기 <span class='fig'>122/128회 성공, 낙상 0회</span>",
    "tags": [
     "전신제어",
@@ -87,7 +87,7 @@
    "id": "live-imitation",
    "image": "https://arxiv.org/html/2612.16126v1/fig1_teaser_grid.png",
    "project": null,
-   "stars": 136,
+   "stars": 139,
    "summary": "오프라인 데모 없이 무작위 초기화에서 인간 개입과 동시에 <mark>라이브 업데이트</mark>한다. 양팔 9개 과제 중 7개를 <span class='fig'>17~40분 만에 88~100%</span> 성공",
    "tags": [
     "모방학습",

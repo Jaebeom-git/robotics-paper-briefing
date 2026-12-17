@@ -11,7 +11,7 @@
    "id": "robotdlss",
    "image": "https://arxiv.org/html/2612.14021v1/method.png",
    "project": "https://allenai.github.io/RobotDLSS",
-   "stars": 61,
+   "stars": 62,
    "summary": "실제 사진 몇 장만으로 시뮬레이션 영상을 <mark>픽셀 정렬 실사 렌더링</mark>하는 1-step 확산 모델. H100에서 <span class='fig'>14.5 FPS</span>",
    "tags": [
     "sim-to-real",

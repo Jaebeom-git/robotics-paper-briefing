@@ -30,7 +30,7 @@
    "id": "specrua",
    "image": "https://arxiv.org/html/2612.14929v1/SpecRUA_Overall_Pipeline_r1.svg",
    "project": null,
-   "stars": 6,
+   "stars": 7,
    "summary": "LLM 로봇 에이전트의 도구 호출을 <mark>추측 실행</mark>으로 겹쳐 지연을 줄인다. 종단 지연 <span class='fig'>최대 −19.0%</span>, LLM 토큰 −20.3%",
    "tags": [
     "에이전트",

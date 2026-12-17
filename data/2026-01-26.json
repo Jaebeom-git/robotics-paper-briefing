@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2601.18692",
-   "citations": 189,
+   "citations": 190,
    "cluster": "에이전트",
    "code": "https://github.com/Robbyant/lingbot-vla",
    "date": "2026-01-26",
    "id": "lingbot-vla",
    "image": "https://mdn.alipayobjects.com/huamei_u94ywh/afts/img/fkaZRp3UjWwAAAAAgBAAAAgADkxfAQFr/original.png",
    "project": "https://technology.robbyant.com/lingbot-vla/",
-   "stars": 1920,
+   "stars": 1921,
    "summary": "양팔 구성 9종의 실세계 데이터로 학습한 <mark>비용 효율 VLA 파운데이션</mark>. <span class='fig'>20,000시간</span> 데이터, 8-GPU 학습 처리량 초당 261샘플",
    "tags": [
     "VLA",

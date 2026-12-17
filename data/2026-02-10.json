@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2602.10098",
-   "citations": 221,
+   "citations": 224,
    "cluster": "월드모델",
    "code": "https://github.com/ginwind/VLA-JEPA/",
    "date": "2026-02-10",
    "id": "vla-jepa",
    "image": "https://arxiv.org/html/2602.10098v2/experiments.png",
    "project": "https://ginwind.github.io/VLA-JEPA/",
-   "stars": 642,
+   "stars": 643,
    "summary": "미래 프레임은 감독 신호로만 쓰고 입력으로는 쓰지 않는 <mark>누출 없는 상태 예측</mark>으로 외형 편향을 피한다. JEPA 사전학습 후 액션 헤드 미세조정으로 이어지는 <span class='fig'>2단계</span> 레시피.",
    "tags": [
     "JEPA",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2602.10106",
-   "citations": 67,
+   "citations": 68,
    "cluster": "전이",
    "code": "https://github.com/OpenDriveLab/EgoHumanoid",
    "date": "2026-02-10",
