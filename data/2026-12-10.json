@@ -106,7 +106,7 @@
    "id": "wm4vla",
    "image": "https://wm4vla.github.io/assets/img/hero-cover.webp",
    "project": "https://wm4vla.github.io",
-   "stars": 26,
+   "stars": 28,
    "summary": "월드모델이 실행 시점 관측을 미리 예측해 VLA의 <mark>관측-실행 어긋남</mark>을 해소한다. 지연 <span class='fig'>4.18초 → 31.3ms</span> (RTX 4090 1장)",
    "tags": [
     "VLA",

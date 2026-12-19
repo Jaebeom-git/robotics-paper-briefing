@@ -11,7 +11,7 @@
    "id": "textop",
    "image": "https://arxiv.org/html/2602.07439v1/method-v4-clip.png",
    "project": "https://text-op.github.io/",
-   "stars": 555,
+   "stars": 556,
    "summary": "자기회귀 모션 디퓨전이 짧은 궤적을 스트리밍 생성하고 트래커가 실행하는 <mark>실시간 텍스트 제어</mark>. 춤·점프 전환을 <span class='fig'>연속 실행 중</span> 명령 변경으로 수행",
    "tags": [
     "텍스트제어",

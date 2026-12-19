@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2603.11558",
-   "citations": 72,
+   "citations": 73,
    "cluster": "에이전트",
    "code": "https://github.com/RoboClaw-Robotics/RoboClaw",
    "date": "2026-03-12",
@@ -42,7 +42,7 @@
   },
   {
    "arxiv": "2603.12243",
-   "citations": 10,
+   "citations": 11,
    "cluster": "조작",
    "code": "https://github.com/amberxie88/handelbot",
    "date": "2026-03-12",

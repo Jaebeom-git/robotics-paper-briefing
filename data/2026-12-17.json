@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2612.29351",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": "https://github.com/AgibotTech/EgoCraft",
    "date": "2026-12-17",
    "id": "egocraft",
    "image": "https://arxiv.org/html/2612.29351v1/egocraft_dataset.png",
    "project": null,
-   "stars": 2,
+   "stars": 3,
    "summary": "자기중심 인간 영상을 시각·VQA·행동 감독으로 바꿔 <mark>VLA 사전학습</mark>에 쓴다. RoboCasa GR1 성공률 <span class='fig'>87.08%</span>",
    "tags": [
     "VLA",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2612.29342",
-   "citations": null,
+   "citations": 0,
    "cluster": "월드모델",
    "code": "https://github.com/DAGroup-PKU/SwiftWAM",
    "date": "2026-12-17",
@@ -42,7 +42,7 @@
   },
   {
    "arxiv": "2612.29333",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-12-17",
@@ -61,7 +61,7 @@
   },
   {
    "arxiv": "2612.29055",
-   "citations": null,
+   "citations": 0,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-12-17",
@@ -80,14 +80,14 @@
   },
   {
    "arxiv": "2612.29037",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": "https://github.com/iPPLab/DirectAct",
    "date": "2026-12-17",
    "id": "directact",
    "image": "https://arxiv.org/html/2612.29037v1/real-world-tasks.png",
    "project": null,
-   "stars": 12,
+   "stars": 13,
    "summary": "플로우 매칭의 반복 디노이징을 없애고 <mark>행동 청크</mark>를 한 번에 예측한다. 행동 전문가 속도 <span class='fig'>7.74–9.47배</span>",
    "tags": [
     "VLA",
@@ -99,7 +99,7 @@
   },
   {
    "arxiv": "2612.28983",
-   "citations": null,
+   "citations": 0,
    "cluster": "월드모델",
    "code": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
    "date": "2026-12-17",
@@ -118,7 +118,7 @@
   },
   {
    "arxiv": "2612.28923",
-   "citations": null,
+   "citations": 0,
    "cluster": "벤치마크",
    "code": "https://github.com/kyungrokrho/motif_dataset",
    "date": "2026-12-17",
@@ -137,14 +137,14 @@
   },
   {
    "arxiv": "2612.28879",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": "https://github.com/WZDTHU/NativeRUA",
    "date": "2026-12-17",
    "id": "native-rua",
    "image": "https://arxiv.org/html/2612.28879v1/teaser.png",
    "project": null,
-   "stars": 3,
+   "stars": 7,
    "summary": "VLM이 RGB와 로봇 상태로 실행 가능한 <mark>파이썬 서브골</mark>을 쓴다. LIBERO 계열 평균 성공률 <span class='fig'>84.4%</span>",
    "tags": [
     "에이전트",
@@ -156,7 +156,7 @@
   },
   {
    "arxiv": "2612.28589",
-   "citations": null,
+   "citations": 0,
    "cluster": "전신제어",
    "code": "https://github.com/rsi-humanoid-soccer/rsi_humanoid_soccer",
    "date": "2026-12-17",
@@ -175,7 +175,7 @@
   },
   {
    "arxiv": "2612.28344",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-12-17",
