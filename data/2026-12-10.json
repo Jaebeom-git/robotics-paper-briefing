@@ -87,7 +87,7 @@
    "id": "live-imitation",
    "image": "https://arxiv.org/html/2612.16126v1/fig1_teaser_grid.png",
    "project": null,
-   "stars": 139,
+   "stars": 140,
    "summary": "오프라인 데모 없이 무작위 초기화에서 인간 개입과 동시에 <mark>라이브 업데이트</mark>한다. 양팔 9개 과제 중 7개를 <span class='fig'>17~40분 만에 88~100%</span> 성공",
    "tags": [
     "모방학습",

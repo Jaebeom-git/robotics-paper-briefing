@@ -11,7 +11,7 @@
    "id": "egoverse",
    "image": "https://arxiv.org/html/2604.07607v2/figures/capture_setup.jpg",
    "project": "https://egoverse.ai/",
-   "stars": 592,
+   "stars": 593,
    "summary": "수집·처리·접근을 표준화한 협업 플랫폼으로 인간 시연을 모아 인간→로봇 전이 스케일링을 여러 랩에서 재현 검증한다. <mark>데이터-목표 정렬</mark>이 스케일링 성패를 가른다, <span class='fig'>1,362시간·80k 에피소드</span>",
    "tags": [
     "데이터셋",

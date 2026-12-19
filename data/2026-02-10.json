@@ -30,7 +30,7 @@
    "id": "egohumanoid",
    "image": "https://arxiv.org/html/2602.10106v2/hardware.png",
    "project": "https://opendrivelab.com/EgoHumanoid",
-   "stars": 265,
+   "stars": 266,
    "summary": "시점·행동 정렬 파이프라인으로 자기중심 인간 시연과 소량 로봇 데이터를 공동학습해 휴머노이드 로코매니퓰레이션을 익힌다. <mark>미지 환경</mark>에서 로봇 전용 대비 <span class='fig'>+51%</span>",
    "tags": [
     "전이",

@@ -30,7 +30,7 @@
    "id": "freestrike",
    "image": "https://arxiv.org/html/2612.26546v1/overview.png",
    "project": null,
-   "stars": 4,
+   "stars": 7,
    "summary": "균형·접근·송구 목표를 서로 양립하게 설계해 <mark>라켓-셔틀 접촉</mark>까지 전신으로 학습한다. 실기 84회 피드 중 <span class='fig'>64.3%</span>가 속도·방향 기준 충족",
    "tags": [
     "전신제어",
@@ -49,7 +49,7 @@
    "id": "moom",
    "image": "https://arxiv.org/html/2612.26521v1/Fig1_P18.png",
    "project": "https://bear-ty.github.io/MooM_web",
-   "stars": 14,
+   "stars": 20,
    "summary": "단안 영상·모캡·텍스트·키프레임을 공유 공간에 모아 리타게팅 없이 <mark>로봇 관절 궤적</mark>을 직접 예측한다. 새 휴머노이드 확장은 디코더 <span class='fig'>1개</span> 학습으로 끝난다",
    "tags": [
     "정책전이",
@@ -87,7 +87,7 @@
    "id": "narcissus",
    "image": "https://jin-cao-tma.github.io/narcissus/media/posters/bear/narcissus_v73_hero_poster.jpg",
    "project": "https://jin-cao-tma.github.io/narcissus/",
-   "stars": 87,
+   "stars": 160,
    "summary": "일반 로봇 영상에서 물리·광학을 분리한 <mark>real-to-sim 디지털 트윈</mark>을 만들어 에이전트가 연습하고 실기로 전이한다. 한 번 보정으로 처음 보는 배치 <span class='fig'>5개</span>에 무중단 전이",
    "tags": [
     "에이전트",

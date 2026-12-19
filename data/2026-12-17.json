@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-17",
+ "note": "2026-12-19 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.29351",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/AgibotTech/EgoCraft",
+   "date": "2026-12-17",
+   "id": "egocraft",
+   "image": "https://arxiv.org/html/2612.29351v1/egocraft_dataset.png",
+   "project": null,
+   "stars": 2,
+   "summary": "자기중심 인간 영상을 시각·VQA·행동 감독으로 바꿔 <mark>VLA 사전학습</mark>에 쓴다. RoboCasa GR1 성공률 <span class='fig'>87.08%</span>",
+   "tags": [
+    "VLA",
+    "인간영상",
+    "전이",
+    "조작"
+   ],
+   "title": "EgoCraft — 인간 경험 10만 시간을 로봇 스킬로 바꾸는 VLA"
+  },
+  {
+   "arxiv": "2612.29342",
+   "citations": null,
+   "cluster": "월드모델",
+   "code": "https://github.com/DAGroup-PKU/SwiftWAM",
+   "date": "2026-12-17",
+   "id": "swiftwam",
+   "image": "https://dagroup-pku.github.io/SwiftWAM/assets/teaser_swiftwam.png",
+   "project": "https://dagroup-pku.github.io/SwiftWAM/",
+   "stars": 1,
+   "summary": "거대 사전학습 없이 잠재 <mark>월드-액션 모델</mark>을 처음부터 학습한다. RTX 4090에서 폐루프 <span class='fig'>15–30Hz</span>",
+   "tags": [
+    "월드모델",
+    "조작",
+    "실시간",
+    "VLA"
+   ],
+   "title": "SwiftWAM — 처음부터 학습해 실시간으로 도는 월드-액션 모델"
+  },
+  {
+   "arxiv": "2612.29333",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-17",
+   "id": "wisp",
+   "image": "https://arxiv.org/html/2612.29333v1/pull_figure.png",
+   "project": null,
+   "stars": null,
+   "summary": "VLM이 작은 정책망의 구조와 <mark>가중치</mark>를 직접 쓰고 시행마다 고친다. 실기 과제당 <span class='fig'>2–13회 시행</span>",
+   "tags": [
+    "에이전트",
+    "덱스터러스핸드",
+    "조작",
+    "VLM"
+   ],
+   "title": "WISP — VLM이 가중치를 직접 써서 만드는 덱스터러스 정책"
+  },
+  {
+   "arxiv": "2612.29055",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-17",
+   "id": "ura",
+   "image": "https://arxiv.org/html/2612.29055v1/teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "61종 휴머노이드로 배운 동역학 사전으로 <mark>실세계 적응</mark>을 한다. G1 추적 오차 <span class='fig'>5–21% 감소</span>",
+   "tags": [
+    "전신제어",
+    "모션트래킹",
+    "sim2real",
+    "G1"
+   ],
+   "title": "URA — 몇 분의 실기 경험으로 고치는 휴머노이드 모션 트래킹"
+  },
+  {
+   "arxiv": "2612.29037",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/iPPLab/DirectAct",
+   "date": "2026-12-17",
+   "id": "directact",
+   "image": "https://arxiv.org/html/2612.29037v1/real-world-tasks.png",
+   "project": null,
+   "stars": 12,
+   "summary": "플로우 매칭의 반복 디노이징을 없애고 <mark>행동 청크</mark>를 한 번에 예측한다. 행동 전문가 속도 <span class='fig'>7.74–9.47배</span>",
+   "tags": [
+    "VLA",
+    "월드모델",
+    "조작",
+    "추론속도"
+   ],
+   "title": "DirectAct — 디노이징 없이 행동 청크를 바로 예측하기"
+  },
+  {
+   "arxiv": "2612.28983",
+   "citations": null,
+   "cluster": "월드모델",
+   "code": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
+   "date": "2026-12-17",
+   "id": "pelican-sim-2",
+   "image": "https://zoushilong1024.github.io/Pelican-Sim2.0/assets/terrain.png",
+   "project": "https://zoushilong1024.github.io/Pelican-Sim2.0/",
+   "stars": 1,
+   "summary": "이동과 조작을 합성 가능한 <mark>시각 행동</mark>으로 묶어 미래를 생성한다. TriWorldBench 과제 정렬 <span class='fig'>87.65</span>",
+   "tags": [
+    "월드모델",
+    "시뮬레이터",
+    "내비게이션",
+    "조작"
+   ],
+   "title": "Pelican-Sim 2.0 — 열린 세계 상호작용을 예측하는 월드모델 시뮬레이터"
+  },
+  {
+   "arxiv": "2612.28923",
+   "citations": null,
+   "cluster": "벤치마크",
+   "code": "https://github.com/kyungrokrho/motif_dataset",
+   "date": "2026-12-17",
+   "id": "motif",
+   "image": "https://arxiv.org/html/2612.28923v1/fig1_teaser.png",
+   "project": "https://motifdataset.github.io/",
+   "stars": 0,
+   "summary": "전신과 손가락 동작에 언어 캡션을 단 <mark>모션 데이터셋</mark>을 G1 형식까지 제공한다. 클립 <span class='fig'>7,620개·65.7시간</span>",
+   "tags": [
+    "벤치마크",
+    "모션캡처",
+    "전신제어",
+    "G1"
+   ],
+   "title": "MOTIF — 손가락까지 담은 언어 주석 모션캡처 데이터셋"
+  },
+  {
+   "arxiv": "2612.28879",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": "https://github.com/WZDTHU/NativeRUA",
+   "date": "2026-12-17",
+   "id": "native-rua",
+   "image": "https://arxiv.org/html/2612.28879v1/teaser.png",
+   "project": null,
+   "stars": 3,
+   "summary": "VLM이 RGB와 로봇 상태로 실행 가능한 <mark>파이썬 서브골</mark>을 쓴다. LIBERO 계열 평균 성공률 <span class='fig'>84.4%</span>",
+   "tags": [
+    "에이전트",
+    "VLM",
+    "조작",
+    "재계획"
+   ],
+   "title": "Native-RUA — 행동 정책을 넘어 로봇을 쓰는 법을 배우는 에이전트"
+  },
+  {
+   "arxiv": "2612.28589",
+   "citations": null,
+   "cluster": "전신제어",
+   "code": "https://github.com/rsi-humanoid-soccer/rsi_humanoid_soccer",
+   "date": "2026-12-17",
+   "id": "resoccer",
+   "image": "https://arxiv.org/html/2612.28589v1/rsi_concept_v3.png",
+   "project": "https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/",
+   "stars": 0,
+   "summary": "모션캡처 없이 LLM 코딩 에이전트와 인간 피드백으로 <mark>재귀 개선</mark>한다. 킥 성공률 <span class='fig'>98.1%</span>",
+   "tags": [
+    "전신제어",
+    "에이전트",
+    "축구",
+    "온라인RL"
+   ],
+   "title": "ReSoccer — 인간 피드백 재귀 개선으로 배우는 휴머노이드 축구"
+  },
+  {
+   "arxiv": "2612.28344",
+   "citations": null,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-17",
+   "id": "grimodex",
+   "image": "https://arxiv.org/html/2612.28344v1/pics/grimo_v2.png",
+   "project": null,
+   "stars": null,
+   "summary": "물리 지식과 촉각 피드백으로 <mark>교차 구현 덱스터러스 정책</mark>을 탐색한다. Bench2Dex 성공률 <span class='fig'>80.3%</span>",
+   "tags": [
+    "에이전트",
+    "덱스터러스핸드",
+    "조작",
+    "전이"
+   ],
+   "title": "GrimoDex — 로봇 사용 에이전트는 덱스터러스 조작에서 어디까지 가는가"
+  }
+ ]
+}

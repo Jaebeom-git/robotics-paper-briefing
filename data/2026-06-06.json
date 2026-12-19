@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2606.08278",
-   "citations": 41,
+   "citations": 42,
    "cluster": "벤치마크",
    "code": "https://github.com/physical-superintelligence-lab/SIMPLE",
    "date": "2026-06-06",

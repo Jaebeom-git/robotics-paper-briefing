@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2603.22435",
-   "citations": 305,
+   "citations": 306,
    "cluster": "에이전트",
    "code": "https://github.com/capgym/cap-x",
    "date": "2026-03-23",
