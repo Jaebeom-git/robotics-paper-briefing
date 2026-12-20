@@ -87,7 +87,7 @@
    "id": "directact",
    "image": "https://arxiv.org/html/2612.29037v1/real-world-tasks.png",
    "project": null,
-   "stars": 13,
+   "stars": 14,
    "summary": "플로우 매칭의 반복 디노이징을 없애고 <mark>행동 청크</mark>를 한 번에 예측한다. 행동 전문가 속도 <span class='fig'>7.74–9.47배</span>",
    "tags": [
     "VLA",
@@ -125,7 +125,7 @@
    "id": "motif",
    "image": "https://arxiv.org/html/2612.28923v1/fig1_teaser.png",
    "project": "https://motifdataset.github.io/",
-   "stars": 0,
+   "stars": 1,
    "summary": "전신과 손가락 동작에 언어 캡션을 단 <mark>모션 데이터셋</mark>을 G1 형식까지 제공한다. 클립 <span class='fig'>7,620개·65.7시간</span>",
    "tags": [
     "벤치마크",
@@ -144,7 +144,7 @@
    "id": "native-rua",
    "image": "https://arxiv.org/html/2612.28879v1/teaser.png",
    "project": null,
-   "stars": 7,
+   "stars": 8,
    "summary": "VLM이 RGB와 로봇 상태로 실행 가능한 <mark>파이썬 서브골</mark>을 쓴다. LIBERO 계열 평균 성공률 <span class='fig'>84.4%</span>",
    "tags": [
     "에이전트",

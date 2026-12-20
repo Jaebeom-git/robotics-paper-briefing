@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2612.01678",
-   "citations": 1,
+   "citations": 2,
    "cluster": "벤치마크",
    "code": "https://github.com/LocoManBench/LocoMan",
    "date": "2026-12-01",

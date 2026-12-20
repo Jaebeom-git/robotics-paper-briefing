@@ -11,7 +11,7 @@
    "id": "gap",
    "image": "https://graph-robots.github.io/gap/assets/img/posters/og_graph.jpg",
    "project": "https://graph-robots.github.io/gap",
-   "stars": 252,
+   "stars": 253,
    "summary": "지각·계획·제어 노드로 이뤄진 계산 그래프를 스킬 라이브러리에서 합성하고 내부 시뮬레이션 리허설로 다듬는 <mark>Graph-as-Policy</mark> 방식이다. 신규 자동화 벤치마크 <span class='fig'>8개</span>(시뮬 4·실기 4)에서 베이스라인을 크게 상회.",
    "tags": [
     "멀티에이전트",

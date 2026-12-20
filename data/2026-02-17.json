@@ -23,14 +23,14 @@
   },
   {
    "arxiv": "2602.15922",
-   "citations": 934,
+   "citations": 935,
    "cluster": "월드모델",
    "code": "https://github.com/dreamzero0/dreamzero",
    "date": "2026-02-17",
    "id": "dreamzero",
    "image": "https://arxiv.org/html/2602.15922v1/dreamzero-header-v2.png",
    "project": "https://dreamzero0.github.io/",
-   "stars": 2818,
+   "stars": 2819,
    "summary": "비디오 디퓨전 백본으로 미래 상태와 행동을 공동 모델링해 <mark>물리 역학 일반화</mark>를 얻는다. 신규 과제·환경 일반화 <span class='fig'>2배 이상</span>, 14B 모델로 7Hz 실시간 폐루프 제어.",
    "tags": [
     "월드액션모델",
