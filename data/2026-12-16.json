@@ -3,6 +3,25 @@
  "note": "2026-12-18 브리핑에서 소개",
  "papers": [
   {
+   "arxiv": "2612.27404",
+   "citations": 0,
+   "cluster": "벤치마크",
+   "code": "https://github.com/worv-ai/COOK-E",
+   "date": "2026-12-16",
+   "id": "cook-e",
+   "image": "https://arxiv.org/html/2612.27404v1/tasks_y.png",
+   "project": "https://worv-ai.github.io/COOK-E/",
+   "stars": 21,
+   "summary": "조작·계획·소통·추론 지연을 함께 재는 <mark>인간-로봇 협업</mark> 벤치마크. 현재 정책은 사람 혼자보다 팀 성과를 떨어뜨렸다. 장기 주방 과제 <span class='fig'>5개</span>",
+   "tags": [
+    "벤치마크",
+    "인간로봇협업",
+    "VLA",
+    "장기과제"
+   ],
+   "title": "COOK-E — 사람과 협업하는 주방에서 드러난 로봇의 한계"
+  },
+  {
    "arxiv": "2612.26856",
    "citations": 0,
    "cluster": "에이전트",
@@ -30,7 +49,7 @@
    "id": "freestrike",
    "image": "https://arxiv.org/html/2612.26546v1/overview.png",
    "project": null,
-   "stars": 7,
+   "stars": 8,
    "summary": "균형·접근·송구 목표를 서로 양립하게 설계해 <mark>라켓-셔틀 접촉</mark>까지 전신으로 학습한다. 실기 84회 피드 중 <span class='fig'>64.3%</span>가 속도·방향 기준 충족",
    "tags": [
     "전신제어",
@@ -87,7 +106,7 @@
    "id": "narcissus",
    "image": "https://jin-cao-tma.github.io/narcissus/media/posters/bear/narcissus_v73_hero_poster.jpg",
    "project": "https://jin-cao-tma.github.io/narcissus/",
-   "stars": 185,
+   "stars": 217,
    "summary": "일반 로봇 영상에서 물리·광학을 분리한 <mark>real-to-sim 디지털 트윈</mark>을 만들어 에이전트가 연습하고 실기로 전이한다. 한 번 보정으로 처음 보는 배치 <span class='fig'>5개</span>에 무중단 전이",
    "tags": [
     "에이전트",

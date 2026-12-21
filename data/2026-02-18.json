@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2602.16863",
-   "citations": 55,
+   "citations": 56,
    "cluster": "조작",
    "code": "https://github.com/tylerlum/simtoolreal",
    "date": "2026-02-18",

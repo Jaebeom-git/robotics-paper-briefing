@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2609.10522",
-   "citations": 90,
+   "citations": 93,
    "cluster": "에이전트",
    "code": "https://github.com/showlab/Show-Harness",
    "date": "2026-09-09",

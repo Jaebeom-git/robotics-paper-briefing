@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-18",
+ "note": "2026-12-22 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.31359",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-18",
+   "id": "resetbot",
+   "image": "https://arxiv.org/html/2612.31359v1/resetbot-teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "코딩 에이전트가 하중 접촉을 유지하는 <mark>forceful reset</mark>을 합성해 전신 로코매니퓰레이션을 RL로 학습한다. 모션 레퍼런스 <span class='fig'>0개</span>",
+   "tags": [
+    "에이전트",
+    "전신제어",
+    "강화학습",
+    "휴머노이드"
+   ],
+   "title": "ResetBot — 모션 레퍼런스 없이 배우는 전신 로코매니퓰레이션"
+  },
+  {
+   "arxiv": "2612.29980",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-18",
+   "id": "interharness",
+   "image": "https://arxiv.org/html/2612.29980v1/pipeline.png",
+   "project": null,
+   "stars": null,
+   "summary": "코딩 에이전트가 스킬 라이브러리 위에서 프로그램을 써서 시연 없이 <mark>전신 상호작용 데이터</mark>를 합성한다. 손-물체 침투 <span class='fig'>30–47% → 1% 미만</span>",
+   "tags": [
+    "에이전트",
+    "데이터생성",
+    "전신제어",
+    "G1"
+   ],
+   "title": "InterHarness — 에이전트가 합성하는 덱스터러스 전신 데이터"
+  },
+  {
+   "arxiv": "2612.29886",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-18",
+   "id": "geofirst",
+   "image": "https://arxiv.org/html/2612.29886v1/teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "RGB 대신 <mark>메트릭 깊이</mark>를 예측해 시점 간 일관된 기하 표현을 배우는 GC-WAM. LIBERO-Plus 성공률 <span class='fig'>79.7% (+29.8pp)</span>",
+   "tags": [
+    "월드모델",
+    "조작",
+    "깊이",
+    "일반화"
+   ],
+   "title": "GeoFirst — 깊이로 배우는 기하 중심 월드액션모델"
+  },
+  {
+   "arxiv": "2612.31059",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-18",
+   "id": "execworld",
+   "image": "https://execworld.github.io/assets/images/teaser.jpg",
+   "project": "https://execworld.github.io/",
+   "stars": null,
+   "summary": "조작 영상으로 시뮬레이션 가능한 월드를 만들고 <mark>실행 피드백</mark>으로 반복 수정한다. Video2World V2WScore <span class='fig'>68.14</span>",
+   "tags": [
+    "월드모델",
+    "에이전트",
+    "시뮬레이션",
+    "조작"
+   ],
+   "title": "ExecWorld — 실행 피드백으로 고치는 시뮬레이션 월드"
+  },
+  {
+   "arxiv": "2612.30814",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-18",
+   "id": "equipment-aware",
+   "image": "https://arxiv.org/html/2612.30814v1/fig1_teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "바퀴 장비를 직접 밀며 학습해 장비 피드백 없이 <mark>손잡이 조향</mark>을 익히는 전신학습. 시뮬 48조건 성공률 <span class='fig'>7.0% → 70.0%</span>",
+   "tags": [
+    "전신제어",
+    "휴머노이드",
+    "G1",
+    "접촉"
+   ],
+   "title": "Equipment-Aware — 휠체어를 밀며 조향하는 휴머노이드"
+  },
+  {
+   "arxiv": "2612.30626",
+   "citations": 0,
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-12-18",
+   "id": "phyres",
+   "image": "https://jkyovo.github.io/PhyRes/assets/video_poster.jpg",
+   "project": "https://jkyovo.github.io/PhyRes/",
+   "stars": null,
+   "summary": "경량 잔차로 컨트롤러의 중력 처짐을 미리 보상하는 <mark>명령 리타게팅</mark>. 보행 미끄러짐 <span class='fig'>최대 59.5% 감소</span>, 실기 외발 균형 7/7",
+   "tags": [
+    "전이",
+    "리타게팅",
+    "휴머노이드",
+    "균형"
+   ],
+   "title": "PhyRes — 자세가 아닌 컨트롤러를 위한 리타게팅"
+  },
+  {
+   "arxiv": "2612.30257",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-18",
+   "id": "stance",
+   "image": "https://arxiv.org/html/2612.30257v1/01_overview.png",
+   "project": null,
+   "stars": null,
+   "summary": "내부 잔차는 관절로, 외력은 <mark>지면 접촉점</mark>으로만 보내는 월드모델로 그래디언트 스파이크를 막는다. 목표 정확도를 <span class='fig'>절반의 샘플</span>로 달성",
+   "tags": [
+    "월드모델",
+    "전신제어",
+    "접촉",
+    "휴머노이드"
+   ],
+   "title": "STANCE — 접촉으로 라우팅하는 미분 가능 월드모델"
+  },
+  {
+   "arxiv": "2612.29869",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-18",
+   "id": "dexprism",
+   "image": "https://arxiv.org/html/2612.29869v1/dexprism_overview.png",
+   "project": null,
+   "stars": null,
+   "summary": "시연의 미래를 <mark>잠재 예측과 흐름 보정</mark>으로 나눠 덱스터러스 VLA를 학습하고 배포 시 미래 모듈을 제거한다. DexJoCo 성공률 <span class='fig'>52.0% → 62.6%</span>",
+   "tags": [
+    "에이전트",
+    "VLA",
+    "덱스터러스핸드",
+    "조작"
+   ],
+   "title": "DexPrism — 미래를 나눠 배우는 덱스터러스 VLA"
+  },
+  {
+   "arxiv": "2612.30045",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-18",
+   "id": "tacfrs",
+   "image": "https://arxiv.org/html/2612.30045v1/overview.png",
+   "project": null,
+   "stars": null,
+   "summary": "얼린 flow VLA에 <mark>고주파 촉각 보정</mark>을 플러그인으로 붙인다. 실기 4과제 π0.5 성공률 <span class='fig'>53.75% → 67.50%</span>",
+   "tags": [
+    "에이전트",
+    "VLA",
+    "촉각",
+    "조작"
+   ],
+   "title": "TacFRS — 촉각으로 고주파 수정하는 VLA 플러그인"
+  }
+ ]
+}

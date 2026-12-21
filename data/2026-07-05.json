@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2607.04434",
-   "citations": 282,
+   "citations": 287,
    "cluster": "벤치마크",
    "code": "https://github.com/RoboDojo-Benchmark/RoboDojo",
    "date": "2026-07-05",
    "id": "robodojo",
    "image": "https://robodojo-benchmark.com/image.png",
    "project": "https://robodojo-benchmark.com/",
-   "stars": 1024,
+   "stars": 1028,
    "summary": "일반화·기억·정밀도·장기 실행·개방형 지시를 한 번에 재는 <mark>시뮬+실세계 통합 평가</mark>로, 정책 30개를 같은 프로토콜로 비교한다. <span class='fig'>시뮬 42개+실세계 18개 과제</span>",
    "tags": [
     "벤치마크",

@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2607.05369",
-   "citations": 57,
+   "citations": 58,
    "cluster": "에이전트",
    "code": "https://github.com/graph-robots/graph-as-policy",
    "date": "2026-07-06",
