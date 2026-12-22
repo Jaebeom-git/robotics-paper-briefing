@@ -11,7 +11,7 @@
    "id": "locomotion-beyond-feet",
    "image": "https://arxiv.org/html/2601.03607v1/pipeline.png",
    "project": "https://locomotion-beyond-feet.github.io/",
-   "stars": 818,
+   "stars": 823,
    "summary": "키프레임 애니메이션과 RL을 결합해 <mark>손·무릎·팔꿈치 접촉</mark>까지 쓰는 전신 이동을 구현한다. 의자 밑부터 가파른 계단까지 <span class='fig'>4종 험지</span> 실기 통과",
    "tags": [
     "전신제어",

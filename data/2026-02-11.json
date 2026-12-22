@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2602.11236",
-   "citations": 199,
+   "citations": 200,
    "cluster": "에이전트",
    "code": "https://github.com/amap-cvlab/ABot-Manipulation",
    "date": "2026-02-11",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2602.11075",
-   "citations": 76,
+   "citations": 77,
    "cluster": "월드모델",
    "code": "https://github.com/OpenDriveLab/RISE",
    "date": "2026-02-11",

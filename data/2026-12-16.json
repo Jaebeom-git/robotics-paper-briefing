@@ -11,7 +11,7 @@
    "id": "cook-e",
    "image": "https://arxiv.org/html/2612.27404v1/tasks_y.png",
    "project": "https://worv-ai.github.io/COOK-E/",
-   "stars": 21,
+   "stars": 23,
    "summary": "조작·계획·소통·추론 지연을 함께 재는 <mark>인간-로봇 협업</mark> 벤치마크. 현재 정책은 사람 혼자보다 팀 성과를 떨어뜨렸다. 장기 주방 과제 <span class='fig'>5개</span>",
    "tags": [
     "벤치마크",
@@ -68,7 +68,7 @@
    "id": "moom",
    "image": "https://arxiv.org/html/2612.26521v1/Fig1_P18.png",
    "project": "https://bear-ty.github.io/MooM_web",
-   "stars": 21,
+   "stars": 23,
    "summary": "단안 영상·모캡·텍스트·키프레임을 공유 공간에 모아 리타게팅 없이 <mark>로봇 관절 궤적</mark>을 직접 예측한다. 새 휴머노이드 확장은 디코더 <span class='fig'>1개</span> 학습으로 끝난다",
    "tags": [
     "정책전이",
@@ -106,7 +106,7 @@
    "id": "narcissus",
    "image": "https://jin-cao-tma.github.io/narcissus/media/posters/bear/narcissus_v73_hero_poster.jpg",
    "project": "https://jin-cao-tma.github.io/narcissus/",
-   "stars": 217,
+   "stars": 235,
    "summary": "일반 로봇 영상에서 물리·광학을 분리한 <mark>real-to-sim 디지털 트윈</mark>을 만들어 에이전트가 연습하고 실기로 전이한다. 한 번 보정으로 처음 보는 배치 <span class='fig'>5개</span>에 무중단 전이",
    "tags": [
     "에이전트",
@@ -137,7 +137,7 @@
   },
   {
    "arxiv": "2612.25745",
-   "citations": 0,
+   "citations": 1,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-12-16",

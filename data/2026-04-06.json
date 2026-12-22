@@ -23,14 +23,14 @@
   },
   {
    "arxiv": "2604.05014",
-   "citations": 300,
+   "citations": 304,
    "cluster": "에이전트",
    "code": "https://github.com/starVLA/starVLA",
    "date": "2026-04-06",
    "id": "starvla",
    "image": "https://arxiv.org/html/2604.05014v1/vla-form.png",
    "project": null,
-   "stars": 4047,
+   "stars": 4049,
    "summary": "백본과 액션 헤드를 독립 교체할 수 있는 <mark>모듈형 VLA 프레임워크</mark>. LIBERO 등 <span class='fig'>5개 벤치마크</span> 통합 평가, 재현 레시피 공개",
    "tags": [
     "VLA",

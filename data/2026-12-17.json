@@ -30,7 +30,7 @@
    "id": "swiftwam",
    "image": "https://dagroup-pku.github.io/SwiftWAM/assets/teaser_swiftwam.png",
    "project": "https://dagroup-pku.github.io/SwiftWAM/",
-   "stars": 1,
+   "stars": 4,
    "summary": "거대 사전학습 없이 잠재 <mark>월드-액션 모델</mark>을 처음부터 학습한다. RTX 4090에서 폐루프 <span class='fig'>15–30Hz</span>",
    "tags": [
     "월드모델",
@@ -87,7 +87,7 @@
    "id": "directact",
    "image": "https://arxiv.org/html/2612.29037v1/real-world-tasks.png",
    "project": null,
-   "stars": 15,
+   "stars": 16,
    "summary": "플로우 매칭의 반복 디노이징을 없애고 <mark>행동 청크</mark>를 한 번에 예측한다. 행동 전문가 속도 <span class='fig'>7.74–9.47배</span>",
    "tags": [
     "VLA",
@@ -144,7 +144,7 @@
    "id": "native-rua",
    "image": "https://arxiv.org/html/2612.28879v1/teaser.png",
    "project": null,
-   "stars": 11,
+   "stars": 13,
    "summary": "VLM이 RGB와 로봇 상태로 실행 가능한 <mark>파이썬 서브골</mark>을 쓴다. LIBERO 계열 평균 성공률 <span class='fig'>84.4%</span>",
    "tags": [
     "에이전트",

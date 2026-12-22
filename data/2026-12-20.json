@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-20",
+ "note": "2026-12-23 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.33269",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-20",
+   "id": "rite",
+   "image": "https://arxiv.org/html/2612.33269v1/fig1-real-times.png",
+   "project": null,
+   "stars": null,
+   "summary": "동결된 전신 tracker 앞단에 depth 기반 <mark>반사 층</mark>을 끼워 위협을 피하고 과제 동작으로 복귀한다. 실물 G1 위협 회피 <span class='fig'>22/30, 낙상 0회</span>",
+   "tags": [
+    "전신제어",
+    "안전",
+    "G1",
+    "실로봇"
+   ],
+   "title": "RITE — 진행 중인 동작을 끊고 피하는 휴머노이드 반사 층"
+  },
+  {
+   "arxiv": "2612.32725",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-20",
+   "id": "wbc-agent",
+   "image": "https://arxiv.org/html/2612.32725v1/teaser_merged.png",
+   "project": "https://wbc-agent.github.io/",
+   "stars": null,
+   "summary": "탐색·스킬 개발 에이전트가 시뮬레이션 피드백으로 <mark>전신 스킬 프로그램</mark>을 만들고 쌓는다. 1,300 agent-hours로 약 <span class='fig'>200개 스킬</span> 획득",
+   "tags": [
+    "에이전트",
+    "전신제어",
+    "자기개선",
+    "G1"
+   ],
+   "title": "WBC-Agent — 1,300 에이전트-시간 자기개선으로 쌓는 전신 스킬 라이브러리"
+  }
+ ]
+}

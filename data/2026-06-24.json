@@ -11,7 +11,7 @@
    "id": "play2perfect",
    "image": "https://arxiv.org/html/2606.26428v4/Play2Perfect_Fig1_v23.png",
    "project": "https://play2perfect.github.io",
-   "stars": 178,
+   "stars": 179,
    "summary": "과제 무관 놀이 사전학습으로 파지·재방향 조작 사전지식을 얻고 정밀 조립에 미세조정하는 <mark>놀이→완성</mark> 프레임워크다. 처음부터 학습 대비 표본효율 <span class='fig'>33배</span>, 0.5mm 간극 삽입 성공률 60%.",
    "tags": [
     "다지조작",

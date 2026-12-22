@@ -68,7 +68,7 @@
    "id": "direct",
    "image": "https://neu-3dvi.github.io/DIRECT/media/social-card.jpg",
    "project": "https://neu-3dvi.github.io/DIRECT/",
-   "stars": 9,
+   "stars": 10,
    "summary": "별도 트래킹 정책 없이 <mark>모션 공간 디퓨전</mark>으로 텍스트 명령을 전신 동작으로 바로 바꾼다. 학습 연산 <span class='fig'>1,000배 이상 절감</span>, 실기 G1 제로샷 배포",
    "tags": [
     "텍스트제어",

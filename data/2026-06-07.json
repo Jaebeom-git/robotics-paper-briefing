@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2606.08828",
-   "citations": 18,
+   "citations": 19,
    "cluster": "전이",
    "code": "https://github.com/video2sim2real/video2sim2real",
    "date": "2026-06-07",

@@ -80,7 +80,7 @@
   },
   {
    "arxiv": "2612.18668",
-   "citations": 0,
+   "citations": 1,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-12-11",
@@ -137,7 +137,7 @@
   },
   {
    "arxiv": "2612.19034",
-   "citations": 0,
+   "citations": 1,
    "cluster": "에이전트",
    "code": "https://github.com/sarapieri/plami",
    "date": "2026-12-11",

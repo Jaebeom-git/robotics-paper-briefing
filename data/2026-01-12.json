@@ -11,7 +11,7 @@
    "id": "deep-whole-body-parkour",
    "image": "https://arxiv.org/html/2601.07701v1/figures/pipeline.png",
    "project": "https://project-instinct.github.io/deep-whole-body-parkour",
-   "stars": 902,
+   "stars": 904,
    "summary": "외부 지각을 전신 트래킹에 통합해 <mark>지각 기반 범용 모션 제어</mark>를 실현한다. 볼팅·다이브롤을 <span class='fig'>단일 정책</span>으로 비정형 지형에서 수행",
    "tags": [
     "전신제어",

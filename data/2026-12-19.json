@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-19",
+ "note": "2026-12-23 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.32128",
+   "citations": 0,
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-12-19",
+   "id": "ego-lam",
+   "image": "https://arxiv.org/html/2612.32128v1/fig/fig4.png",
+   "project": null,
+   "stars": null,
+   "summary": "인간 영상의 visual latent를 실행 가능한 <mark>행동 어휘</mark>에 직접 정렬해 latent action을 grounding한다. visual-to-action 복원 인간 데이터 <span class='fig'>약 12배</span> 개선",
+   "tags": [
+    "전이",
+    "잠재행동",
+    "인간영상",
+    "VLA"
+   ],
+   "title": "Ego-LAM — 인간 1인칭 영상의 잠재 행동을 실행 가능한 로봇 행동에 정렬"
+  }
+ ]
+}

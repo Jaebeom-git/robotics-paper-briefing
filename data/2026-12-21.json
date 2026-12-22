@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-21",
+ "note": "2026-12-23 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.35514",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-21",
+   "id": "simon",
+   "image": "https://simon-agentic-humanoid.github.io/media/hero/apartment_poster.jpg",
+   "project": "https://simon-agentic-humanoid.github.io/",
+   "stars": null,
+   "summary": "코딩 에이전트가 50Hz <mark>전신 모션 프로그램</mark>을 쓰고 물리 검증으로 실패를 고쳐 스킬을 축적한다. 모션 prior 없이 시뮬레이션 1,856장면의 <span class='fig'>98.4%</span> 해결",
+   "tags": [
+    "에이전트",
+    "전신제어",
+    "자기개선",
+    "휴머노이드"
+   ],
+   "title": "SIMON — 코딩 에이전트가 전신 모션 프로그램을 스스로 고쳐 쓰는 휴머노이드"
+  },
+  {
+   "arxiv": "2612.35449",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-21",
+   "id": "dexwla",
+   "image": "https://arxiv.org/html/2612.35449v1/DexWLA_figure1.png",
+   "project": "https://dexwla.github.io",
+   "stars": null,
+   "summary": "VLM의 의미 추론과 <mark>덱스터러스 월드-언어-액션</mark> 모델의 반응형 물리 제어를 나눈 2계층 구조. 실로봇 10개 과업 zero-shot 성공률 <span class='fig'>65%</span>",
+   "tags": [
+    "에이전트",
+    "덱스터러스핸드",
+    "월드모델",
+    "촉각"
+   ],
+   "title": "DexWLA — 3만2천 시간 인간 영상으로 키우는 덱스터러스 월드-언어-액션 모델"
+  },
+  {
+   "arxiv": "2612.35354",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-21",
+   "id": "colm",
+   "image": "https://colm-humanoid.github.io/assets/img/hero_poster.jpg",
+   "project": "https://colm-humanoid.github.io/",
+   "stars": null,
+   "summary": "텍스트와 객체 수준 <mark>공간 제약</mark>으로 휴머노이드와 객체 모션을 공동 생성해 G1에서 실행한다. 프로젝트 페이지 실로봇 성공 <span class='fig'>111/120 (92.5%)</span>",
+   "tags": [
+    "월드모델",
+    "전신제어",
+    "생성모델",
+    "G1"
+   ],
+   "title": "CoLM — 텍스트와 공간 제약으로 함께 생성하는 휴머노이드·객체 모션"
+  },
+  {
+   "arxiv": "2612.35238",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-21",
+   "id": "dive-to-rise",
+   "image": "https://arxiv.org/html/2612.35238v1/figures/real/teaser_dive.jpg",
+   "project": null,
+   "stars": null,
+   "summary": "카메라·모션캡처 없이 LiDAR 궤적 예측으로 <mark>다이빙 세이브</mark>하고 기상해 걷기로 넘긴다. 실로봇 라이브 슛 세이브율 <span class='fig'>70% 이상</span>",
+   "tags": [
+    "전신제어",
+    "강화학습",
+    "휴머노이드",
+    "실로봇"
+   ],
+   "title": "From Dive to Rise — 다이빙 세이브 후 일어나 걷는 휴머노이드 골키퍼"
+  },
+  {
+   "arxiv": "2612.35153",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-21",
+   "id": "rearview",
+   "image": "https://theia0001.github.io/rearview/images/motivation-preview.png",
+   "project": "https://theia0001.github.io/rearview/",
+   "stars": null,
+   "summary": "고정 크기 <mark>스트리밍 메모리</mark>에 핵심 사건을 남기고 월드모델 예측의 핵심 순간 latent를 정책에 넣는다. 평균 stage-completion <span class='fig'>+24.3점</span>",
+   "tags": [
+    "월드모델",
+    "전신제어",
+    "메모리",
+    "휴머노이드"
+   ],
+   "title": "REARVIEW — 핵심 순간만 기억하고 내다보는 휴머노이드 월드-액션 모델"
+  },
+  {
+   "arxiv": "2612.34636",
+   "citations": 0,
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-12-21",
+   "id": "uda",
+   "image": "https://arxiv.org/html/2612.34636v1/fig_teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "월드프레임 신체 궤적을 BFM native command로 바꾸는 <mark>동역학 정렬</mark> feed-forward 모델. 시연별 탐색 없이 <span class='fig'>단 1회 rollout</span>으로 복원",
+   "tags": [
+    "전이",
+    "전신제어",
+    "파운데이션모델",
+    "휴머노이드"
+   ],
+   "title": "UDA — 이종 시연을 행동 기반모델 명령으로 한 번에 정렬하기"
+  },
+  {
+   "arxiv": "2612.34257",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-21",
+   "id": "rehearsal",
+   "image": "https://arxiv.org/html/2612.34257v1/overview.png",
+   "project": null,
+   "stars": null,
+   "summary": "5,000시간 로봇 경험으로 학습한 월드모델 Saros 안에서 <mark>상상 롤아웃</mark>으로 정책을 고친다. 실세계 200개 과제 평균 성공률 <span class='fig'>62.3% → 87.4%</span>",
+   "tags": [
+    "월드모델",
+    "강화학습",
+    "VLA",
+    "조작"
+   ],
+   "title": "Rehearsal — 월드모델 속 상상 연습으로 VLA를 후학습하는 대규모 MBRL"
+  }
+ ]
+}

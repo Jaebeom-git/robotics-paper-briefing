@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2601.16163",
-   "citations": 696,
+   "citations": 702,
    "cluster": "월드모델",
    "code": "https://github.com/NVlabs/cosmos-policy",
    "date": "2026-01-22",

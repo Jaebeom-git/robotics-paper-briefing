@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2512.13030",
-   "citations": 541,
+   "citations": 544,
    "cluster": "월드모델",
    "code": "https://github.com/thu-ml/Motus",
    "date": "2025-12-15",
