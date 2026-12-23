@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-22",
+ "note": "2026-12-24 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.36163",
+   "citations": 8,
+   "cluster": "에이전트",
+   "code": "https://github.com/Stanford-TML/homebody",
+   "date": "2026-12-22",
+   "id": "homebody",
+   "image": "https://arxiv.org/html/2612.36163v1/hero.png",
+   "project": "https://tml.stanford.edu/homebody/",
+   "stars": null,
+   "summary": "낯선 공간을 스스로 탐색·재구성한 <mark>공간·의미 메모리</mark>를 VLM 플래너가 재사용 스킬과 엮는다. 지도+메모리 동시 사용 시 시뮬레이션 과제 성공 <span class='fig'>76%</span> (하나만 있으면 최대 12%)",
+   "tags": [
+    "에이전트",
+    "공간메모리",
+    "탐색",
+    "G1"
+   ],
+   "title": "HomeBody — 스스로 탐색하고 기억해 낯선 집에서 일하는 휴머노이드"
+  },
+  {
+   "arxiv": "2612.36166",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-22",
+   "id": "memseek",
+   "image": "https://dscho1234.github.io/MemSeek/thumbnail.jpg",
+   "project": "https://dscho1234.github.io/MemSeek/",
+   "stars": null,
+   "summary": "지도에 고정된 <mark>객체 메모리</mark>로 탐색과 기억 기반 복귀를 한 전신 VLA에 통합한다. 숨은 목표 재발견 시간이 π0.5보다 <span class='fig'>64.2% 단축</span> (예비 시험)",
+   "tags": [
+    "에이전트",
+    "VLA",
+    "공간메모리",
+    "전신제어"
+   ],
+   "title": "MemSeek — 안 보이는 물건은 찾고, 본 물건은 기억해 돌아가는 휴머노이드 VLA"
+  },
+  {
+   "arxiv": "2612.37691",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": null,
+   "date": "2026-12-22",
+   "id": "kit",
+   "image": "https://arxiv.org/html/2612.37691v1/figures/stage1v2/A1-video.jpg",
+   "project": "https://hojjunekim.github.io/kit",
+   "stars": null,
+   "summary": "생성 시연 영상의 <mark>접촉 시점·위치</mark>를 재구성·리타게팅·정책학습까지 관통시킨다. 다물체 과제 3종 성공률 <span class='fig'>83.8–92.5%</span>, 실로봇 G1 시연",
+   "tags": [
+    "월드모델",
+    "생성모델",
+    "전신제어",
+    "G1"
+   ],
+   "title": "KIT (Keep-In-Touch) — 생성 인간 영상의 접촉을 끝까지 지키는 휴머노이드 학습"
+  },
+  {
+   "arxiv": "2612.36153",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-22",
+   "id": "lvp",
+   "image": "https://arxiv.org/html/2612.36153v1/overview3.png",
+   "project": null,
+   "stars": null,
+   "summary": "행동 후보를 이미지에 그려 넣는 <mark>시각 프롬프팅</mark>으로 외부 검증자 없이 VLA 자체 우도로 후보를 고른다. Simpler-Fractal 성공률 최대 <span class='fig'>+17.3%p</span>",
+   "tags": [
+    "에이전트",
+    "VLA",
+    "테스트타임스케일링",
+    "검증"
+   ],
+   "title": "LVP — VLA가 스스로 검증자가 되는 테스트타임 스케일링"
+  },
+  {
+   "arxiv": "2612.37531",
+   "citations": 0,
+   "cluster": "조작",
+   "code": "https://github.com/HEA1OR/PER",
+   "date": "2026-12-22",
+   "id": "per",
+   "image": "https://arxiv.org/html/2612.37531v1/teaser_active_view_v10.png",
+   "project": "https://hea1or.github.io/PER/",
+   "stars": null,
+   "summary": "조작하지 않는 팔의 손목 카메라가 <mark>역할·시점 예측</mark>으로 그리퍼를 따라가며 근접 뷰를 제공한다. 실로봇 평균 성공률 <span class='fig'>45.25%</span> (Clean)",
+   "tags": [
+    "조작",
+    "VLA",
+    "능동지각",
+    "양팔"
+   ],
+   "title": "PER — 한 팔은 일하고 다른 팔은 지켜보는 양팔 능동 지각 VLA"
+  },
+  {
+   "arxiv": "2612.36206",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-22",
+   "id": "planspan",
+   "image": "https://arxiv.org/html/2612.36206v1/planspan_controller.png",
+   "project": "https://alek5k.github.io/plan_span/",
+   "stars": null,
+   "summary": "동결된 VLA의 행동열에서 <mark>실행 지평</mark>을 RL로 골라 재관측 시점을 정한다. MetaWorld 50과제 성공률 <span class='fig'>+7.9–10.5%p</span>, VLA 호출 71–74% 감소",
+   "tags": [
+    "에이전트",
+    "VLA",
+    "강화학습",
+    "조작"
+   ],
+   "title": "PlanSpan — VLA 행동을 몇 개까지 실행할지 배우는 실행 지평 정책"
+  }
+ ]
+}

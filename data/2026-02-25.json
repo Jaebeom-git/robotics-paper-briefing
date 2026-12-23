@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2602.22088",
-   "citations": 33,
+   "citations": 32,
    "cluster": "조작",
    "code": "https://github.com/force-policy/ForcePolicy",
    "date": "2026-02-25",

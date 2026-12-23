@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2607.04434",
-   "citations": 298,
+   "citations": 310,
    "cluster": "벤치마크",
    "code": "https://github.com/RoboDojo-Benchmark/RoboDojo",
    "date": "2026-07-05",

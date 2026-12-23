@@ -87,7 +87,7 @@
    "id": "live-imitation",
    "image": "https://arxiv.org/html/2612.16126v1/fig1_teaser_grid.png",
    "project": null,
-   "stars": 145,
+   "stars": 149,
    "summary": "오프라인 데모 없이 무작위 초기화에서 인간 개입과 동시에 <mark>라이브 업데이트</mark>한다. 양팔 9개 과제 중 7개를 <span class='fig'>17~40분 만에 88~100%</span> 성공",
    "tags": [
     "모방학습",
@@ -99,14 +99,14 @@
   },
   {
    "arxiv": "2612.17132",
-   "citations": 1,
+   "citations": 2,
    "cluster": "에이전트",
    "code": "https://github.com/ky-ji/WM4VLA",
    "date": "2026-12-10",
    "id": "wm4vla",
    "image": "https://wm4vla.github.io/assets/img/hero-cover.webp",
    "project": "https://wm4vla.github.io",
-   "stars": 30,
+   "stars": 31,
    "summary": "월드모델이 실행 시점 관측을 미리 예측해 VLA의 <mark>관측-실행 어긋남</mark>을 해소한다. 지연 <span class='fig'>4.18초 → 31.3ms</span> (RTX 4090 1장)",
    "tags": [
     "VLA",

@@ -11,7 +11,7 @@
    "id": "echo-bfm",
    "image": "https://arxiv.org/html/2611.25778v1/figures/teaser_v2_3.png",
    "project": "https://mwondering.github.io/echo-bfm/",
-   "stars": 66,
+   "stars": 67,
    "summary": "상호작용 이력에서 동역학 표현을 읽어 동결된 사전 정책에 잔차 보정을 거는 <mark>인컨텍스트 적응</mark>. 테스트타임 파라미터 갱신 없이 <span class='fig'>전 조건 베이스라인 상회</span>, 실기 G1 원격조작",
    "tags": [
     "전신제어",

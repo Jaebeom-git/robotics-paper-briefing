@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2603.16666",
-   "citations": 799,
+   "citations": 820,
    "cluster": "월드모델",
    "code": "https://github.com/yuantianyuan01/FastWAM",
    "date": "2026-03-17",
    "id": "fast-wam",
    "image": "https://arxiv.org/html/2603.16666v2/teaser_main_new.png",
    "project": "https://yuantianyuan01.github.io/FastWAM/",
-   "stars": 1709,
+   "stars": 1708,
    "summary": "학습 때 비디오 공동학습은 유지하고 테스트 때 미래 생성을 건너뛰는 <mark>상상 없는 실행</mark>으로도 성능이 유지됨을 보인다. 지연 <span class='fig'>190ms</span>로 기존 상상-실행 방식보다 4배 이상 빠르다.",
    "tags": [
     "월드액션모델",

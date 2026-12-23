@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2604.04539",
-   "citations": 30,
+   "citations": 31,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-04-06",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2604.05014",
-   "citations": 304,
+   "citations": 307,
    "cluster": "에이전트",
    "code": "https://github.com/starVLA/starVLA",
    "date": "2026-04-06",

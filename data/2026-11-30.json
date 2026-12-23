@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2611.40248",
-   "citations": 1,
+   "citations": 2,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-11-30",
@@ -42,7 +42,7 @@
   },
   {
    "arxiv": "2611.41337",
-   "citations": 4,
+   "citations": 5,
    "cluster": "벤치마크",
    "code": "https://github.com/Symbiosis-Robotics/HUMANO",
    "date": "2026-11-30",

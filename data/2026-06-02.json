@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2606.04233",
-   "citations": 32,
+   "citations": 35,
    "cluster": "벤치마크",
    "code": "https://github.com/ripl/ManipulationBenchmarkAudit",
    "date": "2026-06-02",

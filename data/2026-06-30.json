@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2607.00272",
-   "citations": 233,
+   "citations": 240,
    "cluster": "에이전트",
    "code": "https://github.com/NVlabs/ASPIRE",
    "date": "2026-06-30",

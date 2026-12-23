@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2509.26633",
-   "citations": 277,
+   "citations": 281,
    "cluster": "전이",
    "code": "https://github.com/amazon-far/holosoma",
    "date": "2025-09-30",
