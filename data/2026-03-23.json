@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2603.22435",
-   "citations": 344,
+   "citations": 348,
    "cluster": "에이전트",
    "code": "https://github.com/capgym/cap-x",
    "date": "2026-03-23",
    "id": "cap-x",
    "image": "https://arxiv.org/html/2603.22435v2/assets/figures/splash_figure_v3.png",
    "project": "https://capgym.github.io",
-   "stars": 983,
+   "stars": 984,
    "summary": "CaP-Gym 환경과 CaP-Bench로 추상화 수준별 <mark>Code-as-Policy</mark> 에이전트를 평가하고, CaP-Agent0·CaP-RL로 개선 경로를 제시한다. 프런티어 모델 <span class='fig'>12개</span> 평가에서 추상화가 줄수록 성능이 떨어짐을 확인.",
    "tags": [
     "코딩에이전트",

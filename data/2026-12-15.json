@@ -106,7 +106,7 @@
    "id": "super-visual-mimic",
    "image": "https://supervisualmimic.github.io/media/parkour-wide-poster.webp",
    "project": "https://supervisualmimic.github.io/",
-   "stars": 302,
+   "stars": 317,
    "summary": "지형 인식 <mark>미분 가능 월드모델</mark>로 시각 정책과 모션 트래커를 한 단계에서 함께 최적화한다. 파쿠르에서 <span class='fig'>2 GPU-시간 미만</span>으로 41시간 베이스라인 추월",
    "tags": [
     "월드모델",

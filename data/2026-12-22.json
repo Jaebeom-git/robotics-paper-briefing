@@ -11,7 +11,7 @@
    "id": "homebody",
    "image": "https://arxiv.org/html/2612.36163v1/hero.png",
    "project": "https://tml.stanford.edu/homebody/",
-   "stars": null,
+   "stars": 321,
    "summary": "낯선 공간을 스스로 탐색·재구성한 <mark>공간·의미 메모리</mark>를 VLM 플래너가 재사용 스킬과 엮는다. 지도+메모리 동시 사용 시 시뮬레이션 과제 성공 <span class='fig'>76%</span> (하나만 있으면 최대 12%)",
    "tags": [
     "에이전트",
@@ -87,7 +87,7 @@
    "id": "per",
    "image": "https://arxiv.org/html/2612.37531v1/teaser_active_view_v10.png",
    "project": "https://hea1or.github.io/PER/",
-   "stars": null,
+   "stars": 2,
    "summary": "조작하지 않는 팔의 손목 카메라가 <mark>역할·시점 예측</mark>으로 그리퍼를 따라가며 근접 뷰를 제공한다. 실로봇 평균 성공률 <span class='fig'>45.25%</span> (Clean)",
    "tags": [
     "조작",

@@ -11,7 +11,7 @@
    "id": "rolt",
    "image": "https://arxiv.org/html/2612.30082v1/docs/paradigm_teaser_arxiv.png",
    "project": null,
-   "stars": 36,
+   "stars": 66,
    "summary": "표준 VLM이 sparse한 <mark>텍스트 행동</mark>을 출력하고 2 time-step 입력으로 병목을 푼다. LIBERO 성공률 <span class='fig'>99.1%</span>",
    "tags": [
     "에이전트",

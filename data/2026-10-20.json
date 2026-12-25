@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2610.28480",
-   "citations": 122,
+   "citations": 130,
    "cluster": "월드모델",
    "code": "https://github.com/HybridRobotics/supermimic",
    "date": "2026-10-20",
    "id": "supermimic",
    "image": "https://supermimic.github.io/media/demo/demo_poster_F5F5F7.jpg",
    "project": "https://supermimic.github.io",
-   "stars": 2476,
+   "stars": 2499,
    "summary": "미분가능 월드모델 하나로 전신제어기를 학습해 GPU 1개·3시간 만에 <span class='fig'>129,514개 동작</span> 중 <mark>실패 0건</mark> 달성",
    "tags": [
     "월드모델",

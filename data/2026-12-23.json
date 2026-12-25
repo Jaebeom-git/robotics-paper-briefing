@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-23",
+ "note": "2026-12-25 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.39768",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": "https://github.com/wangyenjen/MimicNow",
+   "date": "2026-12-23",
+   "id": "mimicnow",
+   "image": "https://mimicnow.github.io/media/share.jpg",
+   "project": "https://mimicnow.github.io",
+   "stars": 150,
+   "summary": "<mark>월드모델 커리큘럼</mark>이 실패할 클립을 골라 가르쳐 소비자 GPU 한 장으로 전신 트래커를 학습한다. 129,514개 클립 시뮬레이션 실패 <span class='fig'>0건</span>, 학습 15분",
+   "tags": [
+    "월드모델",
+    "모션트래킹",
+    "전신제어",
+    "G1"
+   ],
+   "title": "MimicNow — 소비자 GPU 15분으로 12.9만 모션을 전부 따라가는 휴머노이드"
+  },
+  {
+   "arxiv": "2612.39159",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-23",
+   "id": "latentbfm",
+   "image": "https://arxiv.org/html/2612.39159v1/fig1_teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "FB 표현을 <mark>TD-JEPA 잠재예측</mark>으로 바꿔 자세 목표·트래킹·보상을 한 정책으로 묶는다. G1 시뮬레이션 자세 목표 <span class='fig'>270/300</span> 유지, 실로봇 50Hz 구동",
+   "tags": [
+    "전신제어",
+    "행동기반모델",
+    "제로샷",
+    "G1"
+   ],
+   "title": "LatentBFM — 미래 잠재를 예측해 프롬프트로 부리는 전신 행동 기반모델"
+  },
+  {
+   "arxiv": "2612.38709",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": "https://github.com/SorenShi/retone",
+   "date": "2026-12-23",
+   "id": "retone",
+   "image": "https://sorenshi.github.io/retone-project-page/media/hw/04.jpg",
+   "project": "https://sorenshi.github.io/retone-project-page/",
+   "stars": 6,
+   "summary": "목표는 그대로 두고 <mark>관절 강성·감쇠</mark>만 하드웨어 변화에 맞춰 조절한다. 5개 트래커 평균 성공률 <span class='fig'>79.6%</span> (원래 게인 56.9%)",
+   "tags": [
+    "전신제어",
+    "임피던스",
+    "모션트래킹",
+    "G1"
+   ],
+   "title": "ReTone — 동결된 트래커 아래에서 관절 임피던스를 다시 맞추기"
+  },
+  {
+   "arxiv": "2612.39146",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-23",
+   "id": "ai-mp",
+   "image": "https://tohoku-neurobotics.github.io/aimp/static/images/og.jpg",
+   "project": "https://tohoku-neurobotics.github.io/aimp",
+   "stars": null,
+   "summary": "평지 단일 속도 클립의 <mark>재생 속도와 관절 잔차</mark>를 조절해 12개 스타일을 한 정책으로 만든다. 시뮬레이션 계단 성공률 <span class='fig'>99.8%</span>",
+   "tags": [
+    "전신제어",
+    "보행",
+    "모방학습",
+    "지형적응"
+   ],
+   "title": "AI-MP — 스타일마다 짧은 클립 하나로 배우는 다스타일·지형 적응 보행"
+  },
+  {
+   "arxiv": "2612.39169",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-23",
+   "id": "marple",
+   "image": "https://arxiv.org/html/2612.39169v1/timing-frames.png",
+   "project": null,
+   "stars": null,
+   "summary": "말단 자세와 관절 목표를 <mark>숫자 텍스트</mark>로 써서 서로 다른 로봇을 한 MLLM으로 학습한다. 27B 단일 모델 LIBERO 성공률 <span class='fig'>93.5%</span>",
+   "tags": [
+    "에이전트",
+    "VLA",
+    "웨이포인트",
+    "교차형태"
+   ],
+   "title": "MARPLE — 다음 웨이포인트를 숫자로 쓰는 LLM 로봇 정책"
+  },
+  {
+   "arxiv": "2612.39744",
+   "citations": 0,
+   "cluster": "조작",
+   "code": null,
+   "date": "2026-12-23",
+   "id": "belief-in-hand",
+   "image": "https://arxiv.org/html/2612.39744v1/figures/intro_fig.jpg",
+   "project": null,
+   "stars": null,
+   "summary": "초기 자세를 모른 채 관절·토크만으로 <mark>입자 필터 믿음</mark>을 갱신하며 물체를 돌린다. 시뮬레이션 성공률 <span class='fig'>92%</span>, 실로봇 손 전이 76–95%",
+   "tags": [
+    "조작",
+    "촉각",
+    "덱스터러스핸드",
+    "상태추정"
+   ],
+   "title": "Belief in Hand — 보지 않고 만져서 자세를 알아내는 손안 재정렬"
+  },
+  {
+   "arxiv": "2612.39252",
+   "citations": 0,
+   "cluster": "전이",
+   "code": "https://github.com/robbyant-research/Ego2Dex",
+   "date": "2026-12-23",
+   "id": "ego2dex",
+   "image": "https://robbyant-research.github.io/Ego2Dex/assets/hero-film/poster.webp",
+   "project": "https://robbyant-research.github.io/Ego2Dex/",
+   "stars": 1,
+   "summary": "자기중심 인간 시연을 <mark>공유 손 잠재</mark>로 사전학습해 여러 로봇 손에 적응시킨다. Bench2Dex 전체 성공률 <span class='fig'>32.7%</span> (기준 18.9%)",
+   "tags": [
+    "전이",
+    "덱스터러스핸드",
+    "인간영상",
+    "월드액션모델"
+   ],
+   "title": "Ego2Dex — 사람 손과 로봇 손이 공유하는 잠재 공간"
+  },
+  {
+   "arxiv": "2612.39639",
+   "citations": 0,
+   "cluster": "조작",
+   "code": null,
+   "date": "2026-12-23",
+   "id": "tacspace",
+   "image": "https://arxiv.org/html/2612.39639v1/teaser.png",
+   "project": "https://tacspace2026.github.io",
+   "stars": null,
+   "summary": "순기구학으로 손 표면을 장면·촉각 점구름에 <mark>같은 3D 앵커</mark>로 심어 가려진 손과 접촉을 잇는다. 실로봇 6과제 평균 성공률 <span class='fig'>77.8%</span>",
+   "tags": [
+    "조작",
+    "촉각",
+    "덱스터러스핸드",
+    "VLA"
+   ],
+   "title": "TacSpace — 손 표면을 3D로 질의해 촉각과 기하를 맞추는 조작 정책"
+  }
+ ]
+}

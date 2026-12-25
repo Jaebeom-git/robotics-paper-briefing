@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2602.10098",
-   "citations": 232,
+   "citations": 233,
    "cluster": "월드모델",
    "code": "https://github.com/ginwind/VLA-JEPA/",
    "date": "2026-02-10",
    "id": "vla-jepa",
    "image": "https://arxiv.org/html/2602.10098v2/experiments.png",
    "project": "https://ginwind.github.io/VLA-JEPA/",
-   "stars": 648,
+   "stars": 651,
    "summary": "미래 프레임은 감독 신호로만 쓰고 입력으로는 쓰지 않는 <mark>누출 없는 상태 예측</mark>으로 외형 편향을 피한다. JEPA 사전학습 후 액션 헤드 미세조정으로 이어지는 <span class='fig'>2단계</span> 레시피.",
    "tags": [
     "JEPA",
@@ -30,7 +30,7 @@
    "id": "egohumanoid",
    "image": "https://arxiv.org/html/2602.10106v2/hardware.png",
    "project": "https://opendrivelab.com/EgoHumanoid",
-   "stars": 266,
+   "stars": 267,
    "summary": "시점·행동 정렬 파이프라인으로 자기중심 인간 시연과 소량 로봇 데이터를 공동학습해 휴머노이드 로코매니퓰레이션을 익힌다. <mark>미지 환경</mark>에서 로봇 전용 대비 <span class='fig'>+51%</span>",
    "tags": [
     "전이",

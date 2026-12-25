@@ -30,7 +30,7 @@
    "id": "rise",
    "image": "https://arxiv.org/html/2602.11075v2/teaser_compressed.png",
    "project": "https://opendrivelab.com/RISE/",
-   "stars": 399,
+   "stars": 401,
    "summary": "다중시점 미래 예측과 진행 가치 평가를 결합한 <mark>구성적 월드모델</mark> 안에서 상상 롤아웃으로 정책을 갱신해 실기 상호작용 없이 개선한다. 동적 벽돌 분류 <span class='fig'>+35%p 이상</span>, 배낭 패킹 +45%p.",
    "tags": [
     "월드모델",

@@ -11,7 +11,7 @@
    "id": "simtoolreal",
    "image": "https://arxiv.org/html/2602.16863v3/Fig1_KEYNOTE_GOOD.png",
    "project": "https://simtoolreal.github.io/",
-   "stars": 450,
+   "stars": 451,
    "summary": "절차 생성한 도구형 프리미티브들로 단일 RL 정책을 학습해 객체·과제별 학습 없이 <mark>도구 일반화</mark>를 달성한다. 기존 방식 대비 <span class='fig'>+37%</span>, 실기 120회 롤아웃·24개 과제에서 검증.",
    "tags": [
     "도구조작",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2602.16710",
-   "citations": 233,
+   "citations": 235,
    "cluster": "전이",
    "code": null,
    "date": "2026-02-18",
