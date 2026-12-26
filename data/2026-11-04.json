@@ -11,7 +11,7 @@
    "id": "halo",
    "image": "https://apple-aiml-research.github.io/ml-halo/assets/fig-stack.webp",
    "project": "https://apple-aiml-research.github.io/ml-halo/",
-   "stars": 582,
+   "stars": 583,
    "summary": "1,000개 가상 가정에서 합성한 데이터만으로 학습해 미지의 실환경 6곳 360회 시도에서 <span class='fig'>91%</span> <mark>성공</mark>",
    "tags": [
     "지각운동",

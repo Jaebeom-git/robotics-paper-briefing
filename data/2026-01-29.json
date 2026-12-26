@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2601.21998",
-   "citations": 677,
+   "citations": 683,
    "cluster": "월드모델",
    "code": "https://github.com/robbyant/lingbot-va",
    "date": "2026-01-29",

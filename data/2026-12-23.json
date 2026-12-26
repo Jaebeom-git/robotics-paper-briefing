@@ -11,7 +11,7 @@
    "id": "mimicnow",
    "image": "https://mimicnow.github.io/media/share.jpg",
    "project": "https://mimicnow.github.io",
-   "stars": 150,
+   "stars": 234,
    "summary": "<mark>월드모델 커리큘럼</mark>이 실패할 클립을 골라 가르쳐 소비자 GPU 한 장으로 전신 트래커를 학습한다. 129,514개 클립 시뮬레이션 실패 <span class='fig'>0건</span>, 학습 15분",
    "tags": [
     "월드모델",
@@ -125,7 +125,7 @@
    "id": "ego2dex",
    "image": "https://robbyant-research.github.io/Ego2Dex/assets/hero-film/poster.webp",
    "project": "https://robbyant-research.github.io/Ego2Dex/",
-   "stars": 1,
+   "stars": 3,
    "summary": "자기중심 인간 시연을 <mark>공유 손 잠재</mark>로 사전학습해 여러 로봇 손에 적응시킨다. Bench2Dex 전체 성공률 <span class='fig'>32.7%</span> (기준 18.9%)",
    "tags": [
     "전이",

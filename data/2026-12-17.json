@@ -137,14 +137,14 @@
   },
   {
    "arxiv": "2612.28879",
-   "citations": 0,
+   "citations": 2,
    "cluster": "에이전트",
    "code": "https://github.com/WZDTHU/NativeRUA",
    "date": "2026-12-17",
    "id": "native-rua",
    "image": "https://arxiv.org/html/2612.28879v1/teaser.png",
    "project": null,
-   "stars": 18,
+   "stars": 19,
    "summary": "VLM이 RGB와 로봇 상태로 실행 가능한 <mark>파이썬 서브골</mark>을 쓴다. LIBERO 계열 평균 성공률 <span class='fig'>84.4%</span>",
    "tags": [
     "에이전트",
@@ -175,7 +175,7 @@
   },
   {
    "arxiv": "2612.28344",
-   "citations": 1,
+   "citations": 2,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-12-17",

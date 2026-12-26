@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2607.00272",
-   "citations": 243,
+   "citations": 246,
    "cluster": "에이전트",
    "code": "https://github.com/NVlabs/ASPIRE",
    "date": "2026-06-30",
    "id": "aspire",
    "image": "https://research.nvidia.com/labs/gear/aspire/assets/figures/method/how_aspire_works.png?v=2",
    "project": "https://research.nvidia.com/labs/gear/aspire/",
-   "stars": 1154,
+   "stars": 1155,
    "summary": "코딩 에이전트가 로봇 프로그램을 스스로 디버깅하며 <mark>스킬 라이브러리</mark>를 쌓아 LIBERO-Pro 80개 태스크 평균 <span class='fig'>99%</span> 달성",
    "tags": [
     "에이전틱스킬",

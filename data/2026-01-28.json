@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2601.20334",
-   "citations": 26,
+   "citations": 27,
    "cluster": "에이전트",
    "code": "https://github.com/robiemusketeer/faea-sim",
    "date": "2026-01-28",

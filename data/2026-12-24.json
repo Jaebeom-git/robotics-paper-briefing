@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-24",
+ "note": "2026-12-26 브리핑에서 소개",
+ "papers": [
+  {
+   "arxiv": "2612.41243",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": "https://github.com/ForgeAI-Robotics/YanLing",
+   "date": "2026-12-24",
+   "id": "yanling",
+   "image": "https://forgeai-robotics.github.io/YanLing/media/share.jpg",
+   "project": "https://forgeai-robotics.github.io/YanLing/",
+   "stars": 3,
+   "summary": "로봇과 움직이는 표면의 <mark>접촉</mark>으로 리타게팅과 물체 조건 제어를 안내한다. GRAB 47종 가이드 리플레이 <span class='fig'>84.5%</span> (153/181), 실 G1 냉장고 열기 시연",
+   "tags": [
+    "전신제어",
+    "접촉",
+    "인간시연",
+    "G1"
+   ],
+   "title": "YanLing — 접촉 중심으로 언어·사람 시연을 전신 스킬로 바꾸는 휴머노이드"
+  },
+  {
+   "arxiv": "2612.40660",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-24",
+   "id": "steerwbc",
+   "image": "https://arxiv.org/html/2612.40660v1/teaser.png",
+   "project": "https://steerwbc.github.io/",
+   "stars": null,
+   "summary": "전신 참조 모션 대신 골반·머리·손목·발목 <mark>희소 6D 키포인트</mark>를 마스킹 트랜스포머로 추종한다. 미관측 1,383개 모션 손목 오차 <span class='fig'>7.0–7.2mm</span>",
+   "tags": [
+    "전신제어",
+    "키포인트",
+    "강화학습",
+    "G1"
+   ],
+   "title": "SteerWBC — 희소 키포인트를 mm급으로 따라가는 전신 제어기"
+  },
+  {
+   "arxiv": "2612.41247",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-24",
+   "id": "ppato",
+   "image": "https://arxiv.org/html/2612.41247v1/teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "궤적 최적화 루프에 <mark>로코모션 트래킹 정책 prior</mark>를 넣어 균형은 정책에, 물체 처리는 솔버에 맡긴다. OMOMO 성공률 <span class='fig'>87.2%</span>, 물체 추적 오차 절반",
+   "tags": [
+    "전신제어",
+    "리타게팅",
+    "궤적최적화",
+    "로코매니퓰레이션"
+   ],
+   "title": "PPATO — 트래킹 정책 prior로 전신 물체 상호작용을 리타게팅"
+  },
+  {
+   "arxiv": "2612.41209",
+   "citations": 0,
+   "cluster": "벤치마크",
+   "code": null,
+   "date": "2026-12-24",
+   "id": "awkn-mark",
+   "image": "https://arxiv.org/html/2612.41209v1/teaser-tasks.png",
+   "project": "https://engineai-robotics.github.io/Awaken",
+   "stars": null,
+   "summary": "18개 과제·62개 채점 단계로 <mark>단계 수준 진단</mark>을 하고 실로봇과 순위를 맞춘다. 전체 성공률이 같은 비교 61건 중 <span class='fig'>48건</span>에서 단계 점수가 차이를 드러냄",
+   "tags": [
+    "벤치마크",
+    "전신제어",
+    "시뮬레이션",
+    "실로봇검증"
+   ],
+   "title": "AWKN-Mark — 단계별로 쪼개 보는 전신 로코매니퓰레이션 벤치마크"
+  },
+  {
+   "arxiv": "2612.40758",
+   "citations": 0,
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-12-24",
+   "id": "hi-h2h",
+   "image": "https://arxiv.org/html/2612.40758v1/method.png",
+   "project": null,
+   "stars": null,
+   "summary": "웨어러블로 잡은 <mark>사람 전신·손 모션</mark>을 사전학습과 실로봇 후학습 사이 중간 단계로 넣는다. GR00T 성공률 <span class='fig'>84%</span>, 실로봇 시연 시간 최대 66.7% 절감",
+   "tags": [
+    "전이",
+    "인간모션",
+    "데이터효율",
+    "전신제어"
+   ],
+   "title": "Hi-H2H — 사람 모션 중간학습으로 실로봇 시연 시간을 줄이는 휴머노이드"
+  },
+  {
+   "arxiv": "2612.41454",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": "https://github.com/iPPLab/WAM-vs-VLA",
+   "date": "2026-12-24",
+   "id": "wam-vs-vla",
+   "image": "https://arxiv.org/html/2612.41454v1/figures/franka/stand-standard.png",
+   "project": null,
+   "stars": 16,
+   "summary": "백본·액션 전문가·데이터를 맞춘 <mark>통제 비교</mark>에서 영상 감독이 승부를 갈랐다. 114개 과제 중 <span class='fig'>62개</span> 승리·20개 무승부, 실로봇 78% vs 72%",
+   "tags": [
+    "월드모델",
+    "VLA",
+    "통제비교",
+    "벤치마크"
+   ],
+   "title": "WAM vs VLA — 통제 비교에서 월드액션모델이 대부분 과제를 이겼다"
+  },
+  {
+   "arxiv": "2612.40964",
+   "citations": 0,
+   "cluster": "월드모델",
+   "code": "https://github.com/morphi-ai/MoRA-World",
+   "date": "2026-12-24",
+   "id": "mora-world",
+   "image": "https://morphi-ai.github.io/world-engine/previews/cover-share.jpg",
+   "project": "https://morphi-ai.github.io/world-engine/",
+   "stars": 16,
+   "summary": "영상 생성에 <mark>명시적 3D 가이드</mark>를 결합해 5,000시간 이상 조작 영상으로 사전학습한다. OMP 데이터 학습 후 실로봇 평균 성공률 <span class='fig'>18%→66%</span>",
+   "tags": [
+    "월드모델",
+    "시뮬레이터",
+    "데이터생성",
+    "텔레오퍼레이션"
+   ],
+   "title": "MoRA-World — 로봇이 연습할 수 있는 하이브리드 신경 시뮬레이터"
+  },
+  {
+   "arxiv": "2612.40532",
+   "citations": 0,
+   "cluster": "벤치마크",
+   "code": "https://github.com/worldEngineDev/WEDex-Harness",
+   "date": "2026-12-24",
+   "id": "wedex",
+   "image": "https://worldengine.ai/wedex/og.png",
+   "project": "https://worldengine.ai/wedex/",
+   "stars": 10,
+   "summary": "같은 하네스로 7개 모델이 <mark>다섯 손가락 양손</mark>을 33개 과제·4,305회 시행에서 조종한다. 최고 모델 성공률 <span class='fig'>45.2%</span>, 최저 4.8%",
+   "tags": [
+    "벤치마크",
+    "덱스터러스핸드",
+    "프론티어모델",
+    "양손조작"
+   ],
+   "title": "WEDex — 프론티어 모델은 두 덱스터러스 손을 실세계에서 부릴 수 있나"
+  }
+ ]
+}

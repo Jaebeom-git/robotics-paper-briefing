@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2612.10741",
-   "citations": 0,
+   "citations": 1,
    "cluster": "월드모델",
    "code": "https://github.com/YueWangWE/WE-Dream",
    "date": "2026-12-07",
    "id": "we-dream",
    "image": "https://yuewangwe.github.io/WE-Dream/assets/social/homepage-3a3ff0444ede.jpg",
    "project": "https://yuewangwe.github.io/WE-Dream/",
-   "stars": 24,
+   "stars": 25,
    "summary": "인간 시점 영상만으로 <mark>전신 동작</mark>을 배우는 16B 월드-액션 모델. 실로봇 성공률 <span class='fig'>90.0%</span>",
    "tags": [
     "월드모델",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2612.10702",
-   "citations": 2,
+   "citations": 3,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-12-07",
@@ -60,7 +60,7 @@
   },
   {
    "arxiv": "2612.11498",
-   "citations": 1,
+   "citations": 2,
    "cluster": "벤치마크",
    "code": null,
    "date": "2026-12-07",

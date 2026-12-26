@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2611.34778",
-   "citations": 24,
+   "citations": 25,
    "cluster": "에이전트",
    "code": "https://github.com/google-research/x-as-policies",
    "date": "2026-11-25",

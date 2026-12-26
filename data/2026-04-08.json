@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2604.07607",
-   "citations": 146,
+   "citations": 148,
    "cluster": "벤치마크",
    "code": "https://github.com/GaTech-RL2/EgoVerse",
    "date": "2026-04-08",
