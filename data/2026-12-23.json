@@ -30,7 +30,7 @@
    "id": "mimicnow",
    "image": "https://mimicnow.github.io/media/share.jpg",
    "project": "https://mimicnow.github.io",
-   "stars": 284,
+   "stars": 303,
    "summary": "<mark>월드모델 커리큘럼</mark>이 실패할 클립을 골라 가르쳐 소비자 GPU 한 장으로 전신 트래커를 학습한다. 129,514개 클립 시뮬레이션 실패 <span class='fig'>0건</span>, 학습 15분",
    "tags": [
     "월드모델",
@@ -68,7 +68,7 @@
    "id": "retone",
    "image": "https://sorenshi.github.io/retone-project-page/media/hw/04.jpg",
    "project": "https://sorenshi.github.io/retone-project-page/",
-   "stars": 6,
+   "stars": 7,
    "summary": "목표는 그대로 두고 <mark>관절 강성·감쇠</mark>만 하드웨어 변화에 맞춰 조절한다. 5개 트래커 평균 성공률 <span class='fig'>79.6%</span> (원래 게인 56.9%)",
    "tags": [
     "전신제어",
@@ -144,7 +144,7 @@
    "id": "ego2dex",
    "image": "https://robbyant-research.github.io/Ego2Dex/assets/hero-film/poster.webp",
    "project": "https://robbyant-research.github.io/Ego2Dex/",
-   "stars": 3,
+   "stars": 4,
    "summary": "자기중심 인간 시연을 <mark>공유 손 잠재</mark>로 사전학습해 여러 로봇 손에 적응시킨다. Bench2Dex 전체 성공률 <span class='fig'>32.7%</span> (기준 18.9%)",
    "tags": [
     "전이",

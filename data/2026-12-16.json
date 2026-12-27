@@ -49,7 +49,7 @@
    "id": "freestrike",
    "image": "https://arxiv.org/html/2612.26546v1/overview.png",
    "project": null,
-   "stars": 8,
+   "stars": 9,
    "summary": "균형·접근·송구 목표를 서로 양립하게 설계해 <mark>라켓-셔틀 접촉</mark>까지 전신으로 학습한다. 실기 84회 피드 중 <span class='fig'>64.3%</span>가 속도·방향 기준 충족",
    "tags": [
     "전신제어",
@@ -106,7 +106,7 @@
    "id": "narcissus",
    "image": "https://jin-cao-tma.github.io/narcissus/media/posters/bear/narcissus_v73_hero_poster.jpg",
    "project": "https://jin-cao-tma.github.io/narcissus/",
-   "stars": 269,
+   "stars": 270,
    "summary": "일반 로봇 영상에서 물리·광학을 분리한 <mark>real-to-sim 디지털 트윈</mark>을 만들어 에이전트가 연습하고 실기로 전이한다. 한 번 보정으로 처음 보는 배치 <span class='fig'>5개</span>에 무중단 전이",
    "tags": [
     "에이전트",

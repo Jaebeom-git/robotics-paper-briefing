@@ -3,6 +3,25 @@
  "note": "2026-12-23 브리핑에서 소개",
  "papers": [
   {
+   "arxiv": "2612.33252",
+   "citations": 0,
+   "cluster": "전이",
+   "code": null,
+   "date": "2026-12-20",
+   "id": "certified-sysid",
+   "image": "https://gepetto.github.io/robot-motion/certified-sysid/static/images/f_motion.png",
+   "project": "https://gepetto.github.io/robot-motion/certified-sysid/",
+   "stars": null,
+   "summary": "정확도·결합 상한을 먼저 정하고 그걸 <mark>인증하는 최단 캘리브레이션 동작</mark>을 설계해 H1-2 동역학을 식별한다. CAD 대비 토크 오차 팔 <span class='fig'>1/4, 다리 1/2</span>",
+   "tags": [
+    "시스템식별",
+    "sim-to-real",
+    "전신제어",
+    "H1-2"
+   ],
+   "title": "Certified Exciting Trajectories — 인증된 짧은 동작으로 실측하는 풀사이즈 휴머노이드"
+  },
+  {
    "arxiv": "2612.33269",
    "citations": 0,
    "cluster": "전신제어",

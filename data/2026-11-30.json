@@ -49,7 +49,7 @@
    "id": "humano",
    "image": "https://arxiv.org/html/2611.41337v1/teaser.png",
    "project": "https://symbiosis-robotics.github.io/HUMANO/",
-   "stars": 37,
+   "stars": 38,
    "summary": "100개 태스크·90개 장면의 <mark>범용 휴머노이드 벤치마크</mark>로 6개 정책을 같은 조건에서 비교한다. GR00T N1.7 <span class='fig'>28.5%</span>",
    "tags": [
     "벤치마크",
