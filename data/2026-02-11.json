@@ -11,7 +11,7 @@
    "id": "abot-m0",
    "image": "https://arxiv.org/html/2602.11236v1/figure/bot5.png",
    "project": "https://amap-cvlab.github.io/ABot-Manipulation/",
-   "stars": 709,
+   "stars": 708,
    "summary": "행동이 저차원 매니폴드 위에 있다는 가설로 디노이징을 투영으로 바꾼 <mark>행동 매니폴드 학습</mark>. <span class='fig'>9500시간</span>·600만 궤적 UniACT 데이터셋 구축",
    "tags": [
     "VLA",

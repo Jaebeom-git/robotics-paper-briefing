@@ -3,6 +3,25 @@
  "note": "2026-12-26 브리핑에서 소개",
  "papers": [
   {
+   "arxiv": "2612.40603",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-24",
+   "id": "gram",
+   "image": "https://xpeng-robotics.github.io/gram/assets/figures/teaser_shadow.jpg",
+   "project": "https://xpeng-robotics.github.io/gram/",
+   "stars": null,
+   "summary": "VLA가 미래 영상 지름길에 기대지 않도록 손과 물체 사이 <mark>기하 관계</mark>를 명시적으로 모델링한다. 실 IRON 휴머노이드 테이블 높이 변화 성공률 <span class='fig'>66.0%</span> (베이스라인 38.0%)",
+   "tags": [
+    "VLA",
+    "기하관계",
+    "조작",
+    "공간일반화"
+   ],
+   "title": "GRAM — 손과 물체의 기하 관계로 공간 일반화를 잡는 VLA"
+  },
+  {
    "arxiv": "2612.41243",
    "citations": 0,
    "cluster": "전신제어",
@@ -11,7 +30,7 @@
    "id": "yanling",
    "image": "https://forgeai-robotics.github.io/YanLing/media/share.jpg",
    "project": "https://forgeai-robotics.github.io/YanLing/",
-   "stars": 3,
+   "stars": 4,
    "summary": "로봇과 움직이는 표면의 <mark>접촉</mark>으로 리타게팅과 물체 조건 제어를 안내한다. GRAB 47종 가이드 리플레이 <span class='fig'>84.5%</span> (153/181), 실 G1 냉장고 열기 시연",
    "tags": [
     "전신제어",
@@ -106,7 +125,7 @@
    "id": "wam-vs-vla",
    "image": "https://arxiv.org/html/2612.41454v1/figures/franka/stand-standard.png",
    "project": null,
-   "stars": 16,
+   "stars": 20,
    "summary": "백본·액션 전문가·데이터를 맞춘 <mark>통제 비교</mark>에서 영상 감독이 승부를 갈랐다. 114개 과제 중 <span class='fig'>62개</span> 승리·20개 무승부, 실로봇 78% vs 72%",
    "tags": [
     "월드모델",
@@ -125,7 +144,7 @@
    "id": "mora-world",
    "image": "https://morphi-ai.github.io/world-engine/previews/cover-share.jpg",
    "project": "https://morphi-ai.github.io/world-engine/",
-   "stars": 16,
+   "stars": 21,
    "summary": "영상 생성에 <mark>명시적 3D 가이드</mark>를 결합해 5,000시간 이상 조작 영상으로 사전학습한다. OMP 데이터 학습 후 실로봇 평균 성공률 <span class='fig'>18%→66%</span>",
    "tags": [
     "월드모델",
@@ -144,7 +163,7 @@
    "id": "wedex",
    "image": "https://worldengine.ai/wedex/og.png",
    "project": "https://worldengine.ai/wedex/",
-   "stars": 10,
+   "stars": 12,
    "summary": "같은 하네스로 7개 모델이 <mark>다섯 손가락 양손</mark>을 33개 과제·4,305회 시행에서 조종한다. 최고 모델 성공률 <span class='fig'>45.2%</span>, 최저 4.8%",
    "tags": [
     "벤치마크",
