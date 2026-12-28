@@ -53,6 +53,7 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:var(--b
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--chip)}
 .card .body{padding:14px 16px 0;display:flex;flex-direction:column;gap:7px;flex:1}
 .meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--mut)}
+.added-badge{display:inline-block;background:var(--acc);color:#fff;border-radius:4px;padding:1px 7px;font-size:11.5px;font-weight:800;margin-left:8px;vertical-align:1px}
 .cluster{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:var(--acc);font-weight:600}
 .card h3{margin:0;font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1.35}
 .one{font-size:15px;margin:0}
@@ -144,15 +145,17 @@ function metricsText(p){
   return `인용 ${cit}${st}`;
 }
 function scoreOf(p){ return (p.citations||0)+(p.stars||0); }
+let latestUpdate='';
 function cardHtml(p,dayDate){
   const cl=clusterOf(p);
   const search=[p.title,p.tags.join(' '),stripHtml(p.summary),p.arxiv].join(' ');
   const links=[p.project?`<a class="primary" href="${esc(p.project)}">프로젝트 페이지 ↗</a>`:`<span class="nolink">프로젝트 페이지 확인 안 됨</span>`,`<a href="https://arxiv.org/abs/${esc(p.arxiv)}">arXiv ↗</a>`,p.code?`<a href="${esc(p.code)}">코드 ↗</a>`:''].join('');
   const metaDate=p.date.slice(5).replace('-','.');
+  const badge=(p.added&&p.added===latestUpdate)?'<span class="added-badge">오늘 추가</span>':'';
   return `<article class="card" data-cluster="${esc(cl)}" data-tags="${esc(p.tags.join(' '))}" data-search="${esc(search)}" data-date="${esc(p.date)}" data-day="${esc(dayDate)}" data-arxiv="${esc(p.arxiv)}" data-score="${scoreOf(p)}">
 <img src="${esc(p.image)}" alt="${esc(p.id)} 미리보기" loading="lazy" decoding="async">
 <div class="body">
-<div class="meta">${metaDate} · arXiv:${esc(p.arxiv)}</div>
+<div class="meta">${metaDate} · arXiv:${esc(p.arxiv)}${badge}</div>
 <span class="cluster">${esc(cl)}</span>
 <h3>${esc(p.title)}</h3>
 <p class="one">${p.summary}</p>
@@ -291,6 +294,7 @@ async function load(){
     document.getElementById('totalCount').textContent=idx.total;
     document.getElementById('briefCount').textContent=idx.briefings ?? idx.dates.length;
     document.getElementById('flowText').textContent=idx.flow;
+    latestUpdate=idx.updated||'';
     document.getElementById('footText').textContent=(idx.pending&&idx.pending.length?`확인 중: ${idx.pending.join(', ')} — arXiv ID 확인 중. `:'')+'프리프린트는 peer review 전일 수 있다. 출처: Instagram @robotics.n.ai 중심, 비슷한 논문 소개 계정들.';
     const daysEl=document.getElementById('days');
     // 날짜 파일이 수십 개라 순차로 받으면 느리다. 전부 병렬로 받고
