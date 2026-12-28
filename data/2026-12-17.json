@@ -30,7 +30,7 @@
    "id": "swiftwam",
    "image": "https://dagroup-pku.github.io/SwiftWAM/assets/teaser_swiftwam.png",
    "project": "https://dagroup-pku.github.io/SwiftWAM/",
-   "stars": 11,
+   "stars": 14,
    "summary": "거대 사전학습 없이 잠재 <mark>월드-액션 모델</mark>을 처음부터 학습한다. RTX 4090에서 폐루프 <span class='fig'>15–30Hz</span>",
    "tags": [
     "월드모델",
@@ -125,7 +125,7 @@
    "id": "motif",
    "image": "https://arxiv.org/html/2612.28923v1/fig1_teaser.png",
    "project": "https://motifdataset.github.io/",
-   "stars": 9,
+   "stars": 10,
    "summary": "전신과 손가락 동작에 언어 캡션을 단 <mark>모션 데이터셋</mark>을 G1 형식까지 제공한다. 클립 <span class='fig'>7,620개·65.7시간</span>",
    "tags": [
     "벤치마크",
@@ -144,7 +144,7 @@
    "id": "native-rua",
    "image": "https://arxiv.org/html/2612.28879v1/teaser.png",
    "project": null,
-   "stars": 20,
+   "stars": 22,
    "summary": "VLM이 RGB와 로봇 상태로 실행 가능한 <mark>파이썬 서브골</mark>을 쓴다. LIBERO 계열 평균 성공률 <span class='fig'>84.4%</span>",
    "tags": [
     "에이전트",

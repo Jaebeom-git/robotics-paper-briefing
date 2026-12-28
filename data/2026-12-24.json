@@ -3,6 +3,66 @@
  "note": "2026-12-26 브리핑에서 소개",
  "papers": [
   {
+   "added": "2026-12-29",
+   "arxiv": "2612.41132",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-24",
+   "id": "cold",
+   "image": "https://prevalenter.github.io/COLD/media/method.png",
+   "project": "https://prevalenter.github.io/COLD",
+   "stars": null,
+   "summary": "정책 재학습 없이 운영자 코멘트와 기록을 본 LLM이 <mark>궤적 편집</mark>을 제안해 테이블 다리 조립을 완성한다. 삽입 성공 <span class='fig'>0/5→3/3</span>",
+   "tags": [
+    "덱스터러스핸드",
+    "LLM",
+    "sim-to-real",
+    "인간피드백"
+   ],
+   "title": "COLD — 한두 문장 피드백으로 LLM이 덱스터러스 궤적을 고친다"
+  },
+  {
+   "added": "2026-12-29",
+   "arxiv": "2612.40783",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-24",
+   "id": "obs2act",
+   "image": "https://arxiv.org/html/2612.40783v1/fig1_teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "전략 텍스트 메모리와 검증된 <mark>실행 가능 지각 도구</mark>를 함께 진화시켜 실로봇 3개 과제를 푼다. 전체 성공률 <span class='fig'>93.3%</span> (텍스트 메모리 53.3%)",
+   "tags": [
+    "에이전틱모션",
+    "도구학습",
+    "메모리",
+    "조작"
+   ],
+   "title": "Obs2Act — 전략은 글로, 지각은 실행 도구로 쌓는 에이전트"
+  },
+  {
+   "added": "2026-12-29",
+   "arxiv": "2612.40330",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": "https://github.com/STARS-Disassembly/STARS",
+   "date": "2026-12-24",
+   "id": "stars-disassembly",
+   "image": "https://stars-disassembly.github.io/assets/img/source_board.webp",
+   "project": "https://stars-disassembly.github.io",
+   "stars": 0,
+   "summary": "한 보드에서 연습하며 모델이 노트·루틴 라이브러리를 스스로 고쳐 <mark>밀리미터 접근</mark>을 배운다. 처음 보는 보드 5개 접근 성공률 <span class='fig'>64.6%</span>",
+   "tags": [
+    "에이전틱모션",
+    "자기개선",
+    "조작",
+    "산업로봇"
+   ],
+   "title": "STARS* — 프론티어 모델이 스스로 쓴 라이브러리로 메인보드 분해"
+  },
+  {
    "added": "2026-12-27",
    "arxiv": "2612.40603",
    "citations": 0,
@@ -31,7 +91,7 @@
    "id": "yanling",
    "image": "https://forgeai-robotics.github.io/YanLing/media/share.jpg",
    "project": "https://forgeai-robotics.github.io/YanLing/",
-   "stars": 4,
+   "stars": 6,
    "summary": "로봇과 움직이는 표면의 <mark>접촉</mark>으로 리타게팅과 물체 조건 제어를 안내한다. GRAB 47종 가이드 리플레이 <span class='fig'>84.5%</span> (153/181), 실 G1 냉장고 열기 시연",
    "tags": [
     "전신제어",
@@ -126,7 +186,7 @@
    "id": "wam-vs-vla",
    "image": "https://arxiv.org/html/2612.41454v1/figures/franka/stand-standard.png",
    "project": null,
-   "stars": 20,
+   "stars": 22,
    "summary": "백본·액션 전문가·데이터를 맞춘 <mark>통제 비교</mark>에서 영상 감독이 승부를 갈랐다. 114개 과제 중 <span class='fig'>62개</span> 승리·20개 무승부, 실로봇 78% vs 72%",
    "tags": [
     "월드모델",
@@ -145,7 +205,7 @@
    "id": "mora-world",
    "image": "https://morphi-ai.github.io/world-engine/previews/cover-share.jpg",
    "project": "https://morphi-ai.github.io/world-engine/",
-   "stars": 23,
+   "stars": 44,
    "summary": "영상 생성에 <mark>명시적 3D 가이드</mark>를 결합해 5,000시간 이상 조작 영상으로 사전학습한다. OMP 데이터 학습 후 실로봇 평균 성공률 <span class='fig'>18%→66%</span>",
    "tags": [
     "월드모델",
@@ -164,7 +224,7 @@
    "id": "wedex",
    "image": "https://worldengine.ai/wedex/og.png",
    "project": "https://worldengine.ai/wedex/",
-   "stars": 12,
+   "stars": 15,
    "summary": "같은 하네스로 7개 모델이 <mark>다섯 손가락 양손</mark>을 33개 과제·4,305회 시행에서 조종한다. 최고 모델 성공률 <span class='fig'>45.2%</span>, 최저 4.8%",
    "tags": [
     "벤치마크",

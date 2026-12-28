@@ -11,7 +11,7 @@
    "id": "homebody",
    "image": "https://arxiv.org/html/2612.36163v1/hero.png",
    "project": "https://tml.stanford.edu/homebody/",
-   "stars": 323,
+   "stars": 324,
    "summary": "낯선 공간을 스스로 탐색·재구성한 <mark>공간·의미 메모리</mark>를 VLM 플래너가 재사용 스킬과 엮는다. 지도+메모리 동시 사용 시 시뮬레이션 과제 성공 <span class='fig'>76%</span> (하나만 있으면 최대 12%)",
    "tags": [
     "에이전트",
