@@ -3,6 +3,46 @@
  "note": "2026-12-26 브리핑에서 소개",
  "papers": [
   {
+   "added": "2026-12-30",
+   "arxiv": "2612.40565",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-24",
+   "id": "mac-nav",
+   "image": "https://arxiv.org/html/2612.40565v1/figures/fig_map_and_plan.png",
+   "project": null,
+   "stars": null,
+   "summary": "학습 없이 <mark>추론 흔적 공유</mark>만으로 두 에이전트가 협력 탐색한다. 성공률 <span class='fig'>73.3%→90.0%</span>, 탐색 중복 -38.3%",
+   "tags": [
+    "에이전틱모션",
+    "내비게이션",
+    "멀티에이전트",
+    "LLM"
+   ],
+   "title": "MAC-Nav — 추론 과정을 글로 주고받는 멀티에이전트 내비게이션"
+  },
+  {
+   "added": "2026-12-30",
+   "arxiv": "2612.40587",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-24",
+   "id": "equikey",
+   "image": "https://arxiv.org/html/2612.40587v1/pics/overview.png",
+   "project": null,
+   "stars": null,
+   "summary": "물체 중심 <mark>SE(3) 등변 키포즈</mark>가 동결된 VLA를 안내한다. 실로봇 원샷 성공률 <span class='fig'>73.3%</span> (최강 베이스라인 18.3%)",
+   "tags": [
+    "VLA",
+    "원샷학습",
+    "키포즈",
+    "조작"
+   ],
+   "title": "EquiKey — 시연 한 번으로 새 작업을 배우는 키포즈 안내 VLA"
+  },
+  {
    "added": "2026-12-29",
    "arxiv": "2612.41132",
    "citations": 0,
@@ -52,7 +92,7 @@
    "id": "stars-disassembly",
    "image": "https://stars-disassembly.github.io/assets/img/source_board.webp",
    "project": "https://stars-disassembly.github.io",
-   "stars": 0,
+   "stars": 2,
    "summary": "한 보드에서 연습하며 모델이 노트·루틴 라이브러리를 스스로 고쳐 <mark>밀리미터 접근</mark>을 배운다. 처음 보는 보드 5개 접근 성공률 <span class='fig'>64.6%</span>",
    "tags": [
     "에이전틱모션",
@@ -91,7 +131,7 @@
    "id": "yanling",
    "image": "https://forgeai-robotics.github.io/YanLing/media/share.jpg",
    "project": "https://forgeai-robotics.github.io/YanLing/",
-   "stars": 6,
+   "stars": 10,
    "summary": "로봇과 움직이는 표면의 <mark>접촉</mark>으로 리타게팅과 물체 조건 제어를 안내한다. GRAB 47종 가이드 리플레이 <span class='fig'>84.5%</span> (153/181), 실 G1 냉장고 열기 시연",
    "tags": [
     "전신제어",
@@ -186,7 +226,7 @@
    "id": "wam-vs-vla",
    "image": "https://arxiv.org/html/2612.41454v1/figures/franka/stand-standard.png",
    "project": null,
-   "stars": 22,
+   "stars": 23,
    "summary": "백본·액션 전문가·데이터를 맞춘 <mark>통제 비교</mark>에서 영상 감독이 승부를 갈랐다. 114개 과제 중 <span class='fig'>62개</span> 승리·20개 무승부, 실로봇 78% vs 72%",
    "tags": [
     "월드모델",
@@ -205,7 +245,7 @@
    "id": "mora-world",
    "image": "https://morphi-ai.github.io/world-engine/previews/cover-share.jpg",
    "project": "https://morphi-ai.github.io/world-engine/",
-   "stars": 44,
+   "stars": 46,
    "summary": "영상 생성에 <mark>명시적 3D 가이드</mark>를 결합해 5,000시간 이상 조작 영상으로 사전학습한다. OMP 데이터 학습 후 실로봇 평균 성공률 <span class='fig'>18%→66%</span>",
    "tags": [
     "월드모델",
@@ -224,7 +264,7 @@
    "id": "wedex",
    "image": "https://worldengine.ai/wedex/og.png",
    "project": "https://worldengine.ai/wedex/",
-   "stars": 15,
+   "stars": 16,
    "summary": "같은 하네스로 7개 모델이 <mark>다섯 손가락 양손</mark>을 33개 과제·4,305회 시행에서 조종한다. 최고 모델 성공률 <span class='fig'>45.2%</span>, 최저 4.8%",
    "tags": [
     "벤치마크",

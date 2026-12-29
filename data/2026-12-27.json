@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-27",
+ "note": "2026-12-30 브리핑에서 소개",
+ "papers": [
+  {
+   "added": "2026-12-30",
+   "arxiv": "2612.43096",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-27",
+   "id": "agent2body",
+   "image": "https://arxiv.org/html/2612.43096v1/teaser.png",
+   "project": null,
+   "stars": null,
+   "summary": "기성 CLI 에이전트가 <mark>전신 컨트롤러</mark>를 도구처럼 써 집안일을 수행한다. LocoManiLab 234개 중 <span class='fig'>163개</span> 해결 (최강 VLA 129개)",
+   "tags": [
+    "에이전틱모션",
+    "LLM",
+    "전신제어",
+    "제로샷"
+   ],
+   "title": "Agent2Body — 코딩 에이전트에게 몸을 주면 휴머노이드를 조종한다"
+  }
+ ]
+}

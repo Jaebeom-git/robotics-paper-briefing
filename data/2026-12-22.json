@@ -3,6 +3,26 @@
  "note": "2026-12-24 브리핑에서 소개",
  "papers": [
   {
+   "added": "2026-12-30",
+   "arxiv": "2612.37610",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-22",
+   "id": "talk2switch",
+   "image": "https://arxiv.org/html/2612.37610v1/fig1.png",
+   "project": "https://geyi-fan.github.io/Talk2Switch/",
+   "stars": null,
+   "summary": "장면 메모리 하네스 SHINE이 <mark>작업 전환</mark>을 계획·검증해 VLA 실행기를 이끈다. 지시 성공률 <span class='fig'>+63.83%p</span> (π0.5 대비)",
+   "tags": [
+    "에이전틱모션",
+    "VLA",
+    "음성인터랙션",
+    "벤치마크"
+   ],
+   "title": "Talk2Switch — 말로 지시를 바꿔도 리셋 없이 이어서 수행하는 로봇"
+  },
+  {
    "arxiv": "2612.36163",
    "citations": 8,
    "cluster": "에이전트",
@@ -11,7 +31,7 @@
    "id": "homebody",
    "image": "https://arxiv.org/html/2612.36163v1/hero.png",
    "project": "https://tml.stanford.edu/homebody/",
-   "stars": 324,
+   "stars": 327,
    "summary": "낯선 공간을 스스로 탐색·재구성한 <mark>공간·의미 메모리</mark>를 VLM 플래너가 재사용 스킬과 엮는다. 지도+메모리 동시 사용 시 시뮬레이션 과제 성공 <span class='fig'>76%</span> (하나만 있으면 최대 12%)",
    "tags": [
     "에이전트",
