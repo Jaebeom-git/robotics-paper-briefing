@@ -131,7 +131,7 @@
    "id": "yanling",
    "image": "https://forgeai-robotics.github.io/YanLing/media/share.jpg",
    "project": "https://forgeai-robotics.github.io/YanLing/",
-   "stars": 10,
+   "stars": 11,
    "summary": "로봇과 움직이는 표면의 <mark>접촉</mark>으로 리타게팅과 물체 조건 제어를 안내한다. GRAB 47종 가이드 리플레이 <span class='fig'>84.5%</span> (153/181), 실 G1 냉장고 열기 시연",
    "tags": [
     "전신제어",
@@ -226,7 +226,7 @@
    "id": "wam-vs-vla",
    "image": "https://arxiv.org/html/2612.41454v1/figures/franka/stand-standard.png",
    "project": null,
-   "stars": 23,
+   "stars": 24,
    "summary": "백본·액션 전문가·데이터를 맞춘 <mark>통제 비교</mark>에서 영상 감독이 승부를 갈랐다. 114개 과제 중 <span class='fig'>62개</span> 승리·20개 무승부, 실로봇 78% vs 72%",
    "tags": [
     "월드모델",

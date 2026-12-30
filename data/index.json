@@ -1,8 +1,10 @@
 {
- "briefings": 17,
+ "briefings": 18,
  "dates": [
+  "2026-12-29",
   "2026-12-28",
   "2026-12-27",
+  "2026-12-26",
   "2026-12-24",
   "2026-12-23",
   "2026-12-22",
@@ -86,9 +88,9 @@
   "2025-10-02",
   "2025-09-30"
  ],
- "flow": "소셜 소개 4편(Talk2Switch·EquiKey·MAC-Nav·PhoneBot)과 새 arXiv 배치 휴머노이드 4편(Agent2Body·Gamma-Zero·BEHAVIOR Humanoid·HERON-E0). 에이전트에 몸을 주고, 사람 영상으로 전신을 배우는 흐름이 겹친다.",
- "metrics_note": "인용·스타: 2026-12-30 갱신, 인용 94편 성공·101편 기존값 유지, 스타 84편 측정·1편 기존값 유지.",
- "metrics_updated": "2026-12-30",
- "total": 195,
- "updated": "2026-12-30"
+ "flow": "소셜 소개 4편(POINSOT·Hi-AM·PACT·Data Poisoning)과 새 arXiv 배치 4편(FlashMimic·MimicDuo·OmniTree·DuoRUA). 모션 추적 학습이 분 단위로 빨라지고, 시뮬레이션만으로 배우는 VLA가 실로봇에 닿는다.",
+ "metrics_note": "인용·스타: 2026-12-31 갱신, 인용 201편 성공·2편 기존값 유지, 스타 83편 측정·4편 기존값 유지.",
+ "metrics_updated": "2026-12-31",
+ "total": 203,
+ "updated": "2026-12-31"
 }

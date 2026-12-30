@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2612.10741",
-   "citations": 1,
+   "citations": 2,
    "cluster": "월드모델",
    "code": "https://github.com/YueWangWE/WE-Dream",
    "date": "2026-12-07",

@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-26",
+ "note": "2026-12-31 브리핑에서 소개",
+ "papers": [
+  {
+   "added": "2026-12-31",
+   "arxiv": "2612.42774",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-26",
+   "id": "poinsot",
+   "image": "https://xiaodao-chen.github.io/poinsot/static/img/share.jpg",
+   "project": "https://xiaodao-chen.github.io/poinsot/",
+   "stars": null,
+   "summary": "골반·양손·양발 <mark>다섯 점 목표</mark>로 시뮬레이션에서만 VLA를 미세조정한다. 시뮬 계단 성공률 <span class='fig'>98.9%</span>, 실 G1 계단+잡기 2/3",
+   "tags": [
+    "VLA",
+    "전신제어",
+    "시뮬레이션",
+    "G1"
+   ],
+   "title": "POINSOT — 시뮬레이션만으로 배우는 다섯 점 휴머노이드 VLA"
+  }
+ ]
+}
