@@ -4,14 +4,14 @@
  "papers": [
   {
    "arxiv": "2612.27404",
-   "citations": 0,
+   "citations": 1,
    "cluster": "벤치마크",
    "code": "https://github.com/worv-ai/COOK-E",
    "date": "2026-12-16",
    "id": "cook-e",
    "image": "https://arxiv.org/html/2612.27404v1/tasks_y.png",
    "project": "https://worv-ai.github.io/COOK-E/",
-   "stars": 26,
+   "stars": 27,
    "summary": "조작·계획·소통·추론 지연을 함께 재는 <mark>인간-로봇 협업</mark> 벤치마크. 현재 정책은 사람 혼자보다 팀 성과를 떨어뜨렸다. 장기 주방 과제 <span class='fig'>5개</span>",
    "tags": [
     "벤치마크",
@@ -99,14 +99,14 @@
   },
   {
    "arxiv": "2612.26114",
-   "citations": 2,
+   "citations": 3,
    "cluster": "에이전트",
    "code": "https://github.com/robota-ai/robota",
    "date": "2026-12-16",
    "id": "narcissus",
    "image": "https://jin-cao-tma.github.io/narcissus/media/posters/bear/narcissus_v73_hero_poster.jpg",
    "project": "https://jin-cao-tma.github.io/narcissus/",
-   "stars": 285,
+   "stars": 293,
    "summary": "일반 로봇 영상에서 물리·광학을 분리한 <mark>real-to-sim 디지털 트윈</mark>을 만들어 에이전트가 연습하고 실기로 전이한다. 한 번 보정으로 처음 보는 배치 <span class='fig'>5개</span>에 무중단 전이",
    "tags": [
     "에이전트",

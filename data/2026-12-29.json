@@ -3,16 +3,76 @@
  "note": "2026-12-31 브리핑에서 소개",
  "papers": [
   {
+   "added": "2027-01-01",
+   "arxiv": "2612.47051",
+   "citations": 0,
+   "cluster": "조작",
+   "code": "https://github.com/OpenDriveLab/SoftSkill",
+   "date": "2026-12-29",
+   "id": "softskill",
+   "image": "https://arxiv.org/html/2612.47051v1/overview.png",
+   "project": "https://opendrivelab.com/SoftSkill",
+   "stars": 14,
+   "summary": "공압 소프트 핸드와 동작 프리미티브에 <mark>접촉 구간만 실세계 RL</mark>로 다듬어 책장 넘기기를 안정화한다. 새 환경 파지 <span class='fig'>180/180</span>",
+   "tags": [
+    "덱스터러스핸드",
+    "소프트핸드",
+    "실세계RL",
+    "VLA"
+   ],
+   "title": "SoftSkill — 실세계 온라인 학습으로 믿을 만해지는 소프트 핸드"
+  },
+  {
+   "added": "2027-01-01",
+   "arxiv": "2612.46047",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-29",
+   "id": "tcr-arm",
+   "image": "https://zhushil.github.io/tcrarm/media/og-preview.jpg",
+   "project": "https://zhushil.github.io/tcrarm/",
+   "stars": null,
+   "summary": "촉각을 상시 맥락과 <mark>선택적 행동 보정</mark>으로 나눈 VLA가 접촉 많은 작업을 수행한다. 6개 실세계 과제 평균 <span class='fig'>70.3%</span>",
+   "tags": [
+    "VLA",
+    "촉각",
+    "접촉풍부조작",
+    "ICLR2027"
+   ],
+   "title": "TCR-ARM — 촉각은 맥락으로, 보정은 선택적으로"
+  },
+  {
+   "added": "2027-01-01",
+   "arxiv": "2612.46234",
+   "citations": 0,
+   "cluster": "조작",
+   "code": null,
+   "date": "2026-12-29",
+   "id": "rs2r",
+   "image": "https://arxiv.org/html/2612.46234v1/figures/teaser_robot.jpg",
+   "project": "https://persimlabs.ai/blog/announcement/",
+   "stars": null,
+   "summary": "실로봇 연주로 시뮬레이터를 다시 맞추고 정책을 재학습하는 <mark>재귀적 sim-to-real</mark> 루프. 터키 행진곡 368음 <span class='fig'>틀린 음 0개</span>",
+   "tags": [
+    "sim-to-real",
+    "양손조작",
+    "코딩에이전트",
+    "피아노"
+   ],
+   "title": "Recursive Sim-to-Real — 시뮬레이터와 정책을 번갈아 고쳐 피아노 완주"
+  },
+  {
    "added": "2026-12-31",
    "arxiv": "2612.46645",
-   "citations": null,
+   "citations": 0,
    "cluster": "전신제어",
    "code": "https://github.com/wangziming0527/OmniTree-Release",
    "date": "2026-12-29",
    "id": "omnitree",
    "image": "https://arxiv.org/html/2612.46645v1/teaser_final.png",
    "project": null,
-   "stars": 10,
+   "stars": 11,
    "summary": "함께 배우면 충돌하는 동작들을 <mark>전문가 트리</mark>로 갈라 가르친 뒤 한 정책으로 합친다. G1 시뮬 <span class='fig'>20,000개 이상</span> 클립 검증",
    "tags": [
     "전신제어",
@@ -45,7 +105,7 @@
   {
    "added": "2026-12-31",
    "arxiv": "2612.46803",
-   "citations": null,
+   "citations": 0,
    "cluster": "에이전트",
    "code": null,
    "date": "2026-12-29",

@@ -1,6 +1,7 @@
 {
- "briefings": 18,
+ "briefings": 19,
  "dates": [
+  "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",
@@ -88,9 +89,9 @@
   "2025-10-02",
   "2025-09-30"
  ],
- "flow": "소셜 소개 4편(POINSOT·Hi-AM·PACT·Data Poisoning)과 새 arXiv 배치 4편(FlashMimic·MimicDuo·OmniTree·DuoRUA). 모션 추적 학습이 분 단위로 빨라지고, 시뮬레이션만으로 배우는 VLA가 실로봇에 닿는다.",
- "metrics_note": "인용·스타: 2026-12-31 갱신, 인용 201편 성공·2편 기존값 유지, 스타 83편 측정·4편 기존값 유지.",
- "metrics_updated": "2026-12-31",
- "total": 203,
- "updated": "2026-12-31"
+ "flow": "소셜 소개 5편(Humanoid FDM·SoftSkill·TCR-ARM·RS2R·RoboDB)과 새 arXiv 배치 3편(AnthroVLA·QMimic·Signal-MPC). 촉각·검색·위험예측으로 로봇이 판단 근거를 넓히고, 모션 추적 학습은 10분까지 빨라진다.",
+ "metrics_note": "인용·스타: 2027-01-01 갱신, 인용 211편 성공·0편 기존값 유지, 스타 87편 측정·3편 기존값 유지.",
+ "metrics_updated": "2027-01-01",
+ "total": 211,
+ "updated": "2027-01-01"
 }

@@ -3,6 +3,26 @@
  "note": "2026-12-30 브리핑에서 소개",
  "papers": [
   {
+   "added": "2027-01-01",
+   "arxiv": "2612.44446",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": "https://github.com/humanoid-fdm/humanoid-fdm",
+   "date": "2026-12-28",
+   "id": "humanoid-fdm",
+   "image": "https://humanoid-fdm.github.io/assets/hero-v6-poster.jpg",
+   "project": "https://humanoid-fdm.github.io",
+   "stars": 7,
+   "summary": "명령별 궤적과 충돌·낙상 확률을 예측하는 <mark>결정 인식 전방동역학 모델</mark>로 보지 못하는 지형을 건넌다. 시뮬 목표 도달 <span class='fig'>98.6%</span>",
+   "tags": [
+    "내비게이션",
+    "전방동역학",
+    "위험예측",
+    "G1"
+   ],
+   "title": "Humanoid FDM — 넘어질 확률까지 예측하는 휴머노이드 내비게이션"
+  },
+  {
    "added": "2026-12-31",
    "arxiv": "2612.44425",
    "citations": 0,
@@ -72,7 +92,7 @@
    "id": "mimicduo",
    "image": "https://mimicduo.github.io/assets/media/real_g1_backflip_poster.jpg",
    "project": "https://mimicduo.github.io",
-   "stars": 41,
+   "stars": 50,
    "summary": "<mark>미분가능 물리 엔진</mark>과 정책을 함께 설계해 129,514개 동작을 한 정책으로 추적한다. RTX 5090 한 장, <span class='fig'>약 15분</span>에 실패 0",
    "tags": [
     "전신제어",
@@ -85,7 +105,7 @@
   {
    "added": "2026-12-30",
    "arxiv": "2612.44790",
-   "citations": 0,
+   "citations": 1,
    "cluster": "전신제어",
    "code": "https://github.com/Noetix-Robotics/HERON-E0",
    "date": "2026-12-28",
@@ -112,7 +132,7 @@
    "id": "behavior-humanoid",
    "image": "https://arxiv.org/html/2612.44088v1/teaser.png",
    "project": "http://behavior-humanoid.stanford.edu/",
-   "stars": 3,
+   "stars": 22,
    "summary": "일상 과제 50개와 인간 시연 1만 개로 <mark>로코매니퓰레이션</mark>을 평가한다. 최고 정책도 성공률은 약 <span class='fig'>1/3</span>에 그친다",
    "tags": [
     "벤치마크",
@@ -132,7 +152,7 @@
    "id": "gamma-zero",
    "image": "https://gamma0-robotics.github.io/assets/posters/film-v52-en.webp",
    "project": "https://gamma0-robotics.github.io/",
-   "stars": 16,
+   "stars": 49,
    "summary": "미래 영상과 <mark>손-물체 상호작용</mark>을 먼저 예측하고 전신 동작으로 실현한다. 실 G1 성공률 <span class='fig'>75.0%</span> (30/40)",
    "tags": [
     "월드모델",
