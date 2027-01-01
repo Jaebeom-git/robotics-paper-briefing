@@ -12,7 +12,7 @@
    "id": "softskill",
    "image": "https://arxiv.org/html/2612.47051v1/overview.png",
    "project": "https://opendrivelab.com/SoftSkill",
-   "stars": 14,
+   "stars": 15,
    "summary": "공압 소프트 핸드와 동작 프리미티브에 <mark>접촉 구간만 실세계 RL</mark>로 다듬어 책장 넘기기를 안정화한다. 새 환경 파지 <span class='fig'>180/180</span>",
    "tags": [
     "덱스터러스핸드",

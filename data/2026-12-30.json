@@ -3,6 +3,26 @@
  "note": "2027-01-01 브리핑에서 소개",
  "papers": [
   {
+   "added": "2027-01-02",
+   "arxiv": "2612.47689",
+   "citations": 0,
+   "cluster": "조작",
+   "code": "https://github.com/RobotzLd-lab/HoneyBee_Tree",
+   "date": "2026-12-30",
+   "id": "honeybee-tree",
+   "image": "https://arxiv.org/html/2612.47689v1/Fig1-foraging.png",
+   "project": "https://robotzld-lab.github.io/HoneyBee_Tree",
+   "stars": 0,
+   "summary": "꿀벌의 모집처럼 잘 되는 샘플링 영역에 자원을 몰고 <mark>지연 크레딧</mark>으로 평가한다. 실로봇 3종 계획 성공률 <span class='fig'>90~100%</span>",
+   "tags": [
+    "모션플래닝",
+    "샘플링",
+    "고자유도",
+    "G1"
+   ],
+   "title": "Honeybee Tree (HBT*) — 꿀벌 모집으로 좁은 공간 모션 플래닝"
+  },
+  {
    "added": "2027-01-01",
    "arxiv": "2612.48582",
    "citations": 0,
@@ -52,7 +72,7 @@
    "id": "qmimic",
    "image": "https://thomasbi.me/qmimic/static/film/film.jpg",
    "project": "https://thomasbi.me/qmimic",
-   "stars": 11,
+   "stars": 15,
    "summary": "월드모델도 시뮬레이터 그래디언트도 없이 <mark>모델프리 오프폴리시 RL</mark>만으로 전신 모션 추적을 학습한다. 129,514개 동작을 GPU 1장으로 <span class='fig'>10분</span>",
    "tags": [
     "전신제어",

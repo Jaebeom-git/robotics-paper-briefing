@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-25",
+ "note": "2027-01-02 브리핑에서 소개",
+ "papers": [
+  {
+   "added": "2027-01-02",
+   "arxiv": "2612.42300",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": "https://github.com/krafton-ai/DexHarness",
+   "date": "2026-12-25",
+   "id": "dexharness",
+   "image": "https://krafton.ai/blog/images/2026-12-12-dexharness/thumb-frame.jpg",
+   "project": "https://krafton.ai/blog/dexharness/",
+   "stars": 13,
+   "summary": "프런티어 모델 가중치를 얼린 채 <mark>하네스</mark>만 2단계로 학습해 손가락 협응을 끌어올린다. DexBench 15과제 성공률 <span class='fig'>44.7%→76.3%</span>",
+   "tags": [
+    "에이전트",
+    "덱스터러스핸드",
+    "하네스학습",
+    "스킬라이브러리"
+   ],
+   "title": "DexHarness — 가중치는 그대로, 하네스만 학습해 덱스터러스 조작"
+  }
+ ]
+}

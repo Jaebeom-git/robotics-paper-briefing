@@ -32,7 +32,7 @@
    "id": "ssparc",
    "image": "https://rcl-robotics.github.io/ssparc-project/media/real_stage_demo.jpg",
    "project": "https://rcl-robotics.github.io/ssparc-project/",
-   "stars": 10,
+   "stars": 11,
    "summary": "몸 부위별로 겹쳐 들어오는 텍스트 명령을 <mark>스트리밍 멀티트랙</mark>으로 휴머노이드 모션 공간에서 직접 생성·실행한다. 시뮬레이션 실행 성공률 <span class='fig'>97.1%</span>, 실 G1 제로샷 전이",
    "tags": [
     "전신제어",
@@ -51,7 +51,7 @@
    "id": "mimicnow",
    "image": "https://mimicnow.github.io/media/share.jpg",
    "project": "https://mimicnow.github.io",
-   "stars": 391,
+   "stars": 394,
    "summary": "<mark>월드모델 커리큘럼</mark>이 실패할 클립을 골라 가르쳐 소비자 GPU 한 장으로 전신 트래커를 학습한다. 129,514개 클립 시뮬레이션 실패 <span class='fig'>0건</span>, 학습 15분",
    "tags": [
     "월드모델",
@@ -158,7 +158,7 @@
   },
   {
    "arxiv": "2612.39252",
-   "citations": 0,
+   "citations": 1,
    "cluster": "전이",
    "code": "https://github.com/robbyant-research/Ego2Dex",
    "date": "2026-12-23",

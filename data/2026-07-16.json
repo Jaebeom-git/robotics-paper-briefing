@@ -4,7 +4,7 @@
  "papers": [
   {
    "arxiv": "2607.15163",
-   "citations": 55,
+   "citations": 57,
    "cluster": "전신제어",
    "code": null,
    "date": "2026-07-16",
@@ -23,7 +23,7 @@
   },
   {
    "arxiv": "2607.15275",
-   "citations": 67,
+   "citations": 68,
    "cluster": "조작",
    "code": null,
    "date": "2026-07-16",

@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-31",
+ "note": "2027-01-02 브리핑에서 소개",
+ "papers": [
+  {
+   "added": "2027-01-02",
+   "arxiv": "2612.51062",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-31",
+   "id": "carrympc",
+   "image": "https://arxiv.org/html/2612.51062v1/experiments.png",
+   "project": null,
+   "stars": null,
+   "summary": "G1 두 대가 양손으로 짐을 들고 <mark>CBF 기반 NMPC</mark>로 장애물을 피한다. 평균 수평 오차 <span class='fig'>2.5cm 미만</span>, 무작위 배치 성공률 75%",
+   "tags": [
+    "전신제어",
+    "MPC",
+    "협동운반",
+    "G1"
+   ],
+   "title": "CarryMPC — 두 휴머노이드가 함께 짐을 드는 CBF-MPC"
+  },
+  {
+   "added": "2027-01-02",
+   "arxiv": "2612.49972",
+   "citations": 0,
+   "cluster": "전신제어",
+   "code": null,
+   "date": "2026-12-31",
+   "id": "dots",
+   "image": "https://arxiv.org/html/2612.49972v1/figures/teaser/obstacle-course.png",
+   "project": "https://dots-humanoid.pages.dev/",
+   "stars": null,
+   "summary": "장애물마다 동작 클립 1개씩, 전환 예시 없이 <mark>적응·연결</mark>을 학습한다. 처음 보는 10개 장애물 코스 성공률 <span class='fig'>91.57%</span>",
+   "tags": [
+    "전신제어",
+    "모션추적",
+    "장애물코스",
+    "G1"
+   ],
+   "title": "DOTS — 장애물별 단일 동작만으로 코스 전체 통과"
+  },
+  {
+   "added": "2027-01-02",
+   "arxiv": "2612.50021",
+   "citations": 0,
+   "cluster": "에이전트",
+   "code": null,
+   "date": "2026-12-31",
+   "id": "stickrua",
+   "image": "https://arxiv.org/html/2612.50021v1/teaser.png",
+   "project": "https://stickrua.github.io",
+   "stars": null,
+   "summary": "추론 에이전트가 머리·골반·손목·발목 <mark>스틱피겨 궤적</mark>을 짜고 StickMimic이 실행한다. 시뮬 성공률 <span class='fig'>91.9%</span>, 실로봇 83.1%",
+   "tags": [
+    "에이전트",
+    "전신제어",
+    "모션추적",
+    "추론모델"
+   ],
+   "title": "StickRUA — 스틱피겨 궤적을 프로그래밍하는 추론 에이전트"
+  },
+  {
+   "added": "2027-01-02",
+   "arxiv": "2612.50307",
+   "citations": 0,
+   "cluster": "벤치마크",
+   "code": null,
+   "date": "2026-12-31",
+   "id": "robometrics",
+   "image": "https://arxiv.org/html/2612.50307v1/method.png",
+   "project": null,
+   "stars": null,
+   "summary": "유아 발달 평가 기반 150과제·50역량으로 <mark>범용 휴머노이드</mark>를 진단한다. 프런티어 모델조차 <span class='fig'>54.0%</span>",
+   "tags": [
+    "벤치마크",
+    "에이전트",
+    "역량평가",
+    "부분점수"
+   ],
+   "title": "Robometrics — 유아 발달 평가로 재는 휴머노이드 역량"
+  }
+ ]
+}

@@ -245,7 +245,7 @@
    "id": "mora-world",
    "image": "https://morphi-ai.github.io/world-engine/previews/cover-share.jpg",
    "project": "https://morphi-ai.github.io/world-engine/",
-   "stars": 47,
+   "stars": 48,
    "summary": "영상 생성에 <mark>명시적 3D 가이드</mark>를 결합해 5,000시간 이상 조작 영상으로 사전학습한다. OMP 데이터 학습 후 실로봇 평균 성공률 <span class='fig'>18%→66%</span>",
    "tags": [
     "월드모델",
